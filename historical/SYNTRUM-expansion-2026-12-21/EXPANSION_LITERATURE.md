@@ -1,0 +1,10 @@
+# Structural expansion and prior work
+
+This is a targeted prior-art review. It does not establish priority. Four directly relevant precedents guided the interpretation.
+
+- Bernd Fritzke's [A Growing Neural Gas Network Learns Topologies](https://proceedings.neurips.cc/paper_files/paper/1994/hash/d56b9fc4b0f1be8871f5e1c40c0067e7-Abstract.html) grows a representation by adding units and connections. The [algorithm](https://papers.neurips.cc/paper_files/paper/1994/file/d56b9fc4b0f1be8871f5e1c40c0067e7-Paper.pdf) uses accumulated local representation error. SYNTRUM instead accumulates likelihood errors about action-conditioned sensory persistence and opens motor synapses. Error-guided growth itself is well established.
+- Timothy Draelos and colleagues' [Neurogenesis Deep Learning](https://arxiv.org/abs/1612.03770) studies adding artificial neurons to acquire unfamiliar visual data while retaining old representations. The relevant question here is the same stability–plasticity tradeoff. Our implementation activates reserved rate units and connections. It models no cell birth, differentiation, biological maturation or tissue growth.
+- Jaehong Yoon and colleagues' [Lifelong Learning with Dynamically Expandable Networks](https://arxiv.org/abs/1708.01547) combines selective retraining, expansion and unit splitting to limit semantic drift. In this experiment no task boundary triggers growth. The controller has a finite reserve and an internal predictor competition.
+- Soochan Lee and colleagues' [A Neural Dirichlet Process Mixture Model for Task-Free Continual Learning](https://arxiv.org/abs/2001.00689) is a close conceptual precedent for allocating experts online without task identities. SYNTRUM uses a bounded heuristic score, not a Dirichlet-process posterior. The shared concept is competition between existing predictors and allocation of additional capacity when existing explanations fail.
+
+The present comparison concerns one simulated environment and the historical SYNTRUM controller. These papers were not benchmarked here. No scientific novelty or superiority over published methods is claimed.

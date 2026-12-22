@@ -1,0 +1,1 @@
+First build DISABLED conflicted with legacy enum. Qualified name fixed. First pilot hit exact preview/grid overlap during data generation. Regenerate duplicates independently before any policy exposure.

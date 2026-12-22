@@ -1,0 +1,35 @@
+# Experiment 1 | Which motor writes interfere with memory?
+
+Use the historical two-pathway Retrieval with the exact diagnosis training schedule, initial conditions, world streams, actor updates and 24-decision horizon. This examiner records the learner without changing its update or motor race. Development seeds 161000–161003 precede final seeds 162000–162099. Keep all trials. No signal from the audit is fed to the learner. The endpoint is original navigation return per episode under an autonomous frozen gate. Analyze this diagnostic family separately from controller comparisons.
+
+## Per-contact trace
+
+The same 30 sensory–motor addresses exist in both pathways. Each address has two distinct weight scalars. The banks share sensory neurons, motor outputs and the scalar prediction error. No scalar weight is jointly written across banks. The raw audit stores six checkpoints and every decision's sensory firing fractions x, neural command a, motor probabilities π, routing c, prediction, reward, motor traces, and all 60 post-update weights. At occupied address (i,j),
+
+    E_tij = x_ti ([a_t=j] − π_tj)
+    H_tkij = .6 H_(t−1)kij + c_tk E_tij
+    Q_tkij = .38 (r_t − prediction_t) H_tkij
+    W_after = clip(W_before + Q, −5, 5)
+
+H starts at zero each episode. The verifier requires exact equality of recorded E, H and weight transitions and checks the end weights against every checkpoint. Per-event changes are first differences of the weight history with initial state in start. Weak means c ≤ .10 for a particular pathway at that decision, since the soft gate has no exactly silent pathway in general. Count weak opportunities and nonzero writes and their share of absolute realized weight movement. To measure carry, split H additively according to which route was largest when each contributing tag was emitted, resolving ties toward index 0. The cross component contains tag terms from source decisions with a different leading route than the current one. Report the sum of absolute cross components of Q divided by the sum of absolute Q, before clipping. This measures persistence past route changes, not copying tags between banks. Components can cancel. Report switches within episodes only.
+
+A credited success at step t has an observed positive reward at t+1 in the same episode, given this world's delayed food payment. No final pending food is counted. This retrospective filter is examiner-only. It excludes collision avoidance and may favor incidental actions. For a single contact, v = c_k x_i W_before,kij. Its exact contribution to the chosen action log probability relative to deleting just that coefficient at that decision is
+
+    L = [a=j] v + log(1 + π_j (exp(−v) − 1)).
+
+Compute support as the stage mean L over credited actions. Compute g as mean c_k E_ij over these same actions. If there is no credited action, assign zero support and zero slope, perform no score-selected changes and retain the seed. The first-order damage score for a later realized update is −g ΔW. A positive projection suggests reduced likelihood on old successes. This linear diagnostic alone cannot establish a change in navigation return.
+
+## Causal checks
+
+At each returning rule compare the most recent trained checkpoint for it to the last intervening checkpoint. In zero-based indices these are 0→1 for A, 1→2 for B, 2→4 for A. Use two new held layouts and matched motor clock draws in group 8300, with the same worlds for all arms and cells within a seed. Hash the protected state at every reset and after every transition plus branch endpoints, check bank-derived efficacy, reconstruct branch-start hashes from saved checkpoints, verify held world replay and motor races, and verify training observations and rewards. All branches use the historical frozen autonomous gate. Evaluate interventions on copies only.
+
+* **Prior lesions.** Zero up to five positive highest-support coefficients of the earlier checkpoint, keeping its mask. Compare against unchanged prior and random deletions with identical counts per bank among used contacts.
+* **Later restoration.** Starting from the later checkpoint restore up to five positive largest cumulative damage scores to the earlier coefficient values. Compare against unchanged later, same-count per-bank random restoration, and restoration at the same addresses in the opposite bank.
+* **Conflicting co-use.** Rank individual bank coefficients by mean max(0, −g_old g_intervening) over intervening stages. Restore up to five positive highest scores. Compare against unchanged later and same-count per-bank random restoration. For both restoration rankings require nonzero local score at least once in both windows. Controls sample uniformly without replacement and can overlap the target. Stable ordering breaks ties. Checkpoint controls match counts and banks, not change magnitudes. The opposite-bank contrast tests address specificity, not a network with separate sensory and motor populations.
+* **Fixed-trajectory removals.** Sequentially reapply the original recorded Q from the prior checkpoint with clipping. Compare the later checkpoint to separate replays omitting weak-route writes, or subtracting only the cross component. Separately remove the top positive damage events up to 1% (rounded down) of nonzero realized contact-time writes. The random removal matches counts by bank and empirical decile of absolute realized change. Events and controls can overlap. Replaying Q retains original experience, scores, routing and errors. It is a parameter intervention followed by closed-loop evaluation, not retraining from a changed trajectory.
+
+Average each arm over the three returns within seed. For 11 paired contrasts use 20,000 paired percentile bootstrap draws and 50,000 two-sided sign flips with plus-one correction, RNG 1628300, Holm family .05. Require an interval excluding zero, correct direction, and adjusted p below .05 to support a directional effect. Use prior minus lesion, random lesion minus lesion, damage restoration minus each of later, random restoration and opposite bank, shared restoration minus each of later and matched random, weak removal minus later, cross removal minus later, and targeted write removal minus each of later and matched random. No test-based controller selection. The two-episode diagnostic has limited precision.
+
+## Files
+
+From the staged project run `python -m experiments.motor_audit run ROOT --workers 3` then `python -m experiments.motor_audit analyze ROOT` with an unused ROOT. Append `--dev` to both for development. The result directory contains raw compressed trusted pickle archives and checksummed JSON metrics, contacts.csv (each earlier/later comparison and all 60 addresses), and summary.json. The event_index and control_index triples in each cell's selection refer to zero-based decision offset within the intervening stages, bank, and occupied address index into edges. To recover every write's score call decompose(d) on a loaded archive d and multiply the intervening change arrays elementwise by the negative prior g. Costs are per-process CPU, elapsed time and RSS high-water marks. Energy was not measured.

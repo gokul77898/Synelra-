@@ -64,3 +64,7 @@ The project has not yet established a field-level novel method or superiority ov
 ## Collaboration
 
 Experimental contributions that emphasize testable mechanisms, reproducibility, negative results and fair comparisons are welcome. Start with the research questions and propose a bounded shared experiment. The project does not currently assert an open-source software license; a code release and its license would be a separate decision.
+
+## Historical source snapshots
+
+[Reviewed historical source and original research reports](historical/README.md), including the standalone U5 report and U5.2 source. Raw checkpoints and original archives are private.

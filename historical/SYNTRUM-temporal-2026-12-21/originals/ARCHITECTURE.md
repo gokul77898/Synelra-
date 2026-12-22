@@ -1,0 +1,21 @@
+# Architecture
+
+## Neural substrate
+
+Brain integrates the two AdEx state equations by forward Euler at 0.5 ms. A numerical cutoff generates a discrete spike, voltage reset, refractory clamp and adaptation increment. The model uses one decaying current accumulator per cell as its dendritic approximation. Positive and negative outgoing signs implement excitatory and inhibitory populations. The exponential threshold includes a bounded firing-rate feedback term. Config exposes membrane, adaptation, synapse, topology and time parameters. The model follows the effective neuron formulation of [Brette and Gerstner](https://pubmed.ncbi.nlm.nih.gov/16014787/).
+
+Each source has 16 outgoing slots by default. Delay-indexed circular buffers carry signed current packets. Emission and delivery use the active edges. Membrane state, eligibility decay and pair updates use vectorized clock ticks. Storage is proportional to neuron count times slot count. A recent presynaptic spike followed by a postsynaptic spike increases excitatory weight. Reverse order depresses it. Timing is measured at emission. Coincident spikes contribute through prior traces only. Delayed scalar reward acts on a longer pair eligibility trace. Rate-dependent potentiation implements metaplasticity. Normalization shares a fixed strength budget across outgoing edges. Co-active cells can acquire a connection if a slot is free. Weak contacts are pruned periodically. Efficacy changes and topology changes are separate operations.
+
+## Memory and learning
+
+Memory keeps recent sensory and working buffers, bounded episodes and a decaying cue/outcome association store. Weighted overlap supports partial-cue recall. Replay stimulates the corresponding cells in the small conditioning circuits. Importance tags reduce depression and prevent pruning of strong consolidated contacts. Normalization can still redistribute their strength. Pickled checkpoints include delayed currents, refractory counters, RNG state and traces.
+
+The agent receives four neighboring tile categories and knows its preceding action. It never reads grid coordinates, a reward map or the future food location. A fixed one-hot population encoder converts visible categories into drive. Noisy background input and recurrent synapses generate activity between stimulus events. A local temporal-difference readout of spikes contributes to action values. The tabular controller and planner also receive observation categories. Their learned behavior cannot be attributed solely to the neural substrate.
+
+The world model estimates reward means and empirical next-observation distributions by state/action. Its prediction error combines absolute reward error and the probability mass missed on the observed transition. Declining error and visit counts supply exploration bonuses. Two-step lookahead follows the most frequent predicted successor per action and evaluates consequences using learned reward and discounted values. The benchmark's no-plan ablation removes this term. Experience replay updates tabular values between episodes. Embodied training records associative memories. Pattern replay and synaptic protection are exercised separately in conditioning experiments. This is a discrete predictive model. Hierarchical neural predictive coding and self-generated neural rollouts are open research work.
+
+## Environment and instrumentation
+
+The grid has four compass actions, obstacles, hidden nonlocal cells, expendable energy and renewable food. Resource reward arrives one step after collection. Layout B moves the wall. Initial position and resource placement vary by seed. Training operates on observations, actions, reward and termination. Evaluation clones the agent to isolate learning from probes.
+
+The local HTTP viewer samples actual completed sensory windows. It displays spiking cells, a rate heatmap, voltages, a subset of edge endpoints, cumulative births and deaths, memory counts, prediction error, reward and learning progress. The environment view is observer-only. CPU measures process-time change divided by wall-time change. Memory is process peak RSS. The gold return trace tracks training. Teal tracks one frozen-policy episode on a fixed held-out A seed. The dashboard inserts a short delay for viewing. Benchmarks run without that delay.

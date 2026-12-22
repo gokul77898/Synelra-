@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-21T10:44:06.316342+00:00",
+  "python": "3.15.3 (main, Dec  8 2026, 12:07:03) [Clang 21.0.0 (clang-2100.4.1.1)]",
+  "platform": "macOS-27.3-arm64-arm-64bit-Mach-O",
+  "numpy": "2.5.5",
+  "files": {
+    "DIVERSITY_PROTOCOL.md": "cfdd9f69ff7424f3eb420857f33b8dfaeb973cd9e44f2d81e12c2cac85fb9e71",
+    "diversity_check.py": "3a999ef974991b814686197d84a73d26e6ab1533c4ca81be0b3292869ef1722b",
+    "experiments/diverse_policy.hpp": "bab8af98d37ed3d648427aab76002375e6ea7bedfe6c187d114c46714737b2dd",
+    "experiments/diversity.cpp": "bbb2c0aa12736c930b3957e1e232f3331fbe4da27be968b07f8ab6ef0c03ebdb",
+    "experiments/diversity.py": "8d69991ebd7381126ccf86444c2a0e24f932613d8c8cd847f346d38b4f6c3a96",
+    "experiments/diversity_stats.py": "3ad243173b38232e16956d17ef09d69fcc93c2ab1f63ea62eecdd172201c52b9",
+    "experiments/reuse_data/registration.json": "42b74d1962c7fe29e1d15661d50a2badc899b12634c047206bb70ec57975196d"
+  }
+}

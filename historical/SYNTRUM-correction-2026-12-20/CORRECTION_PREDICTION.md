@@ -1,0 +1,40 @@
+# Can local signals predict correction or interference?
+
+This preregistered offline analysis tests whether local information available at one plasticity event predicts the **direction** of its causal effect. A large update might predict changed behavior without indicating whether that change helps. Predicting only the rate of ties cannot pass the gate. No counterfactual outcome, fitted coefficient, classifier or predicted score enters a controller in this experiment.
+
+## Data and model lock
+
+Use the sampling and paired branch outcomes in CORRECTION_PROTOCOL.md. Pool both controllers and both sampling strata with the same number of opportunities per seed. Fit on the 100 seeds 172000–172099 and test once on the separate 100 seeds 173000–173099. A whole seed and all its controllers, rollouts and opportunities remain on one side of the split. Development uses only 171000–171002, with the highest seed held out. It cannot authorize another phase.
+
+- Fit each horizon separately. Inputs are exactly the 20 local fields below. Use no identity for the task, rule, previous rule, stage, layout, sampling stratum, time, controller, seed, branch, contact address or pathway. No future score or branch feature is an input.
+- Use signed and absolute prediction error and its two moving averages, historical activity-based importance, present and preceding eligibility, prior pre/post coincidence plus current pre/post firing and motor probability, both reward history averages, current routing share, preceding change and its product with the proposal, activity deviation, and prior weight plus signed and absolute realized proposed displacement. These nine groups define descriptive leave-one-group-out refits. Motor probability and scalar errors require shared signals. All histories are causal. The motor displacement is available when the proposed step has been calculated, before its execution in the experimental branch.
+- Estimate feature means and population standard deviations on all fit opportunities for that horizon, floor the deviations at 1e−8, and apply those same transforms to test rows. Fit a linear ridge readout by weighted least squares. Minimize the weighted mean squared Euclidean residual plus 0.1 times the sum of squared non-intercept coefficients. Use an unpenalized intercept. No parameter tuning, feature selection or classifier selection on these data. Emit the training seed list, all transforms and coefficients and a SHA-256 manifest binding data, protocol, source and model before test evaluation. Refuse reuse of the output directory or a changed model.
+- Compare the full model against a fit-set majority classifier, nominal balanced chance, and the same ridge model restricted to signed and absolute error and signed and absolute proposed step. The latter measures how much the other local variables contribute beyond update magnitude and direction. For continuous regression compare against the fit mean and the restricted model. Conventional statistical classifiers are offline measurement instruments only.
+
+## Outcomes
+
+At 10, 50 and 100 decisions, compare full versus suppressed contact updates using cumulative matched return differences on the current mapping and the mean over all distinct prior mappings except the current one.
+
+1. Predict current sign on opportunities with nonzero current effect and previous sign on opportunities with nonzero prior effect. Code positive as 1 and negative as 2. Predict the four joint directions when both effects are nonzero. Joint classes 1 through 4 are (++), (+−), (−+) and (−−), current effect first. For these three directional targets, separately train one-hot output scores with equal total weight per observed class and predict the highest score. Ties in output scores use the smallest class number. Test exclusions apply only to the outcome-defined directional estimands, never to fitting the feature normalization or to all-event results. These are conditional sign tests and cannot by themselves establish absolute utility on every opportunity.
+2. Include every event in two separate unweighted one-hot fits. The regular five-class target adds class 5 if either mean difference is zero. The strict target uses classes 1–4 only when both independent halves of the rollout tape agree on the same nonzero joint class, otherwise 5. This is a replication sensitivity analysis with finite rollout noise. It does not yield a confidence interval per event. Report accuracy with a paired seed-resampling interval, macro recall where defined, confusion matrices (actual rows, predicted columns), counts and prevalence. Also fit unweighted ridge to the two raw effects and report mean, mean absolute effect, prediction RMSE and Pearson correlation when defined. Predicted scores are uncalibrated.
+3. Report accuracy, macro recall and counts for each controller and each sampling strategy separately. Report grouped feature omissions as descriptive changes in macro recall relative to the full model, with unchanged hyperparameters. Dependence among features precludes causal attribution. Neither these summaries nor the strict labels select any mechanism.
+
+## Inference and precommitted gate
+
+Measure directional discrimination by macro recall, the unweighted mean of class-specific correct fractions, pooled over qualifying opportunities. Compare full macro recall to 1/K for K classes (the score of any constant classifier with all classes observed) and to the simple four-input readout. For eligibility each class must appear in at least 20 different fit seeds and 20 different test seeds, so that a small set of histories cannot determine a rare class. Otherwise report counts and descriptive scores, make no directional inference and assign p = 1 for that endpoint in the family.
+
+Use 20,000 paired multinomial bootstrap draws resampling whole test seeds with replacement, NumPy default RNG seed 170218. Recompute macro recalls from resampled class counts and true positives, keeping both arms and all opportunities together. Report pointwise 95% percentile bounds for each eligible score and its paired contrasts. For observed contrast d and bootstrap estimates d*, approximate two-sided p with (1 + count(|d* − d| ≥ |d| − 1e−12)) / 20001. Use Holm adjustment across 18 directional contrasts (three horizons × three targets × two comparisons). This centered bootstrap is approximate with finite clusters. Intervals condition on the locked fit and simulator design.
+
+**The 100-step gate requires all six tests** for both individual signs and their joint class to favor the full local model, with a pointwise lower bound strictly above zero and adjusted p below .05. Requiring both signs, their combination and advantage beyond simple signals targets sustained interference rather than transient action flips. No earlier horizon, high tie accuracy, subgroup, omission or regression result overrides a failure. Failure limits the claim to these sampled effects, inputs, models and precision. Success permits a separate registered intervention test, with no assumption of behavioral improvement.
+
+## Commands and records
+
+Run from a fresh study root. After collecting fit events and locking the prediction source, run the fit command before producing test events. The test command checks the model lock and reads only the specified test rows as evaluation data.
+
+```sh
+env/bin/python -m experiments.correct_predict dev
+env/bin/python -m experiments.correct_predict fit
+env/bin/python -m experiments.correct_predict test
+```
+
+Each phase writes under experiments/correction/<phase>/prediction. The fit folder records model.json and lock.json. The test folder records predictions.csv, report.json including subgroup and omission scores, and gate.json with the test data digest, locked model digest and every corrected contrast. Scores and class counts in report.json give exact class prevalence by dividing counts by n. Directional comparisons compare full versus suppressed updates. Half updates remain a separate dose check in the experimental report.

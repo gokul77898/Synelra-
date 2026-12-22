@@ -1,0 +1,38 @@
+from pathlib import Path
+import subprocess
+s=Path('brain4.cpp').read_text()
+s=s.replace('Learned before=b->l;', '''// Capture assigned experimental arm, never consult world data in neural updates.
+ int arm=flags&(65536|262144|524288|1048576|2097152|8388608);
+ flags &= ~arm;
+ Learned before=b->l;''')
+s=s.replace('b->observe(o,learn,flags,m);if(flags&536870912)', '''double errorPrior=b->t.novel;
+     b->observe(o,learn,flags,m);
+     double err=0,change=0;
+     for(int h=0;h<N;h++){
+       double d=b->t.on[h]-b->t.pred[h];
+       err+=d*d/N;
+       change+=std::abs(b->t.on[h]-b->t.prev[h])/N;
+     }
+     double score=err/(.025+errorPrior);
+     if(arm&65536)score=change;
+     if(arm&262144)score=err;
+     if(!(*std::max_element(b->t.u,b->t.u+4)>.5))score=0;
+     double intensity=(arm&524288)?std::clamp((score-THRESH)/SPAN,0.,1.):0.;
+     if(intensity>0){
+       for(double &x:b->t.a)x*=1-intensity;
+       for(double &x:b->t.b)x*=1-intensity;
+       b->t.pool+=intensity*(1-b->t.pool);
+       if(arm&1048576){
+         for(double &x:b->t.u)x*=1-intensity;
+         for(double &x:b->t.prev)x*=1-intensity;
+         b->t.feedback*=1-intensity;b->t.density*=1-intensity;
+       }
+     }
+     if(flags&536870912)''')
+s=s.replace('z[78]=b->l.swaps;z[79]=b->t.novel;', 'z[78]=score;z[79]=intensity;')
+s=s.replace('delivered,learn,flags,eta,m','delivered,learn,flags|arm,eta,m')
+s=s.replace('         l.utility[j]=','''         double scale=(flags&2097152)?1./(1+300*l.utility[j]):(flags&8388608?.8:1.);
+         l.utility[j]=''').replace('+eta*r*e,4','+eta*scale*r*e,4')
+s=s.replace('THRESH','((arm&65536)?.19:(arm&262144)?.11:1.55)').replace('SPAN','((arm&65536)?.12:(arm&262144)?.08:1.)')
+Path('brain5.cpp').write_text(s)
+subprocess.run('clang++ -O3 -std=c++17 -ffp-contract=off -fno-strict-aliasing -dynamiclib brain5.cpp -o brain5.dylib'.split(),check=True)
