@@ -1,33 +1,30 @@
 # Evidence and reproducibility status
 
-This is a research-documentation release. Numerical values are transcribed from reported project experiments. It is **not** a reproducible computational release yet: the original source archives, checkpoints and raw artifacts are not present in this repository and have not been independently verified here. Do not treat these files as the original reports or the outputs of an actual rerun.
+This repository includes curated source snapshots, original reports and summary documentation from reported project experiments. This is not yet an independently reproduced computational release: the original archives, complete raw files and checkpoints are not public, and no clean computational replay was performed during publication. The summaries are not a substitute for the original reports.
 
-## Original artifact inventory (reported)
+## Original report and source index
 
-| Cycle | Expected research materials | Current repository status |
+| Cycle | Public curated source and reports | Original data |
 |---|---|---|
-| U3 | U3_RESULTS.md, U3_ARCHITECTURE.md, U3_EQUATIONS.md, U3_INTERFERENCE_ANALYSIS.md, U3_FAILURE_ANALYSIS.md, U3_SOURCE.zip, runs, U3_NEXT_RESEARCH_DIRECTION.md | Not included |
-| U4 | U4_RESULTS.md, U4_ARCHITECTURE.md, U4_TRAJECTORIES.svg, U4_INTERFERENCE.md, U4_TRANSFER.md, U4_SOURCE.zip, data4 | Not included |
-| U5.1 | U51_RESULTS.md, U51_METHODS.md, U51_PROTOCOL.md, u51-stats.csv, U51_SOURCE.zip, runs51, U51_REPRODUCE.md | Not included |
-| U5.2 | U52_RESULTS.md, U52_METHODS.md, U52_FINAL_TABLES.md, U52_REP_TABLES.md, U52_PROTOCOL.md, U52_SOURCE.zip, runs52, U52_REPRODUCE.md | Not included |
+| U3 | [Snapshot](../historical/SYNTRUM-U3/) · [Results](../historical/SYNTRUM-U3/U3_RESULTS.md) | Original source ZIP and runs kept private |
+| U4 | [Snapshot](../historical/SYNTRUM-U4/) · [Results](../historical/SYNTRUM-U4/U4_RESULTS.md) | Original source ZIP and data4 kept private |
+| U5 | [Snapshot](../historical/SYNTRUM-U5/) · [Results](../historical/SYNTRUM-U5/U5_RESULTS.md) | Original source ZIP and runs5 kept private |
+| U5.1 | [Snapshot](../historical/SYNTRUM-U51/) · [Results](../historical/SYNTRUM-U51/U51_RESULTS.md) | Original source ZIP and runs51 kept private |
+| U5.2 | [Snapshot](../historical/SYNTRUM-U52/) · [Results](../historical/SYNTRUM-U52/U52_RESULTS.md) · [Reproduction instructions](../historical/SYNTRUM-U52/U52_REPRODUCE.md) | Original source ZIP, runs52 and lag52 kept private |
 
-The file names in this table identify the reported original artifacts for later archival. They are not links to existing files in this repository. The summary U52_RESULTS.md in this documentation is not the original raw report.
+The [historical source index](../historical/README.md) includes 17 experiment snapshots. The U5.2 guide states that the original source archive excludes runs52 and lag52; retain them separately for exact replay. The curated files deliberately omit binaries, raw checkpoints, logs, private manifests and certain other non-source artifacts. Personal absolute home paths in documentation were replaced with a portable placeholder. Original archive hashes apply to the original artifacts, not the curated public copy. No software license has been selected or asserted.
 
-## Before releasing an executable research package
+## Before claiming independent reproducibility
 
-1. Gather and review original source archives and data/checkpoints, licenses, dependencies and third-party assets. Remove credentials, personal file paths and unrelated private material; do not distribute restricted data.
-2. Record version/commit, exact dependency versions, command lines and hardware, compute and memory budgets.
-3. Archive development, final and independent replication seed lists and predeclared criteria. Preserve all failure logs and original artifacts; never replace failed results silently.
-4. Record integrity manifests and verification hashes; publish only confirmed hashes generated from the actual files.
-5. Test a clean installation and run small smoke tests, then run the locked U5.2 protocol and compare numerical results within justified tolerances.
-6. Verify frozen learning, label-removal and shuffled-feedback controls. Distinguish actual learned behavior from recorded event accuracy.
-7. Report confidence intervals, effect sizes, multiple-comparison correction, all failed experiments and any corrections.
-8. Include code, data or sufficient exact reproduction instructions, subject to author authorization and licenses.
-
-No raw code, data or checkpoints have been published as part of the current documentation. No software license has been selected or asserted. Future replication is important before any broad claim or peer-reviewed submission.
+1. Restore the original source archive and exact experiment evidence, including runs52 and lag52, and verify their recorded checksums.
+2. Record version/commit, dependency versions, commands and hardware; the original U5.2 protocol used macOS ARM64.
+3. Preserve development, final and independent replication seed lists, preregistered criteria, failed runs and corrections.
+4. Test a clean installation and a development-seed smoke test, then run the locked U5.2 protocol and compare numerical results within justified tolerances.
+5. Verify frozen learning, label-removal and shuffled-feedback controls. Distinguish learned behavior from recorded event accuracy.
+6. Report confidence intervals, effect sizes, multiple-comparison correction, all failures and corrections.
 
 ## Publication readiness
 
-A top-tier algorithm contribution requires a precise new mechanism, a matched comparison against relevant prior research, demonstrated retention and positive transfer, causal ablations, and reproducible evidence. Narrow diagnostic findings about when a small network cannot retrieve already learned information may support a more modest findings paper. No universal formal readiness score or acceptance probability is claimed.
+A top-tier algorithm contribution requires a precise novel mechanism, matched baselines, demonstrated retention and positive transfer, causal ablations, and reproducible evidence. Narrow findings about when a small network cannot retrieve already learned information may support a more modest findings paper. No universal formal readiness score or acceptance probability is claimed.
 
 [NeurIPS reproducibility and research checklist](https://neurips.cc/public/guides/PaperChecklist).

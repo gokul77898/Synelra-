@@ -68,7 +68,7 @@ Verification: 259 corrected comparisons; 1,000 frozen checkpoint replays; 17,856
 
 ## U5.1: temporal regulation and retrieval
 
-A standalone U5 result is not available in the research summary. U5.1 was reported complete with 100 fresh independent seeds. Original U5.1 cohort:
+The [original standalone U5 report](../historical/SYNTRUM-U5/U5_RESULTS.md) documents 100 paired fresh seeds, delayed reward after unannounced switching 38.3% to 52.2%, and failure to meet the full research targets. U5.1 was reported complete with 100 fresh independent seeds. Original U5.1 cohort:
 
 | Metric | Target | Achieved |
 |---|---:|---:|

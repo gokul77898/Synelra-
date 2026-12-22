@@ -46,6 +46,6 @@ Adding an equally salient cue made credit assignment select the distractor every
 
 ## Limits
 
-No claim of universal retention, genuine causal discrimination, positive transfer, new field-level algorithm, or lower cost relative to Transformers follows. Raw checkpoints and executable source are not included in this initial documentation release. The above values are reported rather than independently reproduced here.
+No claim of universal retention, genuine causal discrimination, positive transfer, new field-level algorithm, or lower cost relative to Transformers follows. Curated [U5.2 source and reports](../historical/SYNTRUM-U52/) are public; the original source ZIP, raw checkpoints and experiment evidence are not public. The above values are reported rather than independently reproduced here.
 
 See [U5.3 proposed protocol](U53_PROTOCOL.md).

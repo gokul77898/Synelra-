@@ -1,6 +1,6 @@
 # SYNELRA — Brain-inspired continual learning research
 
-> **Research prototype · December 2026 · Documentation release**
+> **Research prototype · December 2026 · Historical source and documentation release**
 
 Synelra (previously SYNTRUM in the experiment reports) explores whether a small spiking neural network can learn from experience through local, reward-modulated plasticity, preserve prior skills, and adapt to unfamiliar situations. The long-term goal is a sample-efficient, low-cost continuously learning system that discovers useful cause-and-effect relationships without being taught every task.
 
@@ -48,9 +48,9 @@ Correct delayed-credit recording was restored for tested clean delays from 1 to 
 
 ## Release scope
 
-This repository currently contains research documentation, not a runnable implementation. Historical source archives, checkpoints, full run logs and evaluation manifests are not included in this initial release. Results from the original controlled experiments are explicitly labeled as reported. Do not infer source-code availability, a trained model, independent replication, broad general intelligence, guaranteed retention or a cost advantage from this README.
+This repository contains curated historical source snapshots and original research reports, alongside the summary documentation. Full original source archives, raw checkpoints, run logs and private evidence are not publicly included. The source has not been independently built or replayed as part of this publication. Do not infer a trained model, independent replication, broad general intelligence, guaranteed retention or a cost advantage from this README.
 
-The project has not yet established a field-level novel method or superiority over state-of-the-art conventional architectures. A standalone U5 report is unavailable in the research summary; U5.1 and U5.2 are documented separately. U5.3 is a proposed next experiment, not a completed result.
+The project has not yet established a field-level novel method or superiority over state-of-the-art conventional architectures. The [original standalone U5 report](historical/SYNTRUM-U5/U5_RESULTS.md), U5.1 and U5.2 are preserved separately. U5.3 is a proposed next experiment, not a completed result.
 
 ## Research documentation
 
@@ -63,7 +63,7 @@ The project has not yet established a field-level novel method or superiority ov
 
 ## Collaboration
 
-Experimental contributions that emphasize testable mechanisms, reproducibility, negative results and fair comparisons are welcome. Start with the research questions and propose a bounded shared experiment. The project does not currently assert an open-source software license; a code release and its license would be a separate decision.
+Experimental contributions that emphasize testable mechanisms, reproducibility, negative results and fair comparisons are welcome. Start with the research questions and propose a bounded shared experiment. The project does not currently assert an open-source software license; public visibility does not constitute an open-source license.
 
 ## Historical source snapshots
 

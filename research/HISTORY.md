@@ -2,7 +2,7 @@
 
 ## Status and provenance
 
-This chronology synthesizes the experiment reports available to the project as of December 22, 2026. Values are reported, not independently reconstructed here. Some historical records contain preliminary or exploratory measurements; we keep their scope explicit. Source archives and raw evidence have not yet been released in this repository.
+This chronology synthesizes the experiment reports available to the project as of December 22, 2026. Values are reported, not independently reconstructed here. Some historical records contain preliminary or exploratory measurements; we keep their scope explicit. Curated historical source and original reports are available in [historical snapshots](../historical/README.md); full original archives and raw evidence are not public.
 
 ## 1. Foundation (December 17)
 
@@ -52,7 +52,7 @@ In a distinct eight-task-family frozen evaluation, neither controller satisfied 
 
 U1 established a one-network six-task test. U2 identified shared-synapse interference and negative transfer. U3 tested context-dependent influences on existing connections. U4 removed supplementary sensory-preview dependence and detected useful internal context but remained fragile at transitions. U5.1 and U5.2 tested transient-state regulation and delayed credit assignment.
 
-See [unified results](UNIFIED_RESULTS.md) and [U5.2 results](U52_RESULTS.md). A standalone U5 result is not available in the accessible summary, so no U5 numbers are fabricated.
+See [unified results](UNIFIED_RESULTS.md) and [U5.2 results](U52_RESULTS.md). The [original standalone U5 report](../historical/SYNTRUM-U5/U5_RESULTS.md) documents 100 paired fresh seeds: in its unannounced-switch comparison, delayed reward improved from 38.3% to 52.2%, but the detector and preservation targets were not met. U5.1 and U5.2 use distinct protocols; do not equate their metrics.
 
 ## Current research focus
 
