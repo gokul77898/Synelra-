@@ -1,6 +1,6 @@
 # U5.3 — proposed causal credit assignment protocol
 
-**Status: proposed, not executed.** Preregister after inspecting actual U5.2 source, protocol and raw data, before selecting or evaluating the final implementation. No new capabilities or network expansion.
+**Historical proposal, retained unchanged in substance.** U5.3 was subsequently executed; see the [actual registered protocol](2026-12-26/U53_PROTOCOL.md) and [actual reported results](2026-12-26/U53_RESULTS.md). The following text describes the original proposal. Preregister after inspecting actual U5.2 source, protocol and raw data, before selecting or evaluating the final implementation. No new capabilities or network expansion.
 
 ## Research question
 

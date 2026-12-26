@@ -1,4 +1,4 @@
-# Unified learning results (U1–U5.1)
+# Unified learning results (U1–U5.5)
 
 **Reported measurements, not independent replication.** The six tasks are navigation, delayed recall, temporal recognition, delayed reward association, alternating actions, and resource allocation. Retention should be reported with absolute performance and the acquisition baseline; ratios above 100% can reflect improved performance and are not guarantees of flawless memory. Compare protocols only when interaction budgets and evaluation settings are matched.
 
@@ -84,4 +84,14 @@ The initially reported 26.4% stored-event attribution was subsequently diagnosed
 
 Reported verification: 176 corrected comparisons; 3,500 checkpoint hashes; 1,200 frozen replays; 543 artifact checksums; clean rebuild; peak monitored training memory ~1.08 GiB.
 
-Next: [U5.2](U52_RESULTS.md).
+## U5.2–U5.5: later controlled credit experiments
+
+See [U5.2](U52_RESULTS.md) and the [December 26 experimental release](2026-12-26/README.md). Later tables distinguish single-world attribution, rewarding actions, and the continuously mixed six-task stream, with matched exposure and separate primary and replication cohorts.
+
+| Cycle | Selected reported result | Important failure |
+|---|---|---|
+| U5.3 | Controlled event identification 94.54% | Rewarding action only 53.61%; mixed recall and alternation deteriorated |
+| U5.4 | Matched full-exposure rewarding actions 69.07% → 92.93% | Mixed delayed reward 39.26% → 27.82% |
+| U5.5 | Matched mixed delayed-event attribution 0.85% → 63.30%; replication 64.53% | Mixed delayed-reward accuracy 33.26%; improvement did not replicate statistically; heuristic beat the learned timing rule |
+
+These are different endpoints and cohorts; do not combine them into one learning score.

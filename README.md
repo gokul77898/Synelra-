@@ -1,6 +1,6 @@
 # SYNELRA — Brain-inspired continual learning research
 
-> **Research prototype · December 2026 · Historical source and documentation release**
+> **Research prototype · Updated December 26, 2026 · Completed research cycles through U5.5**
 
 Synelra (previously SYNTRUM in the experiment reports) explores whether a small spiking neural network can learn from experience through local, reward-modulated plasticity, preserve prior skills, and adapt to unfamiliar situations. The long-term goal is a sample-efficient, low-cost continuously learning system that discovers useful cause-and-effect relationships without being taught every task.
 
@@ -27,14 +27,25 @@ This is not a production model, a claim of human-like intelligence, or evidence 
 | U4 | Internal context decoding reached 62.8% at decision three vs 16.7% chance | Interference increased 38.5% vs U3; uninterrupted changes degraded delayed reward |
 | U5.1 | Frozen-state intervention identified a memory retrieval failure | All overall research targets missed |
 | U5.2 | 100 final + 20 replication seeds; clean delayed-credit attribution 100%, competing cues 0% | Causal credit under distraction, stable mixed-task performance and transfer |
+| U5.3 | Controlled causal event identification 94.54% (94.87% replication) | Rewarding action only 53.61%; mixed skills deteriorated |
+| U5.4 | Matched full-budget rewarding-action selection 69.07% → 92.93% | Delayed reward 39.26% → 27.82% |
+| U5.5 | Mixed delayed-event attribution 0.85% → 63.30% (64.53% replication) | Mixed delayed-reward accuracy 33.26%; behavioral gain failed corrected replication |
 
 These are **reported experimental measurements** from the project's research records, not independent replications by the author of this documentation. The individual benchmarks, unified-task experiments and later matched comparisons have different protocols; their percentages are not interchangeable.
 
-## Current verdict: U5.2
+## Earlier diagnostic: U5.2
 
 The network sometimes retains useful knowledge but its regulation mechanism prevents retrieval. In the matched frozen-weight study, disabling regulation raised temporal accuracy from 28.80% to 81.47%. Removing just one erroneous suppression event raised it to 70.68%. These interventions support a specific retrieval diagnosis, not a universal cure for forgetting.
 
 Correct delayed-credit recording was restored for tested clean delays from 1 to 256 steps. With an equally salient competing cue, correct attribution was 0%. This indicates a remaining dependence on recency and salience rather than demonstrated causal discrimination. The overall research objective remains unmet.
+
+## Current verdict: U5.5
+
+The latest completed local cycle used 100 primary and 20 separate replication seeds. It improved **timing of event attribution**, but the learned timing rule did not beat a simpler heuristic and a shuffled-feedback control was competitive. On the six-task stream the behavioral gain was not statistically reliable on replication, navigation regressed, and one-event motor updates rarely changed the next choice. In isolation the delayed-reward task reached 97.41% (98.07% replication); the mixed context remains the bottleneck.
+
+**Immediate next diagnostic:** determine whether the first motor decision has sufficient observable information to distinguish incompatible rules, and separately measure the effects of event storage, selection and motor modification. No network expansion is justified by U5.5.
+
+[U5.3–U5.5 detailed release](research/2026-12-26/README.md) · [Actual U5.5 equations](research/2026-12-26/U55_METHODS.md) · [U5.5 results](research/2026-12-26/U55_RESULTS.md)
 
 ## Research roadmap
 
@@ -50,14 +61,15 @@ Correct delayed-credit recording was restored for tested clean delays from 1 to 
 
 This repository contains curated historical source snapshots and original research reports, alongside the summary documentation. Full original source archives, raw checkpoints, run logs and private evidence are not publicly included. The source has not been independently built or replayed as part of this publication. Do not infer a trained model, independent replication, broad general intelligence, guaranteed retention or a cost advantage from this README.
 
-The project has not yet established a field-level novel method or superiority over state-of-the-art conventional architectures. The [original standalone U5 report](historical/SYNTRUM-U5/U5_RESULTS.md), U5.1 and U5.2 are preserved separately. U5.3 is a proposed next experiment, not a completed result.
+The project has not yet established a field-level novel method or superiority over state-of-the-art conventional architectures. The [original standalone U5 report](historical/SYNTRUM-U5/U5_RESULTS.md), U5.1 and U5.2 are preserved separately. U5.3–U5.5 have been completed locally; their public documentation is released separately, while their complete source archives and raw data remain private. U5.5 source ZIP and final checksum manifest were not present in the inspected local directory during publication.
 
 ## Research documentation
 
 - [Research history](research/HISTORY.md)
 - [Unified learning results](research/UNIFIED_RESULTS.md)
 - [U5.2 retrieval and credit-assignment evidence](research/U52_RESULTS.md)
-- [U5.3 proposed protocol](research/U53_PROTOCOL.md)
+- [U5.3 original proposed protocol (historical)](research/U53_PROTOCOL.md)
+- [U5.3–U5.5 completed results, methods, registered protocols and figures](research/2026-12-26/README.md)
 - [Evidence and reproducibility](research/REPRODUCIBILITY.md)
 - [Related research](research/REFERENCES.md)
 

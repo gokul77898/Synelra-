@@ -1,6 +1,6 @@
 # Historical SYNTRUM research source and reports
 
-Curated source and documentation snapshots from 17 local experiment folders, preserving earlier versions separately. Latest reported experiment: U5.2; U5.3 is proposed, not executed here.
+Curated source and documentation snapshots from 17 local experiment folders, preserving earlier versions separately. Most recent source snapshot included here: U5.2. The later U5.3–U5.5 experiment documentation is available in the [December 26 release](../research/2026-12-26/README.md); their full source and raw evidence are not part of this historical directory.
 
 Raw results, checkpoints, binary libraries, original ZIPs, logs, private manifests, and internal agent instructions are excluded. Exact reproduction may require private artifacts and original macOS ARM64 tooling. Historical reports retain their original limitations. Personal absolute home paths in documentation were replaced with `$HOME`. No license is asserted.
 

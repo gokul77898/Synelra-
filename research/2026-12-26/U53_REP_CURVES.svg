@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1130" height="720" viewBox="0 0 1130 720" role="img" aria-label="SYNTRUM learning over 144 outcomes in E and J">
+<rect width="1130" height="720" fill="#f8fafc"/>
+<g font-family="Helvetica Neue, sans-serif" fill="#102942">
+<text x="45" y="42" font-size="15" fill="#365871" font-weight="600">SYNTRUM   /   U5.3     •     Replication, 20 seeds</text>
+<text x="45" y="84" font-size="31" fill="#102942" font-weight="600">Finding the responsible event and earning the reward</text>
+<path d="M48,116 L73,116" stroke="#0c7569" stroke-width="1"/>
+<text x="81" y="121" font-size="15" fill="#0c7569" font-weight="600">U5.3</text>
+<path d="M166,116 L191,116" stroke="#c34c22" stroke-width="1"/>
+<text x="199" y="121" font-size="15" fill="#c34c22" font-weight="600">U5.2</text>
+<path d="M285,116 L310,116" stroke="#5c60ac" stroke-width="1"/>
+<text x="318" y="121" font-size="15" fill="#5c60ac" font-weight="600">Random credit</text>
+<text x="710" y="121" font-size="15" fill="#496176" font-weight="400">Each point averages 24 consecutive outcomes.</text>
+<text x="90" y="167" font-size="17" fill="#102942" font-weight="600">Equal contrast   /   Event identified</text>
+<path d="M90,353 L530,353" stroke="#d0d9df" stroke-width="1"/>
+<text x="42" y="358" font-size="13" fill="#536678" font-weight="400">0%</text>
+<path d="M90,313.0 L530,313.0" stroke="#d0d9df" stroke-width="1"/>
+<text x="42" y="318.0" font-size="13" fill="#536678" font-weight="400">25%</text>
+<path d="M90,273.0 L530,273.0" stroke="#d0d9df" stroke-width="1"/>
+<text x="42" y="278.0" font-size="13" fill="#536678" font-weight="400">50%</text>
+<path d="M90,233.0 L530,233.0" stroke="#d0d9df" stroke-width="1"/>
+<text x="42" y="238.0" font-size="13" fill="#536678" font-weight="400">75%</text>
+<path d="M90,193.0 L530,193.0" stroke="#d0d9df" stroke-width="1"/>
+<text x="42" y="198.0" font-size="13" fill="#536678" font-weight="400">100%</text>
+<text x="80" y="375" font-size="13" fill="#536678" font-weight="400">24</text>
+<text x="168" y="375" font-size="13" fill="#536678" font-weight="400">48</text>
+<text x="256" y="375" font-size="13" fill="#536678" font-weight="400">72</text>
+<text x="344" y="375" font-size="13" fill="#536678" font-weight="400">96</text>
+<text x="432" y="375" font-size="13" fill="#536678" font-weight="400">120</text>
+<text x="520" y="375" font-size="13" fill="#536678" font-weight="400">144</text>
+<polyline points="90,275.00 178,272.00 266,273.67 354,272.33 442,273.00 530,269.33" stroke="#5c60ac" stroke-width="2.8" fill="none"/>
+<circle cx="90" cy="275.00" r="3.3" fill="#5c60ac"/>
+<circle cx="178" cy="272.00" r="3.3" fill="#5c60ac"/>
+<circle cx="266" cy="273.67" r="3.3" fill="#5c60ac"/>
+<circle cx="354" cy="272.33" r="3.3" fill="#5c60ac"/>
+<circle cx="442" cy="273.00" r="3.3" fill="#5c60ac"/>
+<circle cx="530" cy="269.33" r="3.3" fill="#5c60ac"/>
+<polyline points="90,269.33 178,270.67 266,273.33 354,271.00 442,284.00 530,269.67" stroke="#c34c22" stroke-width="2.8" fill="none"/>
+<circle cx="90" cy="269.33" r="3.3" fill="#c34c22"/>
+<circle cx="178" cy="270.67" r="3.3" fill="#c34c22"/>
+<circle cx="266" cy="273.33" r="3.3" fill="#c34c22"/>
+<circle cx="354" cy="271.00" r="3.3" fill="#c34c22"/>
+<circle cx="442" cy="284.00" r="3.3" fill="#c34c22"/>
+<circle cx="530" cy="269.67" r="3.3" fill="#c34c22"/>
+<polyline points="90,254.33 178,219.33 266,202.33 354,195.33 442,193.67 530,193.00" stroke="#0c7569" stroke-width="2.8" fill="none"/>
+<circle cx="90" cy="254.33" r="3.3" fill="#0c7569"/>
+<circle cx="178" cy="219.33" r="3.3" fill="#0c7569"/>
+<circle cx="266" cy="202.33" r="3.3" fill="#0c7569"/>
+<circle cx="354" cy="195.33" r="3.3" fill="#0c7569"/>
+<circle cx="442" cy="193.67" r="3.3" fill="#0c7569"/>
+<circle cx="530" cy="193.00" r="3.3" fill="#0c7569"/>
+<text x="632" y="167" font-size="17" fill="#102942" font-weight="600">Equal contrast   /   Reward earned</text>
+<path d="M632,353 L1072,353" stroke="#d0d9df" stroke-width="1"/>
+<text x="584" y="358" font-size="13" fill="#536678" font-weight="400">0%</text>
+<path d="M632,313.0 L1072,313.0" stroke="#d0d9df" stroke-width="1"/>
+<text x="584" y="318.0" font-size="13" fill="#536678" font-weight="400">25%</text>
+<path d="M632,273.0 L1072,273.0" stroke="#d0d9df" stroke-width="1"/>
+<text x="584" y="278.0" font-size="13" fill="#536678" font-weight="400">50%</text>
+<path d="M632,233.0 L1072,233.0" stroke="#d0d9df" stroke-width="1"/>
+<text x="584" y="238.0" font-size="13" fill="#536678" font-weight="400">75%</text>
+<path d="M632,193.0 L1072,193.0" stroke="#d0d9df" stroke-width="1"/>
+<text x="584" y="198.0" font-size="13" fill="#536678" font-weight="400">100%</text>
+<text x="622" y="375" font-size="13" fill="#536678" font-weight="400">24</text>
+<text x="710" y="375" font-size="13" fill="#536678" font-weight="400">48</text>
+<text x="798" y="375" font-size="13" fill="#536678" font-weight="400">72</text>
+<text x="886" y="375" font-size="13" fill="#536678" font-weight="400">96</text>
+<text x="974" y="375" font-size="13" fill="#536678" font-weight="400">120</text>
+<text x="1062" y="375" font-size="13" fill="#536678" font-weight="400">144</text>
+<polyline points="632,299.00 720,289.33 808,272.00 896,268.00 984,257.67 1072,250.67" stroke="#5c60ac" stroke-width="2.8" fill="none"/>
+<circle cx="632" cy="299.00" r="3.3" fill="#5c60ac"/>
+<circle cx="720" cy="289.33" r="3.3" fill="#5c60ac"/>
+<circle cx="808" cy="272.00" r="3.3" fill="#5c60ac"/>
+<circle cx="896" cy="268.00" r="3.3" fill="#5c60ac"/>
+<circle cx="984" cy="257.67" r="3.3" fill="#5c60ac"/>
+<circle cx="1072" cy="250.67" r="3.3" fill="#5c60ac"/>
+<polyline points="632,303.33 720,289.00 808,272.33 896,257.00 984,258.67 1072,251.67" stroke="#c34c22" stroke-width="2.8" fill="none"/>
+<circle cx="632" cy="303.33" r="3.3" fill="#c34c22"/>
+<circle cx="720" cy="289.00" r="3.3" fill="#c34c22"/>
+<circle cx="808" cy="272.33" r="3.3" fill="#c34c22"/>
+<circle cx="896" cy="257.00" r="3.3" fill="#c34c22"/>
+<circle cx="984" cy="258.67" r="3.3" fill="#c34c22"/>
+<circle cx="1072" cy="251.67" r="3.3" fill="#c34c22"/>
+<polyline points="632,304.00 720,293.33 808,279.33 896,264.33 984,249.00 1072,235.33" stroke="#0c7569" stroke-width="2.8" fill="none"/>
+<circle cx="632" cy="304.00" r="3.3" fill="#0c7569"/>
+<circle cx="720" cy="293.33" r="3.3" fill="#0c7569"/>
+<circle cx="808" cy="279.33" r="3.3" fill="#0c7569"/>
+<circle cx="896" cy="264.33" r="3.3" fill="#0c7569"/>
+<circle cx="984" cy="249.00" r="3.3" fill="#0c7569"/>
+<circle cx="1072" cy="235.33" r="3.3" fill="#0c7569"/>
+<text x="90" y="416" font-size="17" fill="#102942" font-weight="600">After the hidden reversal   /   Event identified</text>
+<path d="M90,602 L530,602" stroke="#d0d9df" stroke-width="1"/>
+<text x="42" y="607" font-size="13" fill="#536678" font-weight="400">0%</text>
+<path d="M90,562.0 L530,562.0" stroke="#d0d9df" stroke-width="1"/>
+<text x="42" y="567.0" font-size="13" fill="#536678" font-weight="400">25%</text>
+<path d="M90,522.0 L530,522.0" stroke="#d0d9df" stroke-width="1"/>
+<text x="42" y="527.0" font-size="13" fill="#536678" font-weight="400">50%</text>
+<path d="M90,482.0 L530,482.0" stroke="#d0d9df" stroke-width="1"/>
+<text x="42" y="487.0" font-size="13" fill="#536678" font-weight="400">75%</text>
+<path d="M90,442.0 L530,442.0" stroke="#d0d9df" stroke-width="1"/>
+<text x="42" y="447.0" font-size="13" fill="#536678" font-weight="400">100%</text>
+<text x="80" y="624" font-size="13" fill="#536678" font-weight="400">24</text>
+<text x="168" y="624" font-size="13" fill="#536678" font-weight="400">48</text>
+<text x="256" y="624" font-size="13" fill="#536678" font-weight="400">72</text>
+<text x="344" y="624" font-size="13" fill="#536678" font-weight="400">96</text>
+<text x="432" y="624" font-size="13" fill="#536678" font-weight="400">120</text>
+<text x="520" y="624" font-size="13" fill="#536678" font-weight="400">144</text>
+<polyline points="90,523.67 178,523.33 266,524.00 354,521.33 442,520.00 530,521.00" stroke="#5c60ac" stroke-width="2.8" fill="none"/>
+<circle cx="90" cy="523.67" r="3.3" fill="#5c60ac"/>
+<circle cx="178" cy="523.33" r="3.3" fill="#5c60ac"/>
+<circle cx="266" cy="524.00" r="3.3" fill="#5c60ac"/>
+<circle cx="354" cy="521.33" r="3.3" fill="#5c60ac"/>
+<circle cx="442" cy="520.00" r="3.3" fill="#5c60ac"/>
+<circle cx="530" cy="521.00" r="3.3" fill="#5c60ac"/>
+<polyline points="90,523.00 178,523.00 266,522.67 354,523.67 442,520.00 530,519.67" stroke="#c34c22" stroke-width="2.8" fill="none"/>
+<circle cx="90" cy="523.00" r="3.3" fill="#c34c22"/>
+<circle cx="178" cy="523.00" r="3.3" fill="#c34c22"/>
+<circle cx="266" cy="522.67" r="3.3" fill="#c34c22"/>
+<circle cx="354" cy="523.67" r="3.3" fill="#c34c22"/>
+<circle cx="442" cy="520.00" r="3.3" fill="#c34c22"/>
+<circle cx="530" cy="519.67" r="3.3" fill="#c34c22"/>
+<polyline points="90,596.00 178,556.00 266,503.00 354,475.33 442,455.33 530,445.67" stroke="#0c7569" stroke-width="2.8" fill="none"/>
+<circle cx="90" cy="596.00" r="3.3" fill="#0c7569"/>
+<circle cx="178" cy="556.00" r="3.3" fill="#0c7569"/>
+<circle cx="266" cy="503.00" r="3.3" fill="#0c7569"/>
+<circle cx="354" cy="475.33" r="3.3" fill="#0c7569"/>
+<circle cx="442" cy="455.33" r="3.3" fill="#0c7569"/>
+<circle cx="530" cy="445.67" r="3.3" fill="#0c7569"/>
+<text x="632" y="416" font-size="17" fill="#102942" font-weight="600">After the hidden reversal   /   Reward earned</text>
+<path d="M632,602 L1072,602" stroke="#d0d9df" stroke-width="1"/>
+<text x="584" y="607" font-size="13" fill="#536678" font-weight="400">0%</text>
+<path d="M632,562.0 L1072,562.0" stroke="#d0d9df" stroke-width="1"/>
+<text x="584" y="567.0" font-size="13" fill="#536678" font-weight="400">25%</text>
+<path d="M632,522.0 L1072,522.0" stroke="#d0d9df" stroke-width="1"/>
+<text x="584" y="527.0" font-size="13" fill="#536678" font-weight="400">50%</text>
+<path d="M632,482.0 L1072,482.0" stroke="#d0d9df" stroke-width="1"/>
+<text x="584" y="487.0" font-size="13" fill="#536678" font-weight="400">75%</text>
+<path d="M632,442.0 L1072,442.0" stroke="#d0d9df" stroke-width="1"/>
+<text x="584" y="447.0" font-size="13" fill="#536678" font-weight="400">100%</text>
+<text x="622" y="624" font-size="13" fill="#536678" font-weight="400">24</text>
+<text x="710" y="624" font-size="13" fill="#536678" font-weight="400">48</text>
+<text x="798" y="624" font-size="13" fill="#536678" font-weight="400">72</text>
+<text x="886" y="624" font-size="13" fill="#536678" font-weight="400">96</text>
+<text x="974" y="624" font-size="13" fill="#536678" font-weight="400">120</text>
+<text x="1062" y="624" font-size="13" fill="#536678" font-weight="400">144</text>
+<polyline points="632,553.67 720,546.33 808,546.33 896,539.00 984,531.67 1072,530.67" stroke="#5c60ac" stroke-width="2.8" fill="none"/>
+<circle cx="632" cy="553.67" r="3.3" fill="#5c60ac"/>
+<circle cx="720" cy="546.33" r="3.3" fill="#5c60ac"/>
+<circle cx="808" cy="546.33" r="3.3" fill="#5c60ac"/>
+<circle cx="896" cy="539.00" r="3.3" fill="#5c60ac"/>
+<circle cx="984" cy="531.67" r="3.3" fill="#5c60ac"/>
+<circle cx="1072" cy="530.67" r="3.3" fill="#5c60ac"/>
+<polyline points="632,558.33 720,551.33 808,547.33 896,542.00 984,535.33 1072,531.67" stroke="#c34c22" stroke-width="2.8" fill="none"/>
+<circle cx="632" cy="558.33" r="3.3" fill="#c34c22"/>
+<circle cx="720" cy="551.33" r="3.3" fill="#c34c22"/>
+<circle cx="808" cy="547.33" r="3.3" fill="#c34c22"/>
+<circle cx="896" cy="542.00" r="3.3" fill="#c34c22"/>
+<circle cx="984" cy="535.33" r="3.3" fill="#c34c22"/>
+<circle cx="1072" cy="531.67" r="3.3" fill="#c34c22"/>
+<polyline points="632,560.67 720,558.33 808,558.00 896,551.67 984,547.33 1072,539.33" stroke="#0c7569" stroke-width="2.8" fill="none"/>
+<circle cx="632" cy="560.67" r="3.3" fill="#0c7569"/>
+<circle cx="720" cy="558.33" r="3.3" fill="#0c7569"/>
+<circle cx="808" cy="558.00" r="3.3" fill="#0c7569"/>
+<circle cx="896" cy="551.67" r="3.3" fill="#0c7569"/>
+<circle cx="984" cy="547.33" r="3.3" fill="#0c7569"/>
+<circle cx="1072" cy="539.33" r="3.3" fill="#0c7569"/>
+<text x="45" y="664" font-size="15" fill="#102942" font-weight="400">Horizontal axis gives outcomes since learning began in E or the rule changed in J.</text>
+<text x="45" y="690" font-size="15" fill="#536678" font-weight="400">These are training curves. The separate frozen tests are reported in the tables.</text>
+</g></svg>

@@ -1,0 +1,111 @@
+<svg viewBox="0 0 1280 923" width="1280" height="923" xmlns="http://www.w3.org/2000/svg"><rect width="100%" height="100%" fill="#f6f8fa"/><g font-family="Helvetica Neue,Arial,sans-serif">
+<text x="40" y="44" font-size="17" font-weight="600" fill="#43586a" text-anchor="start">SYNTRUM    /    U5.5     •     100 primary seeds</text>
+<text x="40" y="91" font-size="35" font-weight="600" fill="#1d3144" text-anchor="start">Does finding the responsible action improve the next choice?</text>
+<circle cx="48" cy="129" fill="#9f4824" r="4.5"/>
+<text x="61" y="135" font-size="17" font-weight="600" fill="#9f4824" text-anchor="start">U5.4 reference</text>
+<circle cx="254" cy="129" fill="#006c73" r="4.5"/>
+<text x="267" y="135" font-size="17" font-weight="600" fill="#006c73" text-anchor="start">U5.5 candidate</text>
+<text x="492" y="135" font-size="16" font-weight="400" fill="#1d3144" text-anchor="start">Marks show seed means with pointwise 95% bootstrap intervals.</text>
+<rect x="32" y="160" width="1216" height="679" fill="white"/>
+<text x="390.0" y="190" font-size="14" font-weight="400" fill="#1d3144" text-anchor="middle">0%</text>
+<line x1="390.0" x2="390.0" y1="204" y2="816" stroke="#dfe6eb" stroke-width="1"/>
+<text x="502.4" y="190" font-size="14" font-weight="400" fill="#1d3144" text-anchor="middle">20%</text>
+<line x1="502.4" x2="502.4" y1="204" y2="816" stroke="#dfe6eb" stroke-width="1"/>
+<text x="614.8" y="190" font-size="14" font-weight="400" fill="#1d3144" text-anchor="middle">40%</text>
+<line x1="614.8" x2="614.8" y1="204" y2="816" stroke="#dfe6eb" stroke-width="1"/>
+<text x="727.2" y="190" font-size="14" font-weight="400" fill="#1d3144" text-anchor="middle">60%</text>
+<line x1="727.2" x2="727.2" y1="204" y2="816" stroke="#dfe6eb" stroke-width="1"/>
+<text x="839.6" y="190" font-size="14" font-weight="400" fill="#1d3144" text-anchor="middle">80%</text>
+<line x1="839.6" x2="839.6" y1="204" y2="816" stroke="#dfe6eb" stroke-width="1"/>
+<text x="952.0" y="190" font-size="14" font-weight="400" fill="#1d3144" text-anchor="middle">100%</text>
+<line x1="952.0" x2="952.0" y1="204" y2="816" stroke="#dfe6eb" stroke-width="1"/>
+<text x="54" y="237" font-size="17" font-weight="500" fill="#1d3144" text-anchor="start">Controlled event timing</text>
+<line x1="923.3848333333334" x2="930.7376666666668" y1="222" y2="222" stroke="#9f4824" stroke-width="2"/>
+<circle cx="927.1549166666666" cy="222" fill="#9f4824" r="4.5"/>
+<text x="986" y="227" font-size="15" font-weight="500" fill="#9f4824" text-anchor="start">95.58   [94.91, 96.22]</text>
+<line x1="922.0494979166665" x2="929.4731666666668" y1="240" y2="240" stroke="#006c73" stroke-width="2"/>
+<circle cx="925.8904166666667" cy="240" fill="#006c73" r="4.5"/>
+<text x="986" y="245" font-size="15" font-weight="500" fill="#006c73" text-anchor="start">95.35   [94.67, 95.99]</text>
+<text x="54" y="288" font-size="17" font-weight="500" fill="#1d3144" text-anchor="start">Controlled rewarding choice</text>
+<line x1="910.7398333333333" x2="917.22625" y1="273" y2="273" stroke="#9f4824" stroke-width="2"/>
+<circle cx="913.9947500000001" cy="273" fill="#9f4824" r="4.5"/>
+<text x="986" y="278" font-size="15" font-weight="500" fill="#9f4824" text-anchor="start">93.24   [92.66, 93.81]</text>
+<line x1="906.2438333333332" x2="913.2225854166668" y1="291" y2="291" stroke="#006c73" stroke-width="2"/>
+<circle cx="909.7563333333334" cy="291" fill="#006c73" r="4.5"/>
+<text x="986" y="296" font-size="15" font-weight="500" fill="#006c73" text-anchor="start">92.48   [91.86, 93.10]</text>
+<text x="54" y="339" font-size="17" font-weight="500" fill="#1d3144" text-anchor="start">Paid recall timing</text>
+<line x1="45" x2="1230" y1="359" y2="359" stroke="#afbeca" stroke-width="1"/>
+<line x1="816.8427135688241" x2="832.3312078150889" y1="324" y2="324" stroke="#9f4824" stroke-width="2"/>
+<circle cx="824.628081472782" cy="324" fill="#9f4824" r="4.5"/>
+<text x="986" y="329" font-size="15" font-weight="500" fill="#9f4824" text-anchor="start">77.34   [75.95, 78.71]</text>
+<line x1="846.5329364069673" x2="867.3875130878059" y1="342" y2="342" stroke="#006c73" stroke-width="2"/>
+<circle cx="857.2549908024062" cy="342" fill="#006c73" r="4.5"/>
+<text x="986" y="347" font-size="15" font-weight="500" fill="#006c73" text-anchor="start">83.14   [81.23, 84.94]</text>
+<text x="54" y="390" font-size="17" font-weight="500" fill="#1d3144" text-anchor="start">D source still recorded</text>
+<line x1="845.8054166666667" x2="858.21625" y1="375" y2="375" stroke="#9f4824" stroke-width="2"/>
+<circle cx="852.0108333333333" cy="375" fill="#9f4824" r="4.5"/>
+<text x="986" y="380" font-size="15" font-weight="500" fill="#9f4824" text-anchor="start">82.21   [81.10, 83.31]</text>
+<line x1="853.2402083333334" x2="864.6558333333332" y1="393" y2="393" stroke="#006c73" stroke-width="2"/>
+<circle cx="858.9772916666667" cy="393" fill="#006c73" r="4.5"/>
+<text x="986" y="398" font-size="15" font-weight="500" fill="#006c73" text-anchor="start">83.45   [82.43, 84.46]</text>
+<text x="54" y="441" font-size="17" font-weight="500" fill="#1d3144" text-anchor="start">D correct event timing</text>
+<line x1="391.580625" x2="398.83979166666666" y1="426" y2="426" stroke="#9f4824" stroke-width="2"/>
+<circle cx="394.80041666666665" cy="426" fill="#9f4824" r="4.5"/>
+<text x="986" y="431" font-size="15" font-weight="500" fill="#9f4824" text-anchor="start">0.85   [0.28, 1.57]</text>
+<line x1="736.2739583333334" x2="755.2414583333333" y1="444" y2="444" stroke="#006c73" stroke-width="2"/>
+<circle cx="745.7577083333333" cy="444" fill="#006c73" r="4.5"/>
+<text x="986" y="449" font-size="15" font-weight="500" fill="#006c73" text-anchor="start">63.30   [61.61, 64.99]</text>
+<text x="54" y="492" font-size="17" font-weight="500" fill="#1d3144" text-anchor="start">D payment-frame winner</text>
+<line x1="797.9183333333333" x2="823.8522916666667" y1="477" y2="477" stroke="#9f4824" stroke-width="2"/>
+<circle cx="811.0902083333334" cy="477" fill="#9f4824" r="4.5"/>
+<text x="986" y="482" font-size="15" font-weight="500" fill="#9f4824" text-anchor="start">74.93   [72.58, 77.20]</text>
+<line x1="390.35125" x2="393.45395833333333" y1="495" y2="495" stroke="#006c73" stroke-width="2"/>
+<circle cx="391.6977083333333" cy="495" fill="#006c73" r="4.5"/>
+<text x="986" y="500" font-size="15" font-weight="500" fill="#006c73" text-anchor="start">0.30   [0.06, 0.61]</text>
+<text x="54" y="543" font-size="17" font-weight="500" fill="#1d3144" text-anchor="start">D mass on true source</text>
+<line x1="406.16796740703563" x2="411.7765558239129" y1="528" y2="528" stroke="#9f4824" stroke-width="2"/>
+<circle cx="408.80634733641523" cy="528" fill="#9f4824" r="4.5"/>
+<text x="986" y="533" font-size="15" font-weight="500" fill="#9f4824" text-anchor="start">3.35   [2.88, 3.87]</text>
+<line x1="615.7864974385053" x2="630.464078295961" y1="546" y2="546" stroke="#006c73" stroke-width="2"/>
+<circle cx="623.0927107316256" cy="546" fill="#006c73" r="4.5"/>
+<text x="986" y="551" font-size="15" font-weight="500" fill="#006c73" text-anchor="start">41.48   [40.18, 42.79]</text>
+<text x="54" y="594" font-size="17" font-weight="500" fill="#1d3144" text-anchor="start">D rewarding choice</text>
+<line x1="45" x2="1230" y1="614" y2="614" stroke="#afbeca" stroke-width="1"/>
+<line x1="539.456875" x2="567.7325000000001" y1="579" y2="579" stroke="#9f4824" stroke-width="2"/>
+<circle cx="553.33125" cy="579" fill="#9f4824" r="4.5"/>
+<text x="986" y="584" font-size="15" font-weight="500" fill="#9f4824" text-anchor="start">29.06   [26.59, 31.63]</text>
+<line x1="562.9320833333334" x2="591.1491666666666" y1="597" y2="597" stroke="#006c73" stroke-width="2"/>
+<circle cx="576.9235416666667" cy="597" fill="#006c73" r="4.5"/>
+<text x="986" y="602" font-size="15" font-weight="500" fill="#006c73" text-anchor="start">33.26   [30.77, 35.79]</text>
+<text x="54" y="645" font-size="17" font-weight="500" fill="#1d3144" text-anchor="start">Mixed temporal recognition</text>
+<line x1="45" x2="1230" y1="665" y2="665" stroke="#afbeca" stroke-width="1"/>
+<line x1="727.4927083333333" x2="751.43625" y1="630" y2="630" stroke="#9f4824" stroke-width="2"/>
+<circle cx="739.4352083333333" cy="630" fill="#9f4824" r="4.5"/>
+<text x="986" y="635" font-size="15" font-weight="500" fill="#9f4824" text-anchor="start">62.18   [60.05, 64.31]</text>
+<line x1="750.0897916666668" x2="775.0870833333333" y1="648" y2="648" stroke="#006c73" stroke-width="2"/>
+<circle cx="762.6177083333333" cy="648" fill="#006c73" r="4.5"/>
+<text x="986" y="653" font-size="15" font-weight="500" fill="#006c73" text-anchor="start">66.30   [64.07, 68.52]</text>
+<text x="54" y="696" font-size="17" font-weight="500" fill="#1d3144" text-anchor="start">Switch onset sensitivity</text>
+<line x1="664.3523526478929" x2="666.6121624633017" y1="681" y2="681" stroke="#9f4824" stroke-width="2"/>
+<circle cx="665.4719314389912" cy="681" fill="#9f4824" r="4.5"/>
+<text x="986" y="686" font-size="15" font-weight="500" fill="#9f4824" text-anchor="start">49.02   [48.82, 49.22]</text>
+<line x1="664.2009660022978" x2="666.3528761619975" y1="699" y2="699" stroke="#006c73" stroke-width="2"/>
+<circle cx="665.2721974398719" cy="699" fill="#006c73" r="4.5"/>
+<text x="986" y="704" font-size="15" font-weight="500" fill="#006c73" text-anchor="start">48.98   [48.79, 49.17]</text>
+<text x="54" y="747" font-size="17" font-weight="500" fill="#1d3144" text-anchor="start">Same-family start alarms</text>
+<line x1="669.8944801668845" x2="679.6374459880976" y1="732" y2="732" stroke="#9f4824" stroke-width="2"/>
+<circle cx="674.8159949178134" cy="732" fill="#9f4824" r="4.5"/>
+<text x="986" y="737" font-size="15" font-weight="500" fill="#9f4824" text-anchor="start">50.68   [49.80, 51.54]</text>
+<line x1="669.1467446449062" x2="678.1690245540225" y1="750" y2="750" stroke="#006c73" stroke-width="2"/>
+<circle cx="673.6573559833371" cy="750" fill="#006c73" r="4.5"/>
+<text x="986" y="755" font-size="15" font-weight="500" fill="#006c73" text-anchor="start">50.47   [49.67, 51.28]</text>
+<text x="54" y="798" font-size="17" font-weight="500" fill="#1d3144" text-anchor="start">Within-encounter alarms</text>
+<line x1="408.16777901785713" x2="408.9476376488095" y1="783" y2="783" stroke="#9f4824" stroke-width="2"/>
+<circle cx="408.5577083333333" cy="783" fill="#9f4824" r="4.5"/>
+<text x="986" y="788" font-size="15" font-weight="500" fill="#9f4824" text-anchor="start">3.30   [3.23, 3.37]</text>
+<line x1="408.39462797619046" x2="409.16612351190474" y1="801" y2="801" stroke="#006c73" stroke-width="2"/>
+<circle cx="408.78142113095237" cy="801" fill="#006c73" r="4.5"/>
+<text x="986" y="806" font-size="15" font-weight="500" fill="#006c73" text-anchor="start">3.34   [3.27, 3.41]</text>
+<text x="42" y="875" font-size="16" font-weight="400" fill="#1d3144" text-anchor="start">D is the frozen mixed delayed-reward task. Its payoff depends on the first action. The payment-frame winner is a mistake.</text>
+<text x="42" y="901" font-size="16" font-weight="400" fill="#1d3144" text-anchor="start">Controlled outcomes use ten separate signed worlds. Paid recall timing uses successful responses during the second training block.</text>
+</g></svg>

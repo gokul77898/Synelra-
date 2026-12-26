@@ -1,8 +1,8 @@
-# Research history — December 17–22, 2026
+# Research history — December 17–26, 2026
 
 ## Status and provenance
 
-This chronology synthesizes the experiment reports available to the project as of December 22, 2026. Values are reported, not independently reconstructed here. Some historical records contain preliminary or exploratory measurements; we keep their scope explicit. Curated historical source and original reports are available in [historical snapshots](../historical/README.md); full original archives and raw evidence are not public.
+This chronology synthesizes the experiment reports available to the project as of December 26, 2026. Values are reported, not independently reconstructed here. Some historical records contain preliminary or exploratory measurements; we keep their scope explicit. Curated historical source and original reports are available in [historical snapshots](../historical/README.md); full original archives and raw evidence are not public.
 
 ## 1. Foundation (December 17)
 
@@ -54,6 +54,10 @@ U1 established a one-network six-task test. U2 identified shared-synapse interfe
 
 See [unified results](UNIFIED_RESULTS.md) and [U5.2 results](U52_RESULTS.md). The [original standalone U5 report](../historical/SYNTRUM-U5/U5_RESULTS.md) documents 100 paired fresh seeds: in its unannounced-switch comparison, delayed reward improved from 38.3% to 52.2%, but the detector and preservation targets were not met. U5.1 and U5.2 use distinct protocols; do not equate their metrics.
 
+## 8. Causal event identification and decision-making (December 26)
+
+U5.3 achieved 94.54% controlled event identification (94.87% replication), but rewarding-action selection was 53.61% (53.92% replication). U5.4 made the predictor influence the next motor decision; matched full-budget rewarding-action accuracy increased from 69.07% to 92.93% while delayed reward fell from 39.26% to 27.82%. U5.5 reduced reward-time attribution errors; mixed delayed-event selection reached 63.30% (64.53% replication), but mixed delayed reward was only 33.26% (32.50% replication). Behavioral improvement did not survive correction in replication. No network enlargement or backpropagation was introduced in these controllers. See the [December 26 report index](2026-12-26/README.md).
+
 ## Current research focus
 
-The next objective is causal credit assignment under competing experiences, with preserved temporal memory and unchanged network size. Beyond that: uninterrupted adaptation, positive transfer, retention, efficient matched baselines, and independent causal ablations. The white-room discovery scenario remains a future high-level objective, not a completed demonstration.
+Before further architecture changes, diagnose whether observable history distinguishes conflicting first-action requirements; separate event storage, event selection and actual motor-update benefit. Then test stale-event competition without hidden task labels or resets. Beyond that: uninterrupted adaptation, positive transfer, retention, efficient matched baselines, and independent causal ablations. The white-room discovery scenario remains a future high-level objective, not a completed demonstration.

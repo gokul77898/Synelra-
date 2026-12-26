@@ -1,0 +1,290 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 932" width="1280" height="932" role="img" aria-label="U5.3 and U5.4 frozen scores at two training budgets">
+<rect width="100%" height="100%" fill="#f4f7f9"/>
+<g font-family="Helvetica Neue,Arial,sans-serif">
+<text x="40" y="44" font-size="17" font-weight="600" text-anchor="start" fill="#3d5264">SYNTRUM    /    U5.4     •     20 replication seeds</text>
+<text x="40" y="92" font-size="36" font-weight="650" text-anchor="start" fill="#162a40">From assigning credit to choosing an action</text>
+<circle cx="46" cy="130" r="5" fill="#9c4822"/>
+<text x="59" y="136" font-size="17" font-weight="600" text-anchor="start" fill="#9c4822">Historical U5.3</text>
+<circle cx="236" cy="130" r="5" fill="#006d71"/>
+<text x="249" y="136" font-size="17" font-weight="600" text-anchor="start" fill="#006d71">Combined U5.4</text>
+<text x="465" y="136" font-size="16" font-weight="400" text-anchor="start" fill="#455b6c">Dots show seed means. Lines show pointwise 95% bootstrap intervals.</text>
+<rect x="30" y="156" width="1220" height="700" fill="#ffffff"/>
+<text x="305" y="193" font-size="21" font-weight="600" text-anchor="start" fill="#162a40">32,640 mixed decisions</text>
+<text x="305.0" y="220" font-size="13" font-weight="400" text-anchor="middle" fill="#4b6173">0%</text>
+<line x1="305.0" x2="305.0" y1="228" y2="841" stroke="#e1e8ed" stroke-width="1"/>
+<text x="389.0" y="220" font-size="13" font-weight="400" text-anchor="middle" fill="#4b6173">25%</text>
+<line x1="389.0" x2="389.0" y1="228" y2="841" stroke="#e1e8ed" stroke-width="1"/>
+<text x="473.0" y="220" font-size="13" font-weight="400" text-anchor="middle" fill="#4b6173">50%</text>
+<line x1="473.0" x2="473.0" y1="228" y2="841" stroke="#e1e8ed" stroke-width="1"/>
+<text x="557.0" y="220" font-size="13" font-weight="400" text-anchor="middle" fill="#4b6173">75%</text>
+<line x1="557.0" x2="557.0" y1="228" y2="841" stroke="#e1e8ed" stroke-width="1"/>
+<text x="641.0" y="220" font-size="13" font-weight="400" text-anchor="middle" fill="#4b6173">100%</text>
+<line x1="641.0" x2="641.0" y1="228" y2="841" stroke="#e1e8ed" stroke-width="1"/>
+<text x="775" y="193" font-size="21" font-weight="600" text-anchor="start" fill="#162a40">65,280 mixed decisions</text>
+<text x="775.0" y="220" font-size="13" font-weight="400" text-anchor="middle" fill="#4b6173">0%</text>
+<line x1="775.0" x2="775.0" y1="228" y2="841" stroke="#e1e8ed" stroke-width="1"/>
+<text x="859.0" y="220" font-size="13" font-weight="400" text-anchor="middle" fill="#4b6173">25%</text>
+<line x1="859.0" x2="859.0" y1="228" y2="841" stroke="#e1e8ed" stroke-width="1"/>
+<text x="943.0" y="220" font-size="13" font-weight="400" text-anchor="middle" fill="#4b6173">50%</text>
+<line x1="943.0" x2="943.0" y1="228" y2="841" stroke="#e1e8ed" stroke-width="1"/>
+<text x="1027.0" y="220" font-size="13" font-weight="400" text-anchor="middle" fill="#4b6173">75%</text>
+<line x1="1027.0" x2="1027.0" y1="228" y2="841" stroke="#e1e8ed" stroke-width="1"/>
+<text x="1111.0" y="220" font-size="13" font-weight="400" text-anchor="middle" fill="#4b6173">100%</text>
+<line x1="1111.0" x2="1111.0" y1="228" y2="841" stroke="#e1e8ed" stroke-width="1"/>
+<text x="47" y="260" font-size="16" font-weight="500" text-anchor="start" fill="#162a40">Responsible event</text>
+<line x1="621.4000000000001" x2="631.06" y1="246" y2="246" stroke="#9c4822" stroke-width="2.5"/>
+<line x1="621.4000000000001" x2="621.4000000000001" y1="242" y2="250" stroke="#9c4822" stroke-width="1"/>
+<line x1="631.06" x2="631.06" y1="242" y2="250" stroke="#9c4822" stroke-width="1"/>
+<circle cx="626.58" cy="246" r="4.3" fill="#9c4822"/>
+<text x="662" y="251" font-size="15" font-weight="600" text-anchor="start" fill="#9c4822">95.7%</text>
+<line x1="613.21" x2="624.4100000000001" y1="264" y2="264" stroke="#006d71" stroke-width="2.5"/>
+<line x1="613.21" x2="613.21" y1="260" y2="268" stroke="#006d71" stroke-width="1"/>
+<line x1="624.4100000000001" x2="624.4100000000001" y1="260" y2="268" stroke="#006d71" stroke-width="1"/>
+<circle cx="619.02" cy="264" r="4.3" fill="#006d71"/>
+<text x="662" y="269" font-size="15" font-weight="600" text-anchor="start" fill="#006d71">93.5%</text>
+<line x1="1106.8" x2="1110.37" y1="246" y2="246" stroke="#9c4822" stroke-width="2.5"/>
+<line x1="1106.8" x2="1106.8" y1="242" y2="250" stroke="#9c4822" stroke-width="1"/>
+<line x1="1110.37" x2="1110.37" y1="242" y2="250" stroke="#9c4822" stroke-width="1"/>
+<circle cx="1108.76" cy="246" r="4.3" fill="#9c4822"/>
+<text x="1132" y="251" font-size="15" font-weight="600" text-anchor="start" fill="#9c4822">99.3%</text>
+<line x1="1095.46" x2="1102.32175" y1="264" y2="264" stroke="#006d71" stroke-width="2.5"/>
+<line x1="1095.46" x2="1095.46" y1="260" y2="268" stroke="#006d71" stroke-width="1"/>
+<line x1="1102.32175" x2="1102.32175" y1="260" y2="268" stroke="#006d71" stroke-width="1"/>
+<circle cx="1099.03" cy="264" r="4.3" fill="#006d71"/>
+<text x="1132" y="269" font-size="15" font-weight="600" text-anchor="start" fill="#006d71">96.4%</text>
+<text x="47" y="311" font-size="16" font-weight="500" text-anchor="start" fill="#162a40">Rewarding action</text>
+<line x1="477.83000000000004" x2="494.98" y1="297" y2="297" stroke="#9c4822" stroke-width="2.5"/>
+<line x1="477.83000000000004" x2="477.83000000000004" y1="293" y2="301" stroke="#9c4822" stroke-width="1"/>
+<line x1="494.98" x2="494.98" y1="293" y2="301" stroke="#9c4822" stroke-width="1"/>
+<circle cx="486.51" cy="297" r="4.3" fill="#9c4822"/>
+<text x="662" y="302" font-size="15" font-weight="600" text-anchor="start" fill="#9c4822">54.0%</text>
+<line x1="593.75" x2="606.0699999999999" y1="315" y2="315" stroke="#006d71" stroke-width="2.5"/>
+<line x1="593.75" x2="593.75" y1="311" y2="319" stroke="#006d71" stroke-width="1"/>
+<line x1="606.0699999999999" x2="606.0699999999999" y1="311" y2="319" stroke="#006d71" stroke-width="1"/>
+<circle cx="599.98" cy="315" r="4.3" fill="#006d71"/>
+<text x="662" y="320" font-size="15" font-weight="600" text-anchor="start" fill="#006d71">87.8%</text>
+<line x1="1004.25" x2="1026.72" y1="297" y2="297" stroke="#9c4822" stroke-width="2.5"/>
+<line x1="1004.25" x2="1004.25" y1="293" y2="301" stroke="#9c4822" stroke-width="1"/>
+<line x1="1026.72" x2="1026.72" y1="293" y2="301" stroke="#9c4822" stroke-width="1"/>
+<circle cx="1015.59" cy="297" r="4.3" fill="#9c4822"/>
+<text x="1132" y="302" font-size="15" font-weight="600" text-anchor="start" fill="#9c4822">71.6%</text>
+<line x1="1084.75" x2="1093.5700000000002" y1="315" y2="315" stroke="#006d71" stroke-width="2.5"/>
+<line x1="1084.75" x2="1084.75" y1="311" y2="319" stroke="#006d71" stroke-width="1"/>
+<line x1="1093.5700000000002" x2="1093.5700000000002" y1="311" y2="319" stroke="#006d71" stroke-width="1"/>
+<circle cx="1089.3" cy="315" r="4.3" fill="#006d71"/>
+<text x="1132" y="320" font-size="15" font-weight="600" text-anchor="start" fill="#006d71">93.5%</text>
+<text x="47" y="362" font-size="16" font-weight="500" text-anchor="start" fill="#162a40">Paid recall credit</text>
+<line x1="40" x2="1230" y1="383" y2="383" stroke="#bacdd8" stroke-width="1"/>
+<line x1="305.0" x2="305.0" y1="348" y2="348" stroke="#9c4822" stroke-width="2.5"/>
+<line x1="305.0" x2="305.0" y1="344" y2="352" stroke="#9c4822" stroke-width="1"/>
+<line x1="305.0" x2="305.0" y1="344" y2="352" stroke="#9c4822" stroke-width="1"/>
+<circle cx="305.0" cy="348" r="4.3" fill="#9c4822"/>
+<text x="662" y="353" font-size="15" font-weight="600" text-anchor="start" fill="#9c4822">0.0%</text>
+<line x1="540.2417702078774" x2="556.4483077177945" y1="366" y2="366" stroke="#006d71" stroke-width="2.5"/>
+<line x1="540.2417702078774" x2="540.2417702078774" y1="362" y2="370" stroke="#006d71" stroke-width="1"/>
+<line x1="556.4483077177945" x2="556.4483077177945" y1="362" y2="370" stroke="#006d71" stroke-width="1"/>
+<circle cx="548.3034082936728" cy="366" r="4.3" fill="#006d71"/>
+<text x="662" y="371" font-size="15" font-weight="600" text-anchor="start" fill="#006d71">72.4%</text>
+<line x1="775.0" x2="775.0" y1="348" y2="348" stroke="#9c4822" stroke-width="2.5"/>
+<line x1="775.0" x2="775.0" y1="344" y2="352" stroke="#9c4822" stroke-width="1"/>
+<line x1="775.0" x2="775.0" y1="344" y2="352" stroke="#9c4822" stroke-width="1"/>
+<circle cx="775.0" cy="348" r="4.3" fill="#9c4822"/>
+<text x="1132" y="353" font-size="15" font-weight="600" text-anchor="start" fill="#9c4822">0.0%</text>
+<line x1="1026.368691863958" x2="1045.3926293640975" y1="366" y2="366" stroke="#006d71" stroke-width="2.5"/>
+<line x1="1026.368691863958" x2="1026.368691863958" y1="362" y2="370" stroke="#006d71" stroke-width="1"/>
+<line x1="1045.3926293640975" x2="1045.3926293640975" y1="362" y2="370" stroke="#006d71" stroke-width="1"/>
+<circle cx="1035.9430294111112" cy="366" r="4.3" fill="#006d71"/>
+<text x="1132" y="371" font-size="15" font-weight="600" text-anchor="start" fill="#006d71">77.7%</text>
+<text x="47" y="413" font-size="16" font-weight="500" text-anchor="start" fill="#162a40">Mixed recall</text>
+<line x1="410.7875" x2="422.6875" y1="399" y2="399" stroke="#9c4822" stroke-width="2.5"/>
+<line x1="410.7875" x2="410.7875" y1="395" y2="403" stroke="#9c4822" stroke-width="1"/>
+<line x1="422.6875" x2="422.6875" y1="395" y2="403" stroke="#9c4822" stroke-width="1"/>
+<circle cx="416.825" cy="399" r="4.3" fill="#9c4822"/>
+<text x="662" y="404" font-size="15" font-weight="600" text-anchor="start" fill="#9c4822">33.3%</text>
+<line x1="490.5" x2="497.9375" y1="417" y2="417" stroke="#006d71" stroke-width="2.5"/>
+<line x1="490.5" x2="490.5" y1="413" y2="421" stroke="#006d71" stroke-width="1"/>
+<line x1="497.9375" x2="497.9375" y1="413" y2="421" stroke="#006d71" stroke-width="1"/>
+<circle cx="494.34999999999997" cy="417" r="4.3" fill="#006d71"/>
+<text x="662" y="422" font-size="15" font-weight="600" text-anchor="start" fill="#006d71">56.4%</text>
+<line x1="901.4375" x2="917.7125" y1="399" y2="399" stroke="#9c4822" stroke-width="2.5"/>
+<line x1="901.4375" x2="901.4375" y1="395" y2="403" stroke="#9c4822" stroke-width="1"/>
+<line x1="917.7125" x2="917.7125" y1="395" y2="403" stroke="#9c4822" stroke-width="1"/>
+<circle cx="909.6625" cy="399" r="4.3" fill="#9c4822"/>
+<text x="1132" y="404" font-size="15" font-weight="600" text-anchor="start" fill="#9c4822">40.1%</text>
+<line x1="970.2125000000001" x2="975.9" y1="417" y2="417" stroke="#006d71" stroke-width="2.5"/>
+<line x1="970.2125000000001" x2="970.2125000000001" y1="413" y2="421" stroke="#006d71" stroke-width="1"/>
+<line x1="975.9" x2="975.9" y1="413" y2="421" stroke="#006d71" stroke-width="1"/>
+<circle cx="973.1875" cy="417" r="4.3" fill="#006d71"/>
+<text x="1132" y="422" font-size="15" font-weight="600" text-anchor="start" fill="#006d71">59.0%</text>
+<text x="47" y="464" font-size="16" font-weight="500" text-anchor="start" fill="#162a40">Independent temporal</text>
+<line x1="435.02500166893003" x2="452.000000500679" y1="450" y2="450" stroke="#9c4822" stroke-width="2.5"/>
+<line x1="435.02500166893003" x2="435.02500166893003" y1="446" y2="454" stroke="#9c4822" stroke-width="1"/>
+<line x1="452.000000500679" x2="452.000000500679" y1="446" y2="454" stroke="#9c4822" stroke-width="1"/>
+<circle cx="443.425000667572" cy="450" r="4.3" fill="#9c4822"/>
+<text x="662" y="455" font-size="15" font-weight="600" text-anchor="start" fill="#9c4822">41.2%</text>
+<line x1="611.42500166893" x2="628.4000000000001" y1="468" y2="468" stroke="#006d71" stroke-width="2.5"/>
+<line x1="611.42500166893" x2="611.42500166893" y1="464" y2="472" stroke="#006d71" stroke-width="1"/>
+<line x1="628.4000000000001" x2="628.4000000000001" y1="464" y2="472" stroke="#006d71" stroke-width="1"/>
+<circle cx="620.5250010013581" cy="468" r="4.3" fill="#006d71"/>
+<text x="662" y="473" font-size="15" font-weight="600" text-anchor="start" fill="#006d71">93.9%</text>
+<line x1="940.549999833107" x2="956.825000333786" y1="450" y2="450" stroke="#9c4822" stroke-width="2.5"/>
+<line x1="940.549999833107" x2="940.549999833107" y1="446" y2="454" stroke="#9c4822" stroke-width="1"/>
+<line x1="956.825000333786" x2="956.825000333786" y1="446" y2="454" stroke="#9c4822" stroke-width="1"/>
+<circle cx="948.250000500679" cy="450" r="4.3" fill="#9c4822"/>
+<text x="1132" y="455" font-size="15" font-weight="600" text-anchor="start" fill="#9c4822">51.6%</text>
+<line x1="1106.799997997284" x2="1110.649999332428" y1="468" y2="468" stroke="#006d71" stroke-width="2.5"/>
+<line x1="1106.799997997284" x2="1106.799997997284" y1="464" y2="472" stroke="#006d71" stroke-width="1"/>
+<line x1="1110.649999332428" x2="1110.649999332428" y1="464" y2="472" stroke="#006d71" stroke-width="1"/>
+<circle cx="1108.8999989986419" cy="468" r="4.3" fill="#006d71"/>
+<text x="1132" y="473" font-size="15" font-weight="600" text-anchor="start" fill="#006d71">99.4%</text>
+<text x="47" y="515" font-size="16" font-weight="500" text-anchor="start" fill="#162a40">Mixed temporal</text>
+<line x1="400.725" x2="417.70000000000005" y1="501" y2="501" stroke="#9c4822" stroke-width="2.5"/>
+<line x1="400.725" x2="400.725" y1="497" y2="505" stroke="#9c4822" stroke-width="1"/>
+<line x1="417.70000000000005" x2="417.70000000000005" y1="497" y2="505" stroke="#9c4822" stroke-width="1"/>
+<circle cx="409.3" cy="501" r="4.3" fill="#9c4822"/>
+<text x="662" y="506" font-size="15" font-weight="600" text-anchor="start" fill="#9c4822">31.0%</text>
+<line x1="498.55" x2="527.075" y1="519" y2="519" stroke="#006d71" stroke-width="2.5"/>
+<line x1="498.55" x2="498.55" y1="515" y2="523" stroke="#006d71" stroke-width="1"/>
+<line x1="527.075" x2="527.075" y1="515" y2="523" stroke="#006d71" stroke-width="1"/>
+<circle cx="512.55" cy="519" r="4.3" fill="#006d71"/>
+<text x="662" y="524" font-size="15" font-weight="600" text-anchor="start" fill="#006d71">61.8%</text>
+<line x1="879.3" x2="897.15" y1="501" y2="501" stroke="#9c4822" stroke-width="2.5"/>
+<line x1="879.3" x2="879.3" y1="497" y2="505" stroke="#9c4822" stroke-width="1"/>
+<line x1="897.15" x2="897.15" y1="497" y2="505" stroke="#9c4822" stroke-width="1"/>
+<circle cx="887.875" cy="501" r="4.3" fill="#9c4822"/>
+<text x="1132" y="506" font-size="15" font-weight="600" text-anchor="start" fill="#9c4822">33.6%</text>
+<line x1="984.6500000000001" x2="1016.8499999999999" y1="519" y2="519" stroke="#006d71" stroke-width="2.5"/>
+<line x1="984.6500000000001" x2="984.6500000000001" y1="515" y2="523" stroke="#006d71" stroke-width="1"/>
+<line x1="1016.8499999999999" x2="1016.8499999999999" y1="515" y2="523" stroke="#006d71" stroke-width="1"/>
+<circle cx="1000.225" cy="519" r="4.3" fill="#006d71"/>
+<text x="1132" y="524" font-size="15" font-weight="600" text-anchor="start" fill="#006d71">67.0%</text>
+<text x="47" y="566" font-size="16" font-weight="500" text-anchor="start" fill="#162a40">Mixed delayed reward</text>
+<line x1="431.875" x2="453.75" y1="552" y2="552" stroke="#9c4822" stroke-width="2.5"/>
+<line x1="431.875" x2="431.875" y1="548" y2="556" stroke="#9c4822" stroke-width="1"/>
+<line x1="453.75" x2="453.75" y1="548" y2="556" stroke="#9c4822" stroke-width="1"/>
+<circle cx="442.725" cy="552" r="4.3" fill="#9c4822"/>
+<text x="662" y="557" font-size="15" font-weight="600" text-anchor="start" fill="#9c4822">41.0%</text>
+<line x1="393.55" x2="436.07500000000005" y1="570" y2="570" stroke="#006d71" stroke-width="2.5"/>
+<line x1="393.55" x2="393.55" y1="566" y2="574" stroke="#006d71" stroke-width="1"/>
+<line x1="436.07500000000005" x2="436.07500000000005" y1="566" y2="574" stroke="#006d71" stroke-width="1"/>
+<circle cx="413.675" cy="570" r="4.3" fill="#006d71"/>
+<text x="662" y="575" font-size="15" font-weight="600" text-anchor="start" fill="#006d71">32.3%</text>
+<line x1="912.725" x2="941.95" y1="552" y2="552" stroke="#9c4822" stroke-width="2.5"/>
+<line x1="912.725" x2="912.725" y1="548" y2="556" stroke="#9c4822" stroke-width="1"/>
+<line x1="941.95" x2="941.95" y1="548" y2="556" stroke="#9c4822" stroke-width="1"/>
+<circle cx="927.075" cy="552" r="4.3" fill="#9c4822"/>
+<text x="1132" y="557" font-size="15" font-weight="600" text-anchor="start" fill="#9c4822">45.3%</text>
+<line x1="865.475" x2="910.45" y1="570" y2="570" stroke="#006d71" stroke-width="2.5"/>
+<line x1="865.475" x2="865.475" y1="566" y2="574" stroke="#006d71" stroke-width="1"/>
+<line x1="910.45" x2="910.45" y1="566" y2="574" stroke="#006d71" stroke-width="1"/>
+<circle cx="886.65" cy="570" r="4.3" fill="#006d71"/>
+<text x="1132" y="575" font-size="15" font-weight="600" text-anchor="start" fill="#006d71">33.2%</text>
+<text x="47" y="617" font-size="16" font-weight="500" text-anchor="start" fill="#162a40">Mixed alternation</text>
+<line x1="509.1229166666667" x2="521.3586979166666" y1="603" y2="603" stroke="#9c4822" stroke-width="2.5"/>
+<line x1="509.1229166666667" x2="509.1229166666667" y1="599" y2="607" stroke="#9c4822" stroke-width="1"/>
+<line x1="521.3586979166666" x2="521.3586979166666" y1="599" y2="607" stroke="#9c4822" stroke-width="1"/>
+<circle cx="515.2041666666667" cy="603" r="4.3" fill="#9c4822"/>
+<text x="662" y="608" font-size="15" font-weight="600" text-anchor="start" fill="#9c4822">62.6%</text>
+<line x1="597.2791666666667" x2="603.2145833333333" y1="621" y2="621" stroke="#006d71" stroke-width="2.5"/>
+<line x1="597.2791666666667" x2="597.2791666666667" y1="617" y2="625" stroke="#006d71" stroke-width="1"/>
+<line x1="603.2145833333333" x2="603.2145833333333" y1="617" y2="625" stroke="#006d71" stroke-width="1"/>
+<circle cx="600.2104166666667" cy="621" r="4.3" fill="#006d71"/>
+<text x="662" y="626" font-size="15" font-weight="600" text-anchor="start" fill="#006d71">87.9%</text>
+<line x1="1024.025" x2="1036.93125" y1="603" y2="603" stroke="#9c4822" stroke-width="2.5"/>
+<line x1="1024.025" x2="1024.025" y1="599" y2="607" stroke="#9c4822" stroke-width="1"/>
+<line x1="1036.93125" x2="1036.93125" y1="599" y2="607" stroke="#9c4822" stroke-width="1"/>
+<circle cx="1030.2958333333333" cy="603" r="4.3" fill="#9c4822"/>
+<text x="1132" y="608" font-size="15" font-weight="600" text-anchor="start" fill="#9c4822">76.0%</text>
+<line x1="1080.5791666666667" x2="1085.84375" y1="621" y2="621" stroke="#006d71" stroke-width="2.5"/>
+<line x1="1080.5791666666667" x2="1080.5791666666667" y1="617" y2="625" stroke="#006d71" stroke-width="1"/>
+<line x1="1085.84375" x2="1085.84375" y1="617" y2="625" stroke="#006d71" stroke-width="1"/>
+<circle cx="1083.1604166666666" cy="621" r="4.3" fill="#006d71"/>
+<text x="1132" y="626" font-size="15" font-weight="600" text-anchor="start" fill="#006d71">91.7%</text>
+<text x="47" y="668" font-size="16" font-weight="500" text-anchor="start" fill="#162a40">Mixed resources</text>
+<line x1="40" x2="1230" y1="689" y2="689" stroke="#bacdd8" stroke-width="1"/>
+<line x1="476.55833333333334" x2="488.40000000000003" y1="654" y2="654" stroke="#9c4822" stroke-width="2.5"/>
+<line x1="476.55833333333334" x2="476.55833333333334" y1="650" y2="658" stroke="#9c4822" stroke-width="1"/>
+<line x1="488.40000000000003" x2="488.40000000000003" y1="650" y2="658" stroke="#9c4822" stroke-width="1"/>
+<circle cx="482.56666666666666" cy="654" r="4.3" fill="#9c4822"/>
+<text x="662" y="659" font-size="15" font-weight="600" text-anchor="start" fill="#9c4822">52.8%</text>
+<line x1="484.14166666666665" x2="498.8416666666667" y1="672" y2="672" stroke="#006d71" stroke-width="2.5"/>
+<line x1="484.14166666666665" x2="484.14166666666665" y1="668" y2="676" stroke="#006d71" stroke-width="1"/>
+<line x1="498.8416666666667" x2="498.8416666666667" y1="668" y2="676" stroke="#006d71" stroke-width="1"/>
+<circle cx="491.4916666666667" cy="672" r="4.3" fill="#006d71"/>
+<text x="662" y="677" font-size="15" font-weight="600" text-anchor="start" fill="#006d71">55.5%</text>
+<line x1="950.0583333333334" x2="961.4916666666667" y1="654" y2="654" stroke="#9c4822" stroke-width="2.5"/>
+<line x1="950.0583333333334" x2="950.0583333333334" y1="650" y2="658" stroke="#9c4822" stroke-width="1"/>
+<line x1="961.4916666666667" x2="961.4916666666667" y1="650" y2="658" stroke="#9c4822" stroke-width="1"/>
+<circle cx="955.7750000000001" cy="654" r="4.3" fill="#9c4822"/>
+<text x="1132" y="659" font-size="15" font-weight="600" text-anchor="start" fill="#9c4822">53.8%</text>
+<line x1="953.2083333333334" x2="969.1916666666666" y1="672" y2="672" stroke="#006d71" stroke-width="2.5"/>
+<line x1="953.2083333333334" x2="953.2083333333334" y1="668" y2="676" stroke="#006d71" stroke-width="1"/>
+<line x1="969.1916666666666" x2="969.1916666666666" y1="668" y2="676" stroke="#006d71" stroke-width="1"/>
+<circle cx="961.025" cy="672" r="4.3" fill="#006d71"/>
+<text x="1132" y="677" font-size="15" font-weight="600" text-anchor="start" fill="#006d71">55.4%</text>
+<text x="47" y="719" font-size="16" font-weight="500" text-anchor="start" fill="#162a40">Switch onset</text>
+<line x1="314.668976278248" x2="318.60884649110886" y1="705" y2="705" stroke="#9c4822" stroke-width="2.5"/>
+<line x1="314.668976278248" x2="314.668976278248" y1="701" y2="709" stroke="#9c4822" stroke-width="1"/>
+<line x1="318.60884649110886" x2="318.60884649110886" y1="701" y2="709" stroke="#9c4822" stroke-width="1"/>
+<circle cx="316.67133510831303" cy="705" r="4.3" fill="#9c4822"/>
+<text x="662" y="710" font-size="15" font-weight="600" text-anchor="start" fill="#9c4822">3.5%</text>
+<line x1="467.2127195618692" x2="470.36716385897375" y1="723" y2="723" stroke="#006d71" stroke-width="2.5"/>
+<line x1="467.2127195618692" x2="467.2127195618692" y1="719" y2="727" stroke="#006d71" stroke-width="1"/>
+<line x1="470.36716385897375" x2="470.36716385897375" y1="719" y2="727" stroke="#006d71" stroke-width="1"/>
+<circle cx="468.84898594173694" cy="723" r="4.3" fill="#006d71"/>
+<text x="662" y="728" font-size="15" font-weight="600" text-anchor="start" fill="#006d71">48.8%</text>
+<line x1="784.8655115404383" x2="788.7529791599211" y1="705" y2="705" stroke="#9c4822" stroke-width="2.5"/>
+<line x1="784.8655115404383" x2="784.8655115404383" y1="701" y2="709" stroke="#9c4822" stroke-width="1"/>
+<line x1="788.7529791599211" x2="788.7529791599211" y1="701" y2="709" stroke="#9c4822" stroke-width="1"/>
+<circle cx="786.7672359390033" cy="705" r="4.3" fill="#9c4822"/>
+<text x="1132" y="710" font-size="15" font-weight="600" text-anchor="start" fill="#9c4822">3.5%</text>
+<line x1="937.157535284466" x2="939.8798288079176" y1="723" y2="723" stroke="#006d71" stroke-width="2.5"/>
+<line x1="937.157535284466" x2="937.157535284466" y1="719" y2="727" stroke="#006d71" stroke-width="1"/>
+<line x1="939.8798288079176" x2="939.8798288079176" y1="719" y2="727" stroke="#006d71" stroke-width="1"/>
+<circle cx="938.5728050310087" cy="723" r="4.3" fill="#006d71"/>
+<text x="1132" y="728" font-size="15" font-weight="600" text-anchor="start" fill="#006d71">48.7%</text>
+<text x="47" y="770" font-size="16" font-weight="500" text-anchor="start" fill="#162a40">D after switch</text>
+<line x1="433.3483883619308" x2="454.5593921482563" y1="756" y2="756" stroke="#9c4822" stroke-width="2.5"/>
+<line x1="433.3483883619308" x2="433.3483883619308" y1="752" y2="760" stroke="#9c4822" stroke-width="1"/>
+<line x1="454.5593921482563" x2="454.5593921482563" y1="752" y2="760" stroke="#9c4822" stroke-width="1"/>
+<circle cx="443.8302021980286" cy="756" r="4.3" fill="#9c4822"/>
+<text x="662" y="761" font-size="15" font-weight="600" text-anchor="start" fill="#9c4822">41.3%</text>
+<line x1="391.82727395951747" x2="432.5432722148299" y1="774" y2="774" stroke="#006d71" stroke-width="2.5"/>
+<line x1="391.82727395951747" x2="391.82727395951747" y1="770" y2="778" stroke="#006d71" stroke-width="1"/>
+<line x1="432.5432722148299" x2="432.5432722148299" y1="770" y2="778" stroke="#006d71" stroke-width="1"/>
+<circle cx="411.2804805755615" cy="774" r="4.3" fill="#006d71"/>
+<text x="662" y="779" font-size="15" font-weight="600" text-anchor="start" fill="#006d71">31.6%</text>
+<line x1="911.801911123991" x2="940.8491445428133" y1="756" y2="756" stroke="#9c4822" stroke-width="2.5"/>
+<line x1="911.801911123991" x2="911.801911123991" y1="752" y2="760" stroke="#9c4822" stroke-width="1"/>
+<line x1="940.8491445428133" x2="940.8491445428133" y1="752" y2="760" stroke="#9c4822" stroke-width="1"/>
+<circle cx="925.9225492238999" cy="756" r="4.3" fill="#9c4822"/>
+<text x="1132" y="761" font-size="15" font-weight="600" text-anchor="start" fill="#9c4822">44.9%</text>
+<line x1="864.7888592833281" x2="908.153924715817" y1="774" y2="774" stroke="#006d71" stroke-width="2.5"/>
+<line x1="864.7888592833281" x2="864.7888592833281" y1="770" y2="778" stroke="#006d71" stroke-width="1"/>
+<line x1="908.153924715817" x2="908.153924715817" y1="770" y2="778" stroke="#006d71" stroke-width="1"/>
+<circle cx="885.2375130653381" cy="774" r="4.3" fill="#006d71"/>
+<text x="1132" y="779" font-size="15" font-weight="600" text-anchor="start" fill="#006d71">32.8%</text>
+<text x="47" y="821" font-size="16" font-weight="500" text-anchor="start" fill="#162a40">Within-world false alarms</text>
+<line x1="312.724921875" x2="314.103125" y1="807" y2="807" stroke="#9c4822" stroke-width="2.5"/>
+<line x1="312.724921875" x2="312.724921875" y1="803" y2="811" stroke="#9c4822" stroke-width="1"/>
+<line x1="314.103125" x2="314.103125" y1="803" y2="811" stroke="#9c4822" stroke-width="1"/>
+<circle cx="313.425" cy="807" r="4.3" fill="#9c4822"/>
+<text x="662" y="812" font-size="15" font-weight="600" text-anchor="start" fill="#9c4822">2.5%</text>
+<line x1="314.934375" x2="316.003125" y1="825" y2="825" stroke="#006d71" stroke-width="2.5"/>
+<line x1="314.934375" x2="314.934375" y1="821" y2="829" stroke="#006d71" stroke-width="1"/>
+<line x1="316.003125" x2="316.003125" y1="821" y2="829" stroke="#006d71" stroke-width="1"/>
+<circle cx="315.45" cy="825" r="4.3" fill="#006d71"/>
+<text x="662" y="830" font-size="15" font-weight="600" text-anchor="start" fill="#006d71">3.1%</text>
+<line x1="782.628125" x2="784.20625" y1="807" y2="807" stroke="#9c4822" stroke-width="2.5"/>
+<line x1="782.628125" x2="782.628125" y1="803" y2="811" stroke="#9c4822" stroke-width="1"/>
+<line x1="784.20625" x2="784.20625" y1="803" y2="811" stroke="#9c4822" stroke-width="1"/>
+<circle cx="783.4375" cy="807" r="4.3" fill="#9c4822"/>
+<text x="1132" y="812" font-size="15" font-weight="600" text-anchor="start" fill="#9c4822">2.5%</text>
+<line x1="785.115625" x2="786.025078125" y1="825" y2="825" stroke="#006d71" stroke-width="2.5"/>
+<line x1="785.115625" x2="785.115625" y1="821" y2="829" stroke="#006d71" stroke-width="1"/>
+<line x1="786.025078125" x2="786.025078125" y1="821" y2="829" stroke="#006d71" stroke-width="1"/>
+<circle cx="785.5625" cy="825" r="4.3" fill="#006d71"/>
+<text x="1132" y="830" font-size="15" font-weight="600" text-anchor="start" fill="#006d71">3.1%</text>
+<text x="40" y="884" font-size="16" font-weight="400" text-anchor="start" fill="#162a40">The first two rows use the ten single-parent worlds. Paid recall credit measures training events in the latest block.</text>
+<text x="40" y="910" font-size="16" font-weight="400" text-anchor="start" fill="#162a40">The remaining rows use frozen probes. Lower false-alarm rates are better. Navigation return is reported in the tables.</text>
+</g></svg>

@@ -14,6 +14,10 @@ This repository includes curated source snapshots, original reports and summary 
 
 The [historical source index](../historical/README.md) includes 17 experiment snapshots. The U5.2 guide states that the original source archive excludes runs52 and lag52; retain them separately for exact replay. The curated files deliberately omit binaries, raw checkpoints, logs, private manifests and certain other non-source artifacts. Personal absolute home paths in documentation were replaced with a portable placeholder. Original archive hashes apply to the original artifacts, not the curated public copy. No software license has been selected or asserted.
 
+## December 26 documentation release (U5.3–U5.5)
+
+[Public reports, methods, protocols, tables and figures](2026-12-26/README.md) cover the three subsequent local experimental cycles, each with 100 primary and 20 separate replication seeds. The recorded local preregistrations, corrected comparisons and integrity checks are described in each report. Complete original source archives, raw checkpoints and private evidence are not released here. The U5.5 report references final source ZIP and checksum manifest files which were not present in the inspected local directory during this publication; the methods, generated C++ file and results were present. This documentation is not an independently replayable artifact package.
+
 ## Before claiming independent reproducibility
 
 1. Restore the original source archive and exact experiment evidence, including runs52 and lag52, and verify their recorded checksums.
