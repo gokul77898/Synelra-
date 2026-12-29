@@ -1,0 +1,37 @@
+# SYNELRA research update · U5.6–U9.5
+
+**Status: experimental research, not a solved continual-learning system.** This release contains public research evidence only: results reports, tabulated measurements and original experimental figures from 18 completed local research cycles. No new source code, implementation diffs, source archives, raw checkpoints, private logs or reproduction scripts are included. The original reports were read from the project's local archives; links to private deliverables were disabled, and numerical results were preserved. Individual cohorts have different protocols; use matched comparisons in each report rather than treating all scores as directly comparable.
+
+## Research history and evidence
+
+| Cycle | Principal result and limitation | Public documents |
+|---|---|---|
+| U5.6 | Retention rose to 99.41%, but correct attribution fell to 19.14%. Distinguishable earlier sensory evidence enabled 99.49% recognition; protecting traces alone did not improve behavior. | [RESULTS](U5.6/U56_RESULTS.md) · [TABLES](U5.6/U56_TABLES.md) |
+| U5.7 | Repeated correct attribution improved later rewarding choices over incorrect attribution by 8.94 percentage points (95% CI 5.27–12.89). Mixed delayed-reward acquisition failed. | [MIXED](U5.7/U57_MIXED.svg) · [REPETITION](U5.7/U57_REPETITION.svg) · [RESULTS](U5.7/U57_RESULTS.md) · [TABLES](U5.7/U57_TABLES.md) |
+| U5.8 | Learned reliability AUROC 0.669, below recency 0.855 and salience 0.984. The gate suppressed useful learning as well as errors. | [CALIBRATION](U5.8/U58_CALIBRATION.svg) · [LEARNING](U5.8/U58_LEARNING.svg) · [RESULTS](U5.8/U58_RESULTS.md) · [TABLES](U5.8/U58_TABLES.md) |
+| U5.9 | Even examiner-selected updates failed the joint target; independent delayed reward reached 95.05%, mixed 30.73%. Information ambiguity and interference were separated. | [REPETITION](U5.9/U59_REPETITION.svg) · [RESULTS](U5.9/U59_RESULTS.md) · [SELECTOR](U5.9/U59_SELECTOR.svg) · [TABLES](U5.9/U59_TABLES.md) |
+| U6 | Context decoding reached 99.6%, but actual rewarding choices were 41.2%. Shared motor contributions dominated the contextual signal. | [BEHAVIOR](U6/U6_BEHAVIOR.svg) · [CONTEXT](U6/U6_CONTEXT.svg) · [RESULTS](U6/U6_RESULTS.md) |
+| U6.1 | Context-dependent routing improved controlled first choices to 68.10% versus U6 at 47.01%; exchanging context states reduced accuracy to 13.15%. Retention and mixed tasks failed. | [MIXED](U6.1/U61_MIXED.svg) · [RESULTS](U6.1/U61_RESULTS.md) · [ROUTING](U6.1/U61_ROUTING.svg) · [SWITCHES](U6.1/U61_SWITCHES.svg) · [TABLES](U6.1/U61_TABLES.md) |
+| U6.2 | Switch latency fell from 6.99 to 2.95 decisions; correct routing after six decisions rose to 96.2%. Motor-memory interference remained. | [PERFORMANCE](U6.2/U62_PERFORMANCE.svg) · [RESULTS](U6.2/U62_RESULTS.md) · [SWITCHING](U6.2/U62_SWITCHING.svg) · [TABLES](U6.2/U62_TABLES.md) |
+| U6.3 | Context-conditioned protection reduced plasticity without preserving competing skills; isolated temporal recognition 68.88% fell to 38.09% after competing experience. | [CONFLICT](U6.3/U63_CONFLICT.svg) · [PERFORMANCE](U6.3/U63_PERFORMANCE.svg) · [RESULTS](U6.3/U63_RESULTS.md) |
+| U7 | Individual skill fits outperformed joint fits. Shared versus contextual readout competition contributed causally to the acquisition–retention trade-off. Rewiring benefit remained unproven. | [PERFORMANCE](U7/U7_PERFORMANCE.svg) · [RESULTS](U7/U7_RESULTS.md) · [TRANSFER](U7/U7_TRANSFER.svg) |
+| U8 | After A, accuracy fell from 92.19% to 25.65% following B; restoring prior motor connections recovered 92.25%. Relevant experience helped a composition test (9.31% to 17.82%), not yet faster learning. | [CURVES](U8/U8_CURVES.svg) · [PERFORMANCE](U8/U8_PERFORMANCE.svg) · [RESULTS](U8/U8_RESULTS.md) |
+| U8.1 | Conflicting reuse of A's pathway fell from 95.06% to 0.35%. Examiner-selected pathways recovered A and C above 92%; autonomous retrieval still failed. | [RESULTS](U8.1/U81_RESULTS.md) · [TABLES](U8.1/U81_TABLES.md) |
+| U8.2 | C acquisition recovered to 88.67%, but learning C damaged A. Restoring earlier motor connections recovered A to 84.11%. | [PERFORMANCE](U8.2/U82_PERFORMANCE.svg) · [RESULTS](U8.2/U82_RESULTS.md) · [TABLES](U8.2/U82_TABLES.md) · [TIMING](U8.2/U82_TIMING.svg) |
+| U9 | The controller selected B's pathway 97.59% of the time but scored 64.19%; isolated B also struggled (65.76%). Acquisition, not merely routing, was limiting. | [LEARNING](U9/U9_LEARNING.svg) · [RESULTS](U9/U9_RESULTS.md) · [TABLES](U9/U9_TABLES.md) |
+| U9.1 | Autonomous first-action acquisition improved from 66.02% to 90.04%. A simpler correction scored 90.43%; the registered superiority gate failed (25/26). | [CURVES](U9.1/U91_CURVES.svg) · [RESULTS](U9.1/U91_RESULTS.md) · [TABLES](U9.1/U91_TABLES.md) |
+| U9.2 | Grouped U9.1 reached 88.41%, 86.91%, 92.90% on A, B, C in ABC order only. Other orders and mixed learning failed. Diagnostic restoration of sensory–temporal weights recovered A/B to 86.59%/90.10%. | [CURVES](U9.2/U92_CURVES.svg) · [RESULTS](U9.2/U92_RESULTS.md) · [TABLES](U9.2/U92_TABLES.md) |
+| U9.3 | Selective protection did not beat random suppression. After A, C applied feedback to activity two choices earlier, despite current-action rewards. No order met all three mean targets. | [CURVES](U9.3/U93_CURVES.svg) · [RESULTS](U9.3/U93_RESULTS.md) · [TABLES](U9.3/U93_TABLES.md) |
+| U9.4 | A causal timing repair improved C after A from 26.95% to 93.49%; correct credit rose from 0% to 92.39%. One of six orders passed; simple decay was stronger on unfamiliar delays. 36/67 checks. | [CURVES](U9.4/U94_CURVES.svg) · [RESULTS](U9.4/U94_RESULTS.md) · [TABLES](U9.4/U94_TABLES.md) |
+| U9.5 | Three-step credit reached 99.125%, variable-delay credit 95.87%, but mixed performance fell to 34.88% and zero orders passed. Delayed outcomes can be mistaken for failure before delivery. 19/69 checks. | [CURVES](U9.5/U95_CURVES.svg) · [RESULTS](U9.5/U95_RESULTS.md) · [TABLES](U9.5/U95_TABLES.md) |
+
+## What is established and what remains open
+
+- Local experience-driven learning without backpropagation is demonstrated on controlled tasks. It is still training, not learning without training.
+- A/B/C retention above 85% occurred in specific reported orders, not across all orders. Examiner restorations and fitted-weight diagnostics are not autonomous success.
+- Correct event selection is not a sufficient learning objective. U9.5's correct credit improves sharply while mixed behavior and retention decline.
+- In a separate historical U9.5 diagnostic, variable-delay frozen behavior was 70.64% normally, 58.30% with matched-count random suppression, and 93.65% when an examiner allowed writes only at verified deliveries. The delivery information is privileged; this is causal evidence about timing, not a deployable solution.
+- The pending U9.6 study will investigate whether the network can distinguish an unresolved outcome from a confirmed failure using only observable information. No U9.6 results are claimed.
+- The larger 100-seed and 20-seed replication cohorts were withheld in these later cycles when registered advancement gates failed. The experiments do not establish superiority over established continual-learning methods or hardware efficiency.
+
+[Research dashboard](https://syntrum-research-board.slatestrawberry129.chatgpt.site) · [Evidence provenance](PROVENANCE.md) · [Earlier U5.3–U5.5 release](../2026-12-26/README.md)

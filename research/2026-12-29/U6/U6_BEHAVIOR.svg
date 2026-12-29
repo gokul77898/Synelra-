@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="565" viewBox="0 0 1000 565"><rect width="100%" height="100%" fill="#f8fafc"/><g font-family="Helvetica, Arial">
+<text x="34" y="47" font-size="26" fill="#193448" font-weight="670" text-anchor="start">U6 changes different skills in opposite directions</text>
+<text x="34" y="78" font-size="16" fill="#193448" font-weight="400" text-anchor="start">U6 minus U5.5  ·  normalized score points  ·  mean and paired 95% bootstrap interval</text>
+<circle cx="610" cy="112" r="6" fill="#86572e"/>
+<text x="624" y="117" font-size="17" fill="#193448" font-weight="400" text-anchor="start">Original</text>
+<circle cx="770" cy="112" r="6" fill="#006b8a"/>
+<text x="784" y="117" font-size="17" fill="#193448" font-weight="400" text-anchor="start">Persistent</text>
+<path d="M243.0 140L243.0 510" stroke="#d6e0e6" stroke-width="1"/>
+<text x="243.0" y="534" font-size="15" fill="#193448" font-weight="400" text-anchor="middle">-10</text>
+<path d="M391.5 140L391.5 510" stroke="#d6e0e6" stroke-width="1"/>
+<text x="391.5" y="534" font-size="15" fill="#193448" font-weight="400" text-anchor="middle">-5</text>
+<path d="M540.0 140L540.0 510" stroke="#405369" stroke-width="1.8"/>
+<text x="540.0" y="534" font-size="15" fill="#193448" font-weight="400" text-anchor="middle">0</text>
+<path d="M688.5 140L688.5 510" stroke="#d6e0e6" stroke-width="1"/>
+<text x="688.5" y="534" font-size="15" fill="#193448" font-weight="400" text-anchor="middle">5</text>
+<path d="M837.0 140L837.0 510" stroke="#d6e0e6" stroke-width="1"/>
+<text x="837.0" y="534" font-size="15" fill="#193448" font-weight="400" text-anchor="middle">10</text>
+<text x="30" y="168" font-size="16" fill="#193448" font-weight="400" text-anchor="start">Navigation ÷ 24</text>
+<path d="M509.20751953125 154L567.3768676757812 154" stroke="#86572e" stroke-width="3"/>
+<circle cx="537.5830078125" cy="154" r="5" fill="#86572e"/>
+<text x="953" y="159" font-size="15" fill="#86572e" font-weight="670" text-anchor="end">-0.08</text>
+<path d="M491.4663940429687 170L542.6103515625 170" stroke="#006b8a" stroke-width="3"/>
+<circle cx="516.5390625" cy="170" r="5" fill="#006b8a"/>
+<text x="953" y="175" font-size="15" fill="#006b8a" font-weight="670" text-anchor="end">-0.79</text>
+<text x="30" y="222" font-size="16" fill="#193448" font-weight="400" text-anchor="start">Delayed recall</text>
+<path d="M380.47851562500006 208L482.9589843750001 208" stroke="#86572e" stroke-width="3"/>
+<circle cx="431.71875000000006" cy="208" r="5" fill="#86572e"/>
+<text x="953" y="213" font-size="15" fill="#86572e" font-weight="670" text-anchor="end">-3.65</text>
+<path d="M468.45703125 224L533.2324218750001 224" stroke="#006b8a" stroke-width="3"/>
+<circle cx="500.361328125" cy="224" r="5" fill="#006b8a"/>
+<text x="953" y="229" font-size="15" fill="#006b8a" font-weight="670" text-anchor="end">-1.33</text>
+<text x="30" y="276" font-size="16" fill="#193448" font-weight="400" text-anchor="start">Temporal recognition</text>
+<path d="M365.97656250000006 262L650.21484375 262" stroke="#86572e" stroke-width="3"/>
+<circle cx="505.1953125" cy="262" r="5" fill="#86572e"/>
+<text x="953" y="267" font-size="15" fill="#86572e" font-weight="670" text-anchor="end">-1.17</text>
+<path d="M607.67578125 278L804.90234375 278" stroke="#006b8a" stroke-width="3"/>
+<circle cx="704.35546875" cy="278" r="5" fill="#006b8a"/>
+<text x="953" y="283" font-size="15" fill="#006b8a" font-weight="670" text-anchor="end">+5.53</text>
+<text x="30" y="330" font-size="16" fill="#193448" font-weight="400" text-anchor="start">Delayed reward</text>
+<path d="M255.76171875 316L491.66015625 316" stroke="#86572e" stroke-width="3"/>
+<circle cx="375.64453125" cy="316" r="5" fill="#86572e"/>
+<text x="953" y="321" font-size="15" fill="#86572e" font-weight="670" text-anchor="end">-5.53</text>
+<path d="M422.05078125 332L569.00390625 332" stroke="#006b8a" stroke-width="3"/>
+<circle cx="493.59375" cy="332" r="5" fill="#006b8a"/>
+<text x="953" y="337" font-size="15" fill="#006b8a" font-weight="670" text-anchor="end">-1.56</text>
+<text x="30" y="384" font-size="16" fill="#193448" font-weight="400" text-anchor="start">Alternation</text>
+<path d="M412.38281250000006 370L479.41406250000006 370" stroke="#86572e" stroke-width="3"/>
+<circle cx="446.7041015625" cy="370" r="5" fill="#86572e"/>
+<text x="953" y="375" font-size="15" fill="#86572e" font-weight="670" text-anchor="end">-3.14</text>
+<path d="M416.572265625 386L468.94445800781216 386" stroke="#006b8a" stroke-width="3"/>
+<circle cx="442.67578125" cy="386" r="5" fill="#006b8a"/>
+<text x="953" y="391" font-size="15" fill="#006b8a" font-weight="670" text-anchor="end">-3.28</text>
+<text x="30" y="438" font-size="16" fill="#193448" font-weight="400" text-anchor="start">Resource allocation</text>
+<path d="M447.1875 424L532.265625 424" stroke="#86572e" stroke-width="3"/>
+<circle cx="491.66015625" cy="424" r="5" fill="#86572e"/>
+<text x="953" y="429" font-size="15" fill="#86572e" font-weight="670" text-anchor="end">-1.63</text>
+<path d="M461.3671875 440L559.3359375 440" stroke="#006b8a" stroke-width="3"/>
+<circle cx="511.640625" cy="440" r="5" fill="#006b8a"/>
+<text x="953" y="445" font-size="15" fill="#006b8a" font-weight="670" text-anchor="end">-0.95</text>
+<text x="30" y="492" font-size="16" fill="#193448" font-weight="670" text-anchor="start">Mixed mean</text>
+<path d="M433.002374267578 478L499.38123779296876 478" stroke="#86572e" stroke-width="3"/>
+<circle cx="464.75097656249994" cy="478" r="5" fill="#86572e"/>
+<text x="953" y="483" font-size="15" fill="#86572e" font-weight="670" text-anchor="end">-2.53</text>
+<path d="M505.32911987304686 494L549.7862670898437 494" stroke="#006b8a" stroke-width="3"/>
+<circle cx="528.1943359375" cy="494" r="5" fill="#006b8a"/>
+<text x="953" y="499" font-size="15" fill="#006b8a" font-weight="670" text-anchor="end">-0.40</text>
+</g></svg>

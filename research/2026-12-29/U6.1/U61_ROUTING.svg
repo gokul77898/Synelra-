@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="592" viewBox="0 0 1080 592"><rect width="100%" height="100%" fill="#f7fafb"/><g font-family="Helvetica, Arial">
+<text x="36" y="48" text-anchor="start" font-weight="650" font-size="28" fill="#142e46">First choices depend on the learned route</text>
+<text x="36" y="81" text-anchor="start" font-weight="400" font-size="17" fill="#4c6578">Opposite first-action mappings after 60 steps of informative history  ·  16 fresh seeds  ·  95% paired bootstrap intervals</text>
+<path d="M275.0 125 L275.0 539" stroke="#d8e3e7" stroke-width="1" fill="none"/>
+<text x="275.0" y="566" text-anchor="middle" font-weight="400" font-size="15" fill="#4c6578">0%</text>
+<path d="M407.0 125 L407.0 539" stroke="#d8e3e7" stroke-width="1" fill="none"/>
+<text x="407.0" y="566" text-anchor="middle" font-weight="400" font-size="15" fill="#4c6578">20%</text>
+<path d="M539.0 125 L539.0 539" stroke="#d8e3e7" stroke-width="1" fill="none"/>
+<text x="539.0" y="566" text-anchor="middle" font-weight="400" font-size="15" fill="#4c6578">40%</text>
+<path d="M671.0 125 L671.0 539" stroke="#d8e3e7" stroke-width="1" fill="none"/>
+<text x="671.0" y="566" text-anchor="middle" font-weight="400" font-size="15" fill="#4c6578">60%</text>
+<path d="M803.0 125 L803.0 539" stroke="#d8e3e7" stroke-width="1" fill="none"/>
+<text x="803.0" y="566" text-anchor="middle" font-weight="400" font-size="15" fill="#4c6578">80%</text>
+<path d="M935.0 125 L935.0 539" stroke="#d8e3e7" stroke-width="1" fill="none"/>
+<text x="935.0" y="566" text-anchor="middle" font-weight="400" font-size="15" fill="#4c6578">100%</text>
+<text x="36" y="146" text-anchor="start" font-weight="400" font-size="17" fill="#4c6578">U5.5</text>
+<rect x="275" y="133" width="294.765625" height="16" rx="3" fill="#4c6578"/>
+<path d="M547.421875 141 L592.96875 141" stroke="#142e46" stroke-width="2" fill="none"/>
+<circle cx="569.765625" cy="141" fill="#142e46" r="4"/>
+<text x="1036" y="146" text-anchor="end" font-weight="650" font-size="17" fill="#4c6578">44.7%</text>
+<text x="36" y="188" text-anchor="start" font-weight="400" font-size="17" fill="#4c6578">U6</text>
+<rect x="275" y="175" width="310.234375" height="16" rx="3" fill="#4c6578"/>
+<path d="M568.046875 183 L602.421875 183" stroke="#142e46" stroke-width="2" fill="none"/>
+<circle cx="585.234375" cy="183" fill="#142e46" r="4"/>
+<text x="1036" y="188" text-anchor="end" font-weight="650" font-size="17" fill="#4c6578">47.0%</text>
+<text x="36" y="230" text-anchor="start" font-weight="400" font-size="17" fill="#4c6578">Normalization only</text>
+<rect x="275" y="217" width="375.546875" height="16" rx="3" fill="#4c6578"/>
+<path d="M624.765625 225 L675.46875 225" stroke="#142e46" stroke-width="2" fill="none"/>
+<circle cx="650.546875" cy="225" fill="#142e46" r="4"/>
+<text x="1036" y="230" text-anchor="end" font-weight="650" font-size="17" fill="#4c6578">56.9%</text>
+<text x="36" y="272" text-anchor="start" font-weight="650" font-size="17" fill="#00776e">U6.1</text>
+<rect x="275" y="259" width="449.453125" height="16" rx="3" fill="#00776e"/>
+<path d="M704.6875 267 L744.21875 267" stroke="#142e46" stroke-width="2" fill="none"/>
+<circle cx="724.453125" cy="267" fill="#142e46" r="4"/>
+<text x="1036" y="272" text-anchor="end" font-weight="650" font-size="17" fill="#00776e">68.1%</text>
+<text x="36" y="314" text-anchor="start" font-weight="400" font-size="17" fill="#4c6578">Routing disabled</text>
+<rect x="275" y="301" width="256.09375" height="16" rx="3" fill="#4c6578"/>
+<path d="M504.453125 309 L558.59375 309" stroke="#142e46" stroke-width="2" fill="none"/>
+<circle cx="531.09375" cy="309" fill="#142e46" r="4"/>
+<text x="1036" y="314" text-anchor="end" font-weight="650" font-size="17" fill="#4c6578">38.8%</text>
+<text x="36" y="356" text-anchor="start" font-weight="400" font-size="17" fill="#4c6578">Random routing</text>
+<rect x="275" y="343" width="239.765625" height="16" rx="3" fill="#4c6578"/>
+<path d="M488.984375 351 L543.125 351" stroke="#142e46" stroke-width="2" fill="none"/>
+<circle cx="514.765625" cy="351" fill="#142e46" r="4"/>
+<text x="1036" y="356" text-anchor="end" font-weight="650" font-size="17" fill="#4c6578">36.3%</text>
+<text x="36" y="398" text-anchor="start" font-weight="400" font-size="17" fill="#a64923">Context swapped</text>
+<rect x="275" y="385" width="86.796875" height="16" rx="3" fill="#a64923"/>
+<path d="M342.03125 393 L383.28125 393" stroke="#142e46" stroke-width="2" fill="none"/>
+<circle cx="361.796875" cy="393" fill="#142e46" r="4"/>
+<text x="1036" y="398" text-anchor="end" font-weight="650" font-size="17" fill="#a64923">13.2%</text>
+<text x="36" y="440" text-anchor="start" font-weight="400" font-size="17" fill="#a64923">Strongest group silent</text>
+<rect x="275" y="427" width="240.625" height="16" rx="3" fill="#a64923"/>
+<path d="M495.0 435 L536.25 435" stroke="#142e46" stroke-width="2" fill="none"/>
+<circle cx="515.625" cy="435" fill="#142e46" r="4"/>
+<text x="1036" y="440" text-anchor="end" font-weight="650" font-size="17" fill="#a64923">36.5%</text>
+<text x="36" y="482" text-anchor="start" font-weight="400" font-size="17" fill="#00776e">Unused group silent</text>
+<rect x="275" y="469" width="449.453125" height="16" rx="3" fill="#00776e"/>
+<path d="M704.6875 477 L744.21875 477" stroke="#142e46" stroke-width="2" fill="none"/>
+<circle cx="724.453125" cy="477" fill="#142e46" r="4"/>
+<text x="1036" y="482" text-anchor="end" font-weight="650" font-size="17" fill="#00776e">68.1%</text>
+<text x="36" y="524" text-anchor="start" font-weight="400" font-size="17" fill="#4c6578">Privileged diagnostic</text>
+<rect x="275" y="511" width="501.015625" height="16" rx="3" fill="#4c6578"/>
+<path d="M748.515625 519 L803.515625 519" stroke="#142e46" stroke-width="2" fill="none"/>
+<circle cx="776.015625" cy="519" fill="#142e46" r="4"/>
+<text x="1036" y="524" text-anchor="end" font-weight="650" font-size="17" fill="#4c6578">75.9%</text>
+</g></svg>

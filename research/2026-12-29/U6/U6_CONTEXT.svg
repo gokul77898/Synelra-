@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520"><rect width="100%" height="100%" fill="#f8fafc"/><g font-family="Helvetica, Arial">
+<text x="34" y="47" font-size="26" fill="#193448" font-weight="670" text-anchor="start">Can a better context signal change behavior?</text>
+<text x="34" y="78" font-size="16" fill="#193448" font-weight="400" text-anchor="start">Matched D and F histories  ·  16 held-out seeds  ·  dots and whiskers show means and 95% intervals</text>
+<circle cx="680" cy="112" r="6" fill="#536980"/>
+<text x="694" y="117" font-size="17" fill="#193448" font-weight="400" text-anchor="start">U5.5</text>
+<circle cx="820" cy="112" r="6" fill="#008373"/>
+<text x="834" y="117" font-size="17" fill="#193448" font-weight="400" text-anchor="start">U6</text>
+<path d="M275 143L275 467" stroke="#d7e1e7" stroke-width="1"/>
+<text x="275" y="493" font-size="14" fill="#193448" font-weight="400" text-anchor="middle">0%</text>
+<path d="M404 143L404 467" stroke="#d7e1e7" stroke-width="1"/>
+<text x="404" y="493" font-size="14" fill="#193448" font-weight="400" text-anchor="middle">20%</text>
+<path d="M533 143L533 467" stroke="#d7e1e7" stroke-width="1"/>
+<text x="533" y="493" font-size="14" fill="#193448" font-weight="400" text-anchor="middle">40%</text>
+<path d="M662 143L662 467" stroke="#d7e1e7" stroke-width="1"/>
+<text x="662" y="493" font-size="14" fill="#193448" font-weight="400" text-anchor="middle">60%</text>
+<path d="M791 143L791 467" stroke="#d7e1e7" stroke-width="1"/>
+<text x="791" y="493" font-size="14" fill="#193448" font-weight="400" text-anchor="middle">80%</text>
+<path d="M920 143L920 467" stroke="#d7e1e7" stroke-width="1"/>
+<text x="920" y="493" font-size="14" fill="#193448" font-weight="400" text-anchor="middle">100%</text>
+<text x="34" y="171" font-size="17" fill="#193448" font-weight="400" text-anchor="start">Observable history</text>
+<path d="M920.0 158L920.0 158" stroke="#536980" stroke-width="3"/>
+<circle cx="920.0" cy="158" r="5" fill="#536980"/>
+<text x="970" y="162" font-size="13" fill="#536980" font-weight="670" text-anchor="end">100.0</text>
+<path d="M920.0 174L920.0 174" stroke="#008373" stroke-width="3"/>
+<circle cx="920.0" cy="174" r="5" fill="#008373"/>
+<text x="970" y="178" font-size="13" fill="#008373" font-weight="670" text-anchor="end">100.0</text>
+<text x="34" y="226" font-size="17" fill="#193448" font-weight="400" text-anchor="start">Current firing</text>
+<path d="M597.5 213L597.5 213" stroke="#536980" stroke-width="3"/>
+<circle cx="597.5" cy="213" r="5" fill="#536980"/>
+<text x="970" y="217" font-size="13" fill="#536980" font-weight="670" text-anchor="end">50.0</text>
+<path d="M597.5 229L597.5 229" stroke="#008373" stroke-width="3"/>
+<circle cx="597.5" cy="229" r="5" fill="#008373"/>
+<text x="970" y="233" font-size="13" fill="#008373" font-weight="670" text-anchor="end">50.0</text>
+<text x="34" y="281" font-size="17" fill="#193448" font-weight="400" text-anchor="start">Context state</text>
+<path d="M572.9345703125 268L747.412109375 268" stroke="#536980" stroke-width="3"/>
+<circle cx="663.6376953125" cy="268" r="5" fill="#536980"/>
+<text x="970" y="272" font-size="13" fill="#536980" font-weight="670" text-anchor="end">60.3</text>
+<path d="M914.3310546875 284L920.0 284" stroke="#008373" stroke-width="3"/>
+<circle cx="917.48046875" cy="284" r="5" fill="#008373"/>
+<text x="970" y="288" font-size="13" fill="#008373" font-weight="670" text-anchor="end">99.6</text>
+<text x="34" y="336" font-size="17" fill="#193448" font-weight="400" text-anchor="start">Motor inputs</text>
+<path d="M604.4287109375 323L654.8193359375 323" stroke="#536980" stroke-width="3"/>
+<circle cx="628.3642578125" cy="323" r="5" fill="#536980"/>
+<text x="970" y="327" font-size="13" fill="#536980" font-weight="670" text-anchor="end">54.8</text>
+<path d="M617.0263671875 339L657.96875 339" stroke="#008373" stroke-width="3"/>
+<circle cx="638.4423828125" cy="339" r="5" fill="#008373"/>
+<text x="970" y="343" font-size="13" fill="#008373" font-weight="670" text-anchor="end">56.3</text>
+<text x="34" y="391" font-size="17" fill="#193448" font-weight="400" text-anchor="start">Action probabilities</text>
+<path d="M562.8564453125 378L610.7275390625 378" stroke="#536980" stroke-width="3"/>
+<circle cx="586.162109375" cy="378" r="5" fill="#536980"/>
+<text x="970" y="382" font-size="13" fill="#536980" font-weight="670" text-anchor="end">48.2</text>
+<path d="M572.3046875 394L615.7666015625 394" stroke="#008373" stroke-width="3"/>
+<circle cx="594.3505859375" cy="394" r="5" fill="#008373"/>
+<text x="970" y="398" font-size="13" fill="#008373" font-weight="670" text-anchor="end">49.5</text>
+<text x="34" y="446" font-size="17" fill="#193448" font-weight="670" text-anchor="start">Actual first choice</text>
+<path d="M523.173828125 433L581.123046875 433" stroke="#536980" stroke-width="3"/>
+<circle cx="550.888671875" cy="433" r="5" fill="#536980"/>
+<text x="970" y="437" font-size="13" fill="#536980" font-weight="670" text-anchor="end">42.8</text>
+<path d="M511.8359375 449L572.3046875 449" stroke="#008373" stroke-width="3"/>
+<circle cx="540.810546875" cy="449" r="5" fill="#008373"/>
+<text x="970" y="453" font-size="13" fill="#008373" font-weight="670" text-anchor="end">41.2</text>
+<path d="M30 410L973 410" stroke="#8495a5" stroke-width="1"/>
+</g></svg>

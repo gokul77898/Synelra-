@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="535" viewBox="0 0 1080 535"><rect width="100%" height="100%" fill="#f7fafb"/><g font-family="Helvetica, Arial">
+<text x="36" y="48" text-anchor="start" font-weight="650" font-size="28" fill="#142e46">Switching and staying are different problems</text>
+<text x="36" y="81" text-anchor="start" font-weight="400" font-size="17" fill="#4c6578">First action after a change of rule  ·  probabilities averaged across 16 seeds  ·  later encounters require a continuing run</text>
+<path d="M110 433 L987 433" stroke="#d8e3e7" stroke-width="1" fill="none"/>
+<text x="91" y="438" text-anchor="end" font-weight="400" font-size="15" fill="#4c6578">0%</text>
+<path d="M110 361 L987 361" stroke="#d8e3e7" stroke-width="1" fill="none"/>
+<text x="91" y="366" text-anchor="end" font-weight="400" font-size="15" fill="#4c6578">20%</text>
+<path d="M110 289 L987 289" stroke="#d8e3e7" stroke-width="1" fill="none"/>
+<text x="91" y="294" text-anchor="end" font-weight="400" font-size="15" fill="#4c6578">40%</text>
+<path d="M110 217 L987 217" stroke="#d8e3e7" stroke-width="1" fill="none"/>
+<text x="91" y="222" text-anchor="end" font-weight="400" font-size="15" fill="#4c6578">60%</text>
+<path d="M110 145 L987 145" stroke="#d8e3e7" stroke-width="1" fill="none"/>
+<text x="91" y="150" text-anchor="end" font-weight="400" font-size="15" fill="#4c6578">80%</text>
+<text x="120" y="466" text-anchor="middle" font-weight="400" font-size="16" fill="#142e46">Change</text>
+<text x="332" y="466" text-anchor="middle" font-weight="400" font-size="16" fill="#142e46">Second</text>
+<text x="544" y="466" text-anchor="middle" font-weight="400" font-size="16" fill="#142e46">Third</text>
+<text x="756" y="466" text-anchor="middle" font-weight="400" font-size="16" fill="#142e46">Fourth</text>
+<text x="968" y="466" text-anchor="middle" font-weight="400" font-size="16" fill="#142e46">Fifth or later</text>
+<circle cx="120" cy="115" fill="#00776e" r="5"/>
+<text x="134" y="120" text-anchor="start" font-weight="650" font-size="16" fill="#00776e">U6.1 correct</text>
+<path d="M120 379.25892857142856 L332 298.79464285714283" stroke="#00776e" stroke-width="3" fill="none"/>
+<path d="M332 298.79464285714283 L544 178.91071428571428" stroke="#00776e" stroke-width="3" fill="none"/>
+<path d="M544 178.91071428571428 L756 229.34821428571425" stroke="#00776e" stroke-width="3" fill="none"/>
+<path d="M756 229.34821428571425 L968 186.33630034953583" stroke="#00776e" stroke-width="3" fill="none"/>
+<circle cx="120" cy="379.25892857142856" fill="#00776e" r="6"/>
+<circle cx="332" cy="298.79464285714283" fill="#00776e" r="6"/>
+<circle cx="544" cy="178.91071428571428" fill="#00776e" r="6"/>
+<circle cx="756" cy="229.34821428571425" fill="#00776e" r="6"/>
+<circle cx="968" cy="186.33630034953583" fill="#00776e" r="6"/>
+<circle cx="395" cy="115" fill="#a64923" r="5"/>
+<text x="409" y="120" text-anchor="start" font-weight="650" font-size="16" fill="#a64923">U6.1 opposite</text>
+<path d="M120 178.83035714285717 L332 284.59375" stroke="#a64923" stroke-width="3" fill="none"/>
+<path d="M332 284.59375 L544 371.7678571428571" stroke="#a64923" stroke-width="3" fill="none"/>
+<path d="M544 371.7678571428571 L756 359.0982142857143" stroke="#a64923" stroke-width="3" fill="none"/>
+<path d="M756 359.0982142857143 L968 381.9411792254902" stroke="#a64923" stroke-width="3" fill="none"/>
+<circle cx="120" cy="178.83035714285717" fill="#a64923" r="6"/>
+<circle cx="332" cy="284.59375" fill="#a64923" r="6"/>
+<circle cx="544" cy="371.7678571428571" fill="#a64923" r="6"/>
+<circle cx="756" cy="359.0982142857143" fill="#a64923" r="6"/>
+<circle cx="968" cy="381.9411792254902" fill="#a64923" r="6"/>
+<circle cx="670" cy="115" fill="#4c6578" r="5"/>
+<text x="684" y="120" text-anchor="start" font-weight="650" font-size="16" fill="#4c6578">U6 correct</text>
+<path d="M120 305.24107142857144 L332 246.58928571428572" stroke="#4c6578" stroke-width="3" fill="none"/>
+<path d="M332 246.58928571428572 L544 271.1071428571429" stroke="#4c6578" stroke-width="3" fill="none"/>
+<path d="M544 271.1071428571429 L756 285.25" stroke="#4c6578" stroke-width="3" fill="none"/>
+<path d="M756 285.25 L968 260.9892443610214" stroke="#4c6578" stroke-width="3" fill="none"/>
+<circle cx="120" cy="305.24107142857144" fill="#4c6578" r="6"/>
+<circle cx="332" cy="246.58928571428572" fill="#4c6578" r="6"/>
+<circle cx="544" cy="271.1071428571429" fill="#4c6578" r="6"/>
+<circle cx="756" cy="285.25" fill="#4c6578" r="6"/>
+<circle cx="968" cy="260.9892443610214" fill="#4c6578" r="6"/>
+<text x="36" y="506" text-anchor="start" font-weight="400" font-size="15" fill="#4c6578">The opposite choice is the response rewarded by the preceding rule for this cue. The learner receives no change signal.</text>
+</g></svg>

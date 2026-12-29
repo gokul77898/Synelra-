@@ -1,10 +1,27 @@
 # SYNELRA — Brain-inspired continual learning research
 
-> **Research prototype · Updated December 26, 2026 · Completed research cycles through U5.5**
+> **Research prototype · Updated December 29, 2026 · Completed research cycles through U9.5**
 
 Synelra (previously SYNTRUM in the experiment reports) explores whether a small spiking neural network can learn from experience through local, reward-modulated plasticity, preserve prior skills, and adapt to unfamiliar situations. The long-term goal is a sample-efficient, low-cost continuously learning system that discovers useful cause-and-effect relationships without being taught every task.
 
 This is not a production model, a claim of human-like intelligence, or evidence of superiority over Transformers. It still learns through experience; avoiding backpropagation is not avoiding training. Local reinforcement learning is an established research direction.
+
+## Latest research status · U9.5
+
+**Continual learning remains unsolved.** The most recent cycles contain controlled evidence of both progress and failure. The publication preserves the results, including negative results, and does not promote U9.5 as a replacement.
+
+| Research milestone | Reported finding |
+|---|---|
+| U8 | Restoring previous motor connections recovered Skill A from 25.65% to 92.25%. |
+| U8.1 | Autonomous pathway separation reduced conflicting reuse of A's pathway from 95.06% to 0.35%; retrieval remained unreliable. |
+| U9.1 | Isolated first-action acquisition improved from 66.02% to 90.04%; simpler correction was competitive. |
+| U9.2 | A/B/C exceeded 85% on average in one order, not all six. |
+| U9.4 | C after A improved from 26.95% to 93.49% after timing repair. |
+| U9.5 | 99.125% three-step credit, 95.87% variable-delay credit, but 34.88% mixed score and zero of six orders passed. |
+
+**Next research question:** Can the network avoid weakening a useful connection while its reward is still pending, without losing the ability to learn from genuine failures? U9.6 is proposed; no completion result is published.
+
+[Full U5.6–U9.5 research record, statistical tables and figures](research/2026-12-29/README.md) · [Research dashboard](https://syntrum-research-board.slatestrawberry129.chatgpt.site)
 
 ## Central research questions
 
@@ -39,11 +56,11 @@ The network sometimes retains useful knowledge but its regulation mechanism prev
 
 Correct delayed-credit recording was restored for tested clean delays from 1 to 256 steps. With an equally salient competing cue, correct attribution was 0%. This indicates a remaining dependence on recency and salience rather than demonstrated causal discrimination. The overall research objective remains unmet.
 
-## Current verdict: U5.5
+## Historical verdict: U5.5 (December 26)
 
-The latest completed local cycle used 100 primary and 20 separate replication seeds. It improved **timing of event attribution**, but the learned timing rule did not beat a simpler heuristic and a shuffled-feedback control was competitive. On the six-task stream the behavioral gain was not statistically reliable on replication, navigation regressed, and one-event motor updates rarely changed the next choice. In isolation the delayed-reward task reached 97.41% (98.07% replication); the mixed context remains the bottleneck.
+That historical local cycle used 100 primary and 20 separate replication seeds. It improved **timing of event attribution**, but the learned timing rule did not beat a simpler heuristic and a shuffled-feedback control was competitive. On the six-task stream the behavioral gain was not statistically reliable on replication, navigation regressed, and one-event motor updates rarely changed the next choice. In isolation the delayed-reward task reached 97.41% (98.07% replication); the mixed context remains the bottleneck.
 
-**Immediate next diagnostic:** determine whether the first motor decision has sufficient observable information to distinguish incompatible rules, and separately measure the effects of event storage, selection and motor modification. No network expansion is justified by U5.5.
+**Next diagnostic at that time:** determine whether the first motor decision has sufficient observable information to distinguish incompatible rules, and separately measure the effects of event storage, selection and motor modification. No network expansion is justified by U5.5.
 
 [U5.3–U5.5 detailed release](research/2026-12-26/README.md) · [Actual U5.5 equations](research/2026-12-26/U55_METHODS.md) · [U5.5 results](research/2026-12-26/U55_RESULTS.md)
 
@@ -59,7 +76,7 @@ The latest completed local cycle used 100 primary and 20 separate replication se
 
 ## Release scope
 
-This repository contains curated historical source snapshots and original research reports, alongside the summary documentation. Full original source archives, raw checkpoints, run logs and private evidence are not publicly included. The source has not been independently built or replayed as part of this publication. Do not infer a trained model, independent replication, broad general intelligence, guaranteed retention or a cost advantage from this README.
+The existing repository contains previously published historical source snapshots. The December 29 update adds research reports, statistical tables and figures only; no new source code, implementation diffs, raw checkpoints or logs are released. Full original source archives, raw checkpoints, run logs and private evidence are not publicly included. The source has not been independently built or replayed as part of this publication. Do not infer a trained model, independent replication, broad general intelligence, guaranteed retention or a cost advantage from this README.
 
 The project has not yet established a field-level novel method or superiority over state-of-the-art conventional architectures. The [original standalone U5 report](historical/SYNTRUM-U5/U5_RESULTS.md), U5.1 and U5.2 are preserved separately. U5.3–U5.5 have been completed locally; their public documentation is released separately, while their complete source archives and raw data remain private. U5.5 source ZIP and final checksum manifest were not present in the inspected local directory during publication.
 
@@ -70,6 +87,7 @@ The project has not yet established a field-level novel method or superiority ov
 - [U5.2 retrieval and credit-assignment evidence](research/U52_RESULTS.md)
 - [U5.3 original proposed protocol (historical)](research/U53_PROTOCOL.md)
 - [U5.3–U5.5 completed results, methods, registered protocols and figures](research/2026-12-26/README.md)
+- [U5.6–U9.5 research results, statistical tables and figures](research/2026-12-29/README.md)
 - [Evidence and reproducibility](research/REPRODUCIBILITY.md)
 - [Related research](research/REFERENCES.md)
 
