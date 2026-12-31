@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="752" height="423.00" viewBox="0 0 1120 630" font-family="Helvetica Neue,Arial,sans-serif"><title>Frozen skill accuracy before and after D</title><rect width="100%" height="100%" fill="#fafbfc"/>
+<text x="44" y="50" text-anchor="start" fill="#142e43" font-size="29" font-weight="700">Frozen skill accuracy before and after D</text>
+<text x="44" y="83" text-anchor="start" fill="#456077" font-size="17" font-weight="400">Frozen test accuracy (%) across 16 paired seeds. Each row follows the same network through all four skills.</text>
+<text x="276" y="131" text-anchor="middle" fill="#142e43" font-size="18" font-weight="600">After three skills</text>
+<text x="664" y="131" text-anchor="middle" fill="#142e43" font-size="18" font-weight="600">After learning D</text>
+<text x="970" y="131" text-anchor="middle" fill="#142e43" font-size="18" font-weight="600">Final gate</text>
+<text x="177" y="168" text-anchor="middle" fill="#456077" font-size="15" font-weight="600">A</text>
+<text x="276" y="168" text-anchor="middle" fill="#456077" font-size="15" font-weight="600">B</text>
+<text x="375" y="168" text-anchor="middle" fill="#456077" font-size="15" font-weight="600">C</text>
+<text x="515" y="168" text-anchor="middle" fill="#456077" font-size="15" font-weight="600">A</text>
+<text x="614" y="168" text-anchor="middle" fill="#456077" font-size="15" font-weight="600">B</text>
+<text x="713" y="168" text-anchor="middle" fill="#456077" font-size="15" font-weight="600">C</text>
+<text x="812" y="168" text-anchor="middle" fill="#456077" font-size="15" font-weight="600">D</text>
+<text x="922" y="168" text-anchor="middle" fill="#456077" font-size="15" font-weight="600">Required</text>
+<text x="1022" y="168" text-anchor="middle" fill="#456077" font-size="15" font-weight="600">Passed</text>
+<text x="45" y="168" text-anchor="start" fill="#456077" font-size="15" font-weight="600">Order</text>
+<text x="45" y="215" text-anchor="start" fill="#142e43" font-size="15" font-weight="500">A → B → C</text>
+<rect x="132" y="185" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="177" y="214" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">89.58</text>
+<rect x="231" y="185" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="276" y="214" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">88.67</text>
+<rect x="330" y="185" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="375" y="214" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">93.36</text>
+<rect x="470" y="185" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="515" y="214" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">90.17</text>
+<rect x="569" y="185" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="614" y="214" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">89.58</text>
+<rect x="668" y="185" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="713" y="214" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">91.80</text>
+<rect x="767" y="185" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="812" y="214" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">87.11</text>
+<text x="922" y="214" text-anchor="middle" fill="#142e43" font-size="18" font-weight="600">14/16</text>
+<text x="1022" y="214" text-anchor="middle" fill="#142e43" font-size="18" font-weight="600">8/16</text>
+<text x="45" y="269" text-anchor="start" fill="#142e43" font-size="15" font-weight="500">A → C → B</text>
+<rect x="132" y="239" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="177" y="268" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">91.41</text>
+<rect x="231" y="239" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="276" y="268" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">90.17</text>
+<rect x="330" y="239" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="375" y="268" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">91.60</text>
+<rect x="470" y="239" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="515" y="268" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">89.39</text>
+<rect x="569" y="239" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="614" y="268" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">90.10</text>
+<rect x="668" y="239" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="713" y="268" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">91.73</text>
+<rect x="767" y="239" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="812" y="268" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">90.95</text>
+<text x="922" y="268" text-anchor="middle" fill="#142e43" font-size="18" font-weight="600">14/16</text>
+<text x="1022" y="268" text-anchor="middle" fill="#142e43" font-size="18" font-weight="600">9/16</text>
+<text x="45" y="323" text-anchor="start" fill="#142e43" font-size="15" font-weight="500">B → A → C</text>
+<rect x="132" y="293" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="177" y="322" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">90.89</text>
+<rect x="231" y="293" width="90" height="44" fill="#fae3d9" rx="6"/>
+<text x="276" y="322" text-anchor="middle" fill="#b0441b" font-size="19" font-weight="600">81.45</text>
+<rect x="330" y="293" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="375" y="322" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">93.36</text>
+<rect x="470" y="293" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="515" y="322" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">91.28</text>
+<rect x="569" y="293" width="90" height="44" fill="#fae3d9" rx="6"/>
+<text x="614" y="322" text-anchor="middle" fill="#b0441b" font-size="19" font-weight="600">82.36</text>
+<rect x="668" y="293" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="713" y="322" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">88.15</text>
+<rect x="767" y="293" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="812" y="322" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">90.10</text>
+<text x="922" y="322" text-anchor="middle" fill="#142e43" font-size="18" font-weight="600">14/16</text>
+<text x="1022" y="322" text-anchor="middle" fill="#142e43" font-size="18" font-weight="600">7/16</text>
+<text x="45" y="377" text-anchor="start" fill="#142e43" font-size="15" font-weight="500">B → C → A</text>
+<rect x="132" y="347" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="177" y="376" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">94.01</text>
+<rect x="231" y="347" width="90" height="44" fill="#fae3d9" rx="6"/>
+<text x="276" y="376" text-anchor="middle" fill="#b0441b" font-size="19" font-weight="600">82.36</text>
+<rect x="330" y="347" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="375" y="376" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">91.28</text>
+<rect x="470" y="347" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="515" y="376" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">91.15</text>
+<rect x="569" y="347" width="90" height="44" fill="#fae3d9" rx="6"/>
+<text x="614" y="376" text-anchor="middle" fill="#b0441b" font-size="19" font-weight="600">83.66</text>
+<rect x="668" y="347" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="713" y="376" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">91.34</text>
+<rect x="767" y="347" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="812" y="376" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">91.34</text>
+<text x="922" y="376" text-anchor="middle" fill="#142e43" font-size="18" font-weight="600">14/16</text>
+<text x="1022" y="376" text-anchor="middle" fill="#142e43" font-size="18" font-weight="600">8/16</text>
+<text x="45" y="431" text-anchor="start" fill="#142e43" font-size="15" font-weight="500">C → A → B</text>
+<rect x="132" y="401" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="177" y="430" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">91.08</text>
+<rect x="231" y="401" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="276" y="430" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">89.84</text>
+<rect x="330" y="401" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="375" y="430" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">91.28</text>
+<rect x="470" y="401" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="515" y="430" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">89.26</text>
+<rect x="569" y="401" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="614" y="430" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">89.58</text>
+<rect x="668" y="401" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="713" y="430" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">91.86</text>
+<rect x="767" y="401" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="812" y="430" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">90.89</text>
+<text x="922" y="430" text-anchor="middle" fill="#142e43" font-size="18" font-weight="600">14/16</text>
+<text x="1022" y="430" text-anchor="middle" fill="#142e43" font-size="18" font-weight="600">8/16</text>
+<text x="45" y="485" text-anchor="start" fill="#142e43" font-size="15" font-weight="500">C → B → A</text>
+<rect x="132" y="455" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="177" y="484" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">94.08</text>
+<rect x="231" y="455" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="276" y="484" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">87.63</text>
+<rect x="330" y="455" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="375" y="484" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">92.06</text>
+<rect x="470" y="455" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="515" y="484" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">91.21</text>
+<rect x="569" y="455" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="614" y="484" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">88.48</text>
+<rect x="668" y="455" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="713" y="484" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">91.80</text>
+<rect x="767" y="455" width="90" height="44" fill="#dbefe9" rx="6"/>
+<text x="812" y="484" text-anchor="middle" fill="#006f68" font-size="19" font-weight="600">91.02</text>
+<text x="922" y="484" text-anchor="middle" fill="#142e43" font-size="18" font-weight="600">14/16</text>
+<text x="1022" y="484" text-anchor="middle" fill="#142e43" font-size="18" font-weight="600">9/16</text>
+<path d="M44 522L1076 522" stroke="#d6dfe6" stroke-width="1" />
+<text x="45" y="557" text-anchor="start" fill="#456077" font-size="16" font-weight="400">Green cells meet 85%. The final gate also requires at most five points of loss for each earlier skill.</text>
+<text x="45" y="590" text-anchor="start" fill="#b0441b" font-size="18" font-weight="600">Each order is evaluated on the same 16 seeds. The six rows are dependent.</text>
+</svg>

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="752" height="453.21" viewBox="0 0 1120 675" font-family="Helvetica Neue,Arial,sans-serif"><title>Prior A, B and C experience slowed early D learning</title><rect width="100%" height="100%" fill="#fafbfc"/>
+<text x="44" y="50" text-anchor="start" fill="#142e43" font-size="29" font-weight="700">Prior A, B and C experience slowed early D learning</text>
+<text x="44" y="83" text-anchor="start" fill="#456077" font-size="17" font-weight="400">Accuracy during training, in blocks of 100 encounters. Bands show pointwise 95% intervals across 16 seeds.</text>
+<path d="M95 120L127 120" stroke="#006f68" stroke-width="4" />
+<text x="137" y="126" text-anchor="start" fill="#006f68" font-size="16" font-weight="600">After ABC</text>
+<path d="M340 120L372 120" stroke="#235ab7" stroke-width="4" />
+<text x="382" y="126" text-anchor="start" fill="#235ab7" font-size="16" font-weight="600">Fresh learner</text>
+<path d="M585 120L617 120" stroke="#744389" stroke-width="4" />
+<text x="627" y="126" text-anchor="start" fill="#744389" font-size="16" font-weight="600">Unrelated prior</text>
+<path d="M830 120L862 120" stroke="#b0441b" stroke-width="4" />
+<text x="872" y="126" text-anchor="start" fill="#b0441b" font-size="16" font-weight="600">Frozen after ABC</text>
+<path d="M95 540.0L1041 540.0" stroke="#d6dfe6" stroke-width="1" />
+<text x="79" y="546.0" text-anchor="end" fill="#456077" font-size="15" font-weight="400">0%</text>
+<path d="M95 464.0L1041 464.0" stroke="#d6dfe6" stroke-width="1" />
+<text x="79" y="470.0" text-anchor="end" fill="#456077" font-size="15" font-weight="400">20%</text>
+<path d="M95 388.0L1041 388.0" stroke="#d6dfe6" stroke-width="1" />
+<text x="79" y="394.0" text-anchor="end" fill="#456077" font-size="15" font-weight="400">40%</text>
+<path d="M95 312.0L1041 312.0" stroke="#d6dfe6" stroke-width="1" />
+<text x="79" y="318.0" text-anchor="end" fill="#456077" font-size="15" font-weight="400">60%</text>
+<path d="M95 236.0L1041 236.0" stroke="#d6dfe6" stroke-width="1" />
+<text x="79" y="242.0" text-anchor="end" fill="#456077" font-size="15" font-weight="400">80%</text>
+<path d="M95 160.0L1041 160.0" stroke="#d6dfe6" stroke-width="1" />
+<text x="79" y="166.0" text-anchor="end" fill="#456077" font-size="15" font-weight="400">100%</text>
+<text x="95.0" y="566" text-anchor="middle" fill="#456077" font-size="14" font-weight="400">100</text>
+<text x="181.0" y="566" text-anchor="middle" fill="#456077" font-size="14" font-weight="400">200</text>
+<text x="267.0" y="566" text-anchor="middle" fill="#456077" font-size="14" font-weight="400">300</text>
+<text x="353.0" y="566" text-anchor="middle" fill="#456077" font-size="14" font-weight="400">400</text>
+<text x="439.0" y="566" text-anchor="middle" fill="#456077" font-size="14" font-weight="400">500</text>
+<text x="525.0" y="566" text-anchor="middle" fill="#456077" font-size="14" font-weight="400">600</text>
+<text x="611.0" y="566" text-anchor="middle" fill="#456077" font-size="14" font-weight="400">700</text>
+<text x="697.0" y="566" text-anchor="middle" fill="#456077" font-size="14" font-weight="400">800</text>
+<text x="783.0" y="566" text-anchor="middle" fill="#456077" font-size="14" font-weight="400">900</text>
+<text x="869.0" y="566" text-anchor="middle" fill="#456077" font-size="14" font-weight="400">1,000</text>
+<text x="955.0" y="566" text-anchor="middle" fill="#456077" font-size="14" font-weight="400">1,100</text>
+<text x="1041.0" y="566" text-anchor="middle" fill="#456077" font-size="14" font-weight="400">1,200</text>
+<path d="M95 217.0L1041 217.0" stroke="#142e43" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="1050" y="222.0" text-anchor="start" fill="#142e43" font-size="14" font-weight="400">85%</text>
+<polygon points="95.0,450.66 181.0,459.88 267.0,451.18 353.0,451.89 439.0,452.88 525.0,451.73 611.0,452.24 697.0,455.69 783.0,451.57 869.0,456.99 955.0,452.28 1041.0,453.27 1041.0,435.42 955.0,438.90 869.0,442.94 783.0,438.27 697.0,446.15 611.0,435.62 525.0,433.05 439.0,435.66 353.0,441.12 267.0,436.96 181.0,437.91 95.0,438.23" fill="#b0441b" opacity=".12"/>
+<polyline points="95.0,444.33 181.0,449.24 267.0,444.29 353.0,446.43 439.0,444.60 525.0,442.31 611.0,444.21 697.0,450.94 783.0,444.80 869.0,449.71 955.0,445.83 1041.0,444.60" fill="none" stroke="#b0441b" stroke-width="3.2" stroke-linejoin="round"/>
+<circle cx="95.0" cy="444.32708333333335" fill="#b0441b" r="3.5"/>
+<circle cx="181.0" cy="449.23541666666665" fill="#b0441b" r="3.5"/>
+<circle cx="267.0" cy="444.2875" fill="#b0441b" r="3.5"/>
+<circle cx="353.0" cy="446.425" fill="#b0441b" r="3.5"/>
+<circle cx="439.0" cy="444.6041666666667" fill="#b0441b" r="3.5"/>
+<circle cx="525.0" cy="442.30833333333334" fill="#b0441b" r="3.5"/>
+<circle cx="611.0" cy="444.20833333333337" fill="#b0441b" r="3.5"/>
+<circle cx="697.0" cy="450.9375" fill="#b0441b" r="3.5"/>
+<circle cx="783.0" cy="444.8020833333333" fill="#b0441b" r="3.5"/>
+<circle cx="869.0" cy="449.7104166666667" fill="#b0441b" r="3.5"/>
+<circle cx="955.0" cy="445.83125" fill="#b0441b" r="3.5"/>
+<circle cx="1041.0" cy="444.60416666666663" fill="#b0441b" r="3.5"/>
+<polygon points="95.0,376.36 181.0,294.19 267.0,259.51 353.0,236.24 439.0,217.95 525.0,210.35 611.0,210.11 697.0,207.97 783.0,205.12 869.0,202.27 955.0,204.41 1041.0,205.12 1041.0,191.11 955.0,192.78 869.0,194.44 783.0,191.11 697.0,194.68 611.0,198.95 525.0,198.47 439.0,204.65 353.0,213.91 267.0,237.90 181.0,265.21 95.0,351.66" fill="#744389" opacity=".12"/>
+<polyline points="95.0,364.25 181.0,279.46 267.0,248.82 353.0,224.60 439.0,211.30 525.0,204.18 611.0,204.41 697.0,201.32 783.0,197.76 869.0,198.24 955.0,198.71 1041.0,197.76" fill="none" stroke="#744389" stroke-width="3.2" stroke-linejoin="round"/>
+<circle cx="95.0" cy="364.25" fill="#744389" r="3.5"/>
+<circle cx="181.0" cy="279.46250000000003" fill="#744389" r="3.5"/>
+<circle cx="267.0" cy="248.825" fill="#744389" r="3.5"/>
+<circle cx="353.0" cy="224.60000000000002" fill="#744389" r="3.5"/>
+<circle cx="439.0" cy="211.3" fill="#744389" r="3.5"/>
+<circle cx="525.0" cy="204.175" fill="#744389" r="3.5"/>
+<circle cx="611.0" cy="204.41250000000002" fill="#744389" r="3.5"/>
+<circle cx="697.0" cy="201.325" fill="#744389" r="3.5"/>
+<circle cx="783.0" cy="197.7625" fill="#744389" r="3.5"/>
+<circle cx="869.0" cy="198.2375" fill="#744389" r="3.5"/>
+<circle cx="955.0" cy="198.71250000000003" fill="#744389" r="3.5"/>
+<circle cx="1041.0" cy="197.7625" fill="#744389" r="3.5"/>
+<polygon points="95.0,373.99 181.0,283.98 267.0,254.05 353.0,249.78 439.0,227.45 525.0,223.65 611.0,217.48 697.0,212.49 783.0,208.69 869.0,204.42 955.0,203.94 1041.0,206.79 1041.0,192.30 955.0,192.78 869.0,194.91 783.0,193.49 697.0,199.43 611.0,205.60 525.0,210.59 439.0,211.06 353.0,222.46 267.0,237.66 181.0,267.59 95.0,343.59" fill="#235ab7" opacity=".12"/>
+<polyline points="95.0,358.79 181.0,275.66 267.0,245.74 353.0,235.29 439.0,219.14 525.0,217.00 611.0,211.54 697.0,205.84 783.0,200.85 869.0,199.19 955.0,198.48 1041.0,199.19" fill="none" stroke="#235ab7" stroke-width="3.2" stroke-linejoin="round"/>
+<circle cx="95.0" cy="358.7875" fill="#235ab7" r="3.5"/>
+<circle cx="181.0" cy="275.6625" fill="#235ab7" r="3.5"/>
+<circle cx="267.0" cy="245.7375" fill="#235ab7" r="3.5"/>
+<circle cx="353.0" cy="235.28750000000002" fill="#235ab7" r="3.5"/>
+<circle cx="439.0" cy="219.13750000000005" fill="#235ab7" r="3.5"/>
+<circle cx="525.0" cy="217.0" fill="#235ab7" r="3.5"/>
+<circle cx="611.0" cy="211.53750000000002" fill="#235ab7" r="3.5"/>
+<circle cx="697.0" cy="205.83749999999998" fill="#235ab7" r="3.5"/>
+<circle cx="783.0" cy="200.84999999999997" fill="#235ab7" r="3.5"/>
+<circle cx="869.0" cy="199.18749999999994" fill="#235ab7" r="3.5"/>
+<circle cx="955.0" cy="198.47500000000002" fill="#235ab7" r="3.5"/>
+<circle cx="1041.0" cy="199.1875" fill="#235ab7" r="3.5"/>
+<polygon points="95.0,436.85 181.0,390.41 267.0,320.43 353.0,281.24 439.0,244.39 525.0,226.74 611.0,215.77 697.0,212.76 783.0,207.26 869.0,202.95 955.0,202.79 1041.0,205.56 1041.0,192.81 955.0,192.34 869.0,197.17 783.0,194.60 697.0,199.86 611.0,205.48 525.0,210.39 439.0,227.05 353.0,253.14 267.0,292.64 181.0,355.58 95.0,423.90" fill="#006f68" opacity=".12"/>
+<polyline points="95.0,430.20 181.0,373.51 267.0,306.46 353.0,266.52 439.0,235.72 525.0,218.54 611.0,210.63 697.0,206.39 783.0,200.89 869.0,200.06 955.0,197.64 1041.0,198.99" fill="none" stroke="#006f68" stroke-width="3.2" stroke-linejoin="round"/>
+<circle cx="95.0" cy="430.1958333333333" fill="#006f68" r="3.5"/>
+<circle cx="181.0" cy="373.51250000000005" fill="#006f68" r="3.5"/>
+<circle cx="267.0" cy="306.4583333333333" fill="#006f68" r="3.5"/>
+<circle cx="353.0" cy="266.51875" fill="#006f68" r="3.5"/>
+<circle cx="439.0" cy="235.72291666666666" fill="#006f68" r="3.5"/>
+<circle cx="525.0" cy="218.54375" fill="#006f68" r="3.5"/>
+<circle cx="611.0" cy="210.6270833333333" fill="#006f68" r="3.5"/>
+<circle cx="697.0" cy="206.39166666666665" fill="#006f68" r="3.5"/>
+<circle cx="783.0" cy="200.88958333333335" fill="#006f68" r="3.5"/>
+<circle cx="869.0" cy="200.05833333333334" fill="#006f68" r="3.5"/>
+<circle cx="955.0" cy="197.64374999999995" fill="#006f68" r="3.5"/>
+<circle cx="1041.0" cy="198.98958333333331" fill="#006f68" r="3.5"/>
+<text x="568" y="597" text-anchor="middle" fill="#142e43" font-size="16" font-weight="600">D encounters completed</text>
+<text x="45" y="641" text-anchor="start" fill="#456077" font-size="16" font-weight="400">Each encounter takes three actions. The frozen learner receives the same experience with learning disabled.</text>
+</svg>

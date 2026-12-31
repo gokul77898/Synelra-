@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="640" viewBox="0 0 1080 640" font-family="Helvetica Neue,Arial,sans-serif"><rect width="100%" height="100%" fill="#fcfcfa"/>
+<text x="42" y="46" font-size="28" text-anchor="start" fill="#142f47">The long-horizon examiner helped unevenly</text>
+<text x="42" y="78" font-size="17" text-anchor="start" fill="#546879">All 16 paired diagnostic seeds  /  Change versus immediate learning  /  Test rewards include probe costs</text>
+<text x="45" y="128" font-size="20" text-anchor="start" fill="#142f47">Change in total reward by seed</text>
+<text x="585" y="128" font-size="20" text-anchor="start" fill="#142f47">Later accuracy versus immediate</text>
+<text x="585" y="154" font-size="15" text-anchor="start" fill="#546879">Mean and 95% paired intervals, percentage points</text>
+<path d="M162.0 160 L162.0 545" stroke="#d9e0e2" stroke-width="1"/>
+<text x="162.0" y="570" font-size="14" text-anchor="middle" fill="#142f47">0</text>
+<path d="M255.0 160 L255.0 545" stroke="#d9e0e2" stroke-width="1"/>
+<text x="255.0" y="570" font-size="14" text-anchor="middle" fill="#142f47">300</text>
+<path d="M348.0 160 L348.0 545" stroke="#d9e0e2" stroke-width="1"/>
+<text x="348.0" y="570" font-size="14" text-anchor="middle" fill="#142f47">600</text>
+<path d="M441.0 160 L441.0 545" stroke="#d9e0e2" stroke-width="1"/>
+<text x="441.0" y="570" font-size="14" text-anchor="middle" fill="#142f47">900</text>
+<path d="M534.0 160 L534.0 545" stroke="#d9e0e2" stroke-width="1"/>
+<text x="534.0" y="570" font-size="14" text-anchor="middle" fill="#142f47">1200</text>
+<text x="45" y="175" font-size="14" text-anchor="start" fill="#142f47">838593680</text>
+<path d="M162 170 L516.95 170" stroke="#007668" stroke-width="7"/>
+<text x="525.95" y="175" font-size="14" text-anchor="start" fill="#142f47">1145</text>
+<text x="45" y="199" font-size="14" text-anchor="start" fill="#142f47">878476850</text>
+<path d="M162 194 L181.84 194" stroke="#007668" stroke-width="7"/>
+<text x="190.84" y="199" font-size="14" text-anchor="start" fill="#142f47">64</text>
+<text x="45" y="223" font-size="14" text-anchor="start" fill="#142f47">822564188</text>
+<path d="M162 218 L175.33 218" stroke="#007668" stroke-width="7"/>
+<text x="184.33" y="223" font-size="14" text-anchor="start" fill="#142f47">43</text>
+<text x="45" y="247" font-size="14" text-anchor="start" fill="#142f47">853236569</text>
+<path d="M162 242 L168.2 242" stroke="#007668" stroke-width="7"/>
+<text x="177.2" y="247" font-size="14" text-anchor="start" fill="#142f47">20</text>
+<text x="45" y="271" font-size="14" text-anchor="start" fill="#142f47">834356729</text>
+<path d="M162 266 L167.89 266" stroke="#007668" stroke-width="7"/>
+<text x="176.89" y="271" font-size="14" text-anchor="start" fill="#142f47">19</text>
+<text x="45" y="295" font-size="14" text-anchor="start" fill="#142f47">814397614</text>
+<path d="M162 290 L166.96 290" stroke="#007668" stroke-width="7"/>
+<text x="175.96" y="295" font-size="14" text-anchor="start" fill="#142f47">16</text>
+<text x="45" y="319" font-size="14" text-anchor="start" fill="#142f47">857105344</text>
+<path d="M162 314 L166.03 314" stroke="#007668" stroke-width="7"/>
+<text x="175.03" y="319" font-size="14" text-anchor="start" fill="#142f47">13</text>
+<text x="45" y="343" font-size="14" text-anchor="start" fill="#142f47">812576682</text>
+<path d="M162 338 L165.41 338" stroke="#007668" stroke-width="7"/>
+<text x="174.41" y="343" font-size="14" text-anchor="start" fill="#142f47">11</text>
+<text x="45" y="367" font-size="14" text-anchor="start" fill="#142f47">844244644</text>
+<path d="M162 362 L165.41 362" stroke="#007668" stroke-width="7"/>
+<text x="174.41" y="367" font-size="14" text-anchor="start" fill="#142f47">11</text>
+<text x="45" y="391" font-size="14" text-anchor="start" fill="#142f47">871128848</text>
+<path d="M162 386 L164.79 386" stroke="#007668" stroke-width="7"/>
+<text x="173.79" y="391" font-size="14" text-anchor="start" fill="#142f47">9</text>
+<text x="45" y="415" font-size="14" text-anchor="start" fill="#142f47">836244338</text>
+<path d="M162 410 L163.24 410" stroke="#007668" stroke-width="7"/>
+<text x="172.24" y="415" font-size="14" text-anchor="start" fill="#142f47">4</text>
+<text x="45" y="439" font-size="14" text-anchor="start" fill="#142f47">856852174</text>
+<path d="M162 434 L162.62 434" stroke="#007668" stroke-width="7"/>
+<text x="171.62" y="439" font-size="14" text-anchor="start" fill="#142f47">2</text>
+<text x="45" y="463" font-size="14" text-anchor="start" fill="#142f47">864413632</text>
+<path d="M162 458 L162.62 458" stroke="#007668" stroke-width="7"/>
+<text x="171.62" y="463" font-size="14" text-anchor="start" fill="#142f47">2</text>
+<text x="45" y="487" font-size="14" text-anchor="start" fill="#142f47">824169014</text>
+<path d="M162 482 L162.31 482" stroke="#007668" stroke-width="7"/>
+<text x="171.31" y="487" font-size="14" text-anchor="start" fill="#142f47">1</text>
+<text x="45" y="511" font-size="14" text-anchor="start" fill="#142f47">855566839</text>
+<path d="M162 506 L162.0 506" stroke="#007668" stroke-width="7"/>
+<text x="171.0" y="511" font-size="14" text-anchor="start" fill="#142f47">0</text>
+<text x="45" y="535" font-size="14" text-anchor="start" fill="#142f47">815027330</text>
+<path d="M162 530 L162.0 530" stroke="#007668" stroke-width="7"/>
+<text x="171.0" y="535" font-size="14" text-anchor="start" fill="#142f47">0</text>
+<path d="M725 192 L725 526" stroke="#d9e0e2" stroke-width="1"/>
+<text x="725" y="552" font-size="14" text-anchor="middle" fill="#142f47">-2</text>
+<path d="M775 192 L775 526" stroke="#d9e0e2" stroke-width="1"/>
+<text x="775" y="552" font-size="14" text-anchor="middle" fill="#142f47">-1</text>
+<path d="M825 192 L825 526" stroke="#546879" stroke-width="1"/>
+<text x="825" y="552" font-size="14" text-anchor="middle" fill="#142f47">0</text>
+<path d="M875 192 L875 526" stroke="#d9e0e2" stroke-width="1"/>
+<text x="875" y="552" font-size="14" text-anchor="middle" fill="#142f47">1</text>
+<path d="M925 192 L925 526" stroke="#d9e0e2" stroke-width="1"/>
+<text x="925" y="552" font-size="14" text-anchor="middle" fill="#142f47">2</text>
+<path d="M975 192 L975 526" stroke="#d9e0e2" stroke-width="1"/>
+<text x="975" y="552" font-size="14" text-anchor="middle" fill="#142f47">3</text>
+<path d="M1025 192 L1025 526" stroke="#d9e0e2" stroke-width="1"/>
+<text x="1025" y="552" font-size="14" text-anchor="middle" fill="#142f47">4</text>
+<text x="585" y="241" font-size="15" text-anchor="start" fill="#142f47">Filter</text>
+<path d="M717.7006407471762 236 L824.3483927019983 236" stroke="#007668" stroke-width="3"/>
+<circle cx="785.2519548218938" cy="236" r="5" fill="#007668"/>
+<text x="585" y="325" font-size="15" text-anchor="start" fill="#142f47">Effect</text>
+<path d="M718.7866529105124 320 L824.5655951346655 320" stroke="#007668" stroke-width="3"/>
+<circle cx="786.5008688097306" cy="320" r="5" fill="#007668"/>
+<text x="585" y="409" font-size="15" text-anchor="start" fill="#142f47">Joint</text>
+<path d="M827.0634231103388 404 L849.1094700260643 404" stroke="#007668" stroke-width="3"/>
+<circle cx="835.2628149435274" cy="404" r="5" fill="#007668"/>
+<text x="585" y="493" font-size="15" text-anchor="start" fill="#142f47">Horizon</text>
+<path d="M831.1902693310165 488 L1012.1255177037038 488" stroke="#007668" stroke-width="3"/>
+<circle cx="893.4201877720715" cy="488" r="5" fill="#007668"/>
+<text x="42" y="611" font-size="16" text-anchor="start" fill="#142f47">Horizon passed 10 of 14 locked comparisons. It required privileged simulations of all four legal actions.</text>
+</svg>

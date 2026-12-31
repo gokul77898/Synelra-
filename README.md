@@ -1,27 +1,26 @@
 # SYNELRA — Brain-inspired continual learning research
 
-> **Research prototype · Updated December 29, 2026 · Completed research cycles through U9.5**
+> **Research prototype · Updated December 31, 2026 · Completed research cycles through U11.3**
 
 Synelra (previously SYNTRUM in the experiment reports) explores whether a small spiking neural network can learn from experience through local, reward-modulated plasticity, preserve prior skills, and adapt to unfamiliar situations. The long-term goal is a sample-efficient, low-cost continuously learning system that discovers useful cause-and-effect relationships without being taught every task.
 
 This is not a production model, a claim of human-like intelligence, or evidence of superiority over Transformers. It still learns through experience; avoiding backpropagation is not avoiding training. Local reinforcement learning is an established research direction.
 
-## Latest research status · U9.5
+## Latest research status · U11.3 (U11.2 remains the reference)
 
-**Continual learning remains unsolved.** The most recent cycles contain controlled evidence of both progress and failure. The publication preserves the results, including negative results, and does not promote U9.5 as a replacement.
+**Positive knowledge transfer was demonstrated in a controlled 16-seed diagnostic; reliable continual learning remains unsolved.** U11.3 improved switching latency but was not promoted.
 
 | Research milestone | Reported finding |
 |---|---|
-| U8 | Restoring previous motor connections recovered Skill A from 25.65% to 92.25%. |
-| U8.1 | Autonomous pathway separation reduced conflicting reuse of A's pathway from 95.06% to 0.35%; retrieval remained unreliable. |
-| U9.1 | Isolated first-action acquisition improved from 66.02% to 90.04%; simpler correction was competitive. |
-| U9.2 | A/B/C exceeded 85% on average in one order, not all six. |
-| U9.4 | C after A improved from 26.95% to 93.49% after timing repair. |
-| U9.5 | 99.125% three-step credit, 95.87% variable-delay credit, but 34.88% mixed score and zero of six orders passed. |
+| U9.6–U10.2 | Causal studies separated premature punishment, false retrieval, destructive weights and ambiguous evidence. Examiner interventions did not establish autonomous success. |
+| U11 | Three skills learned together across all orders on average; learning D reduced C to 29.98%. |
+| U11.1 | Autonomous alternative allocation improved C retention to 83.40% from 31.07% in the matched baseline. Related experience still slowed D. |
+| U11.2 | Related ABC knowledge required 956 actions to learn D vs 2,325 fresh and 1,894 unrelated. All four skills averaged over 90% from the same final checkpoints; 92/96 histories exceeded 85% on all four. Only 1/16 seeds passed every strict requirement across all orders. |
+| U11.3 | Retrieval of A after B improved from 25.42 to 3.04 decisions. Transfer persisted, but all-four retention declined to 67/96 histories vs 88/96 matched U11.2. |
 
-**Next research question:** Can the network avoid weakening a useful connection while its reward is still pending, without losing the ability to learn from genuine failures? U9.6 is proposed; no completion result is published.
+**Next research question:** Can the network distinguish an ordinary mistake from a true environmental change without abandoning useful memories or losing positive transfer? U11.4 is proposed; no completion result is published.
 
-[Full U5.6–U9.5 research record, statistical tables and figures](research/2026-12-29/README.md) · [Research dashboard](https://syntrum-research-board.slatestrawberry129.chatgpt.site)
+[Full U9.6–U11.3 research record, statistical tables and figures](research/2026-12-31/README.md) · [Earlier U5.6–U9.5 evidence](research/2026-12-29/README.md) · [Research dashboard (earlier research)](https://syntrum-research-board.slatestrawberry129.chatgpt.site)
 
 ## Central research questions
 
@@ -76,7 +75,7 @@ That historical local cycle used 100 primary and 20 separate replication seeds. 
 
 ## Release scope
 
-The existing repository contains previously published historical source snapshots. The December 29 update adds research reports, statistical tables and figures only; no new source code, implementation diffs, raw checkpoints or logs are released. Full original source archives, raw checkpoints, run logs and private evidence are not publicly included. The source has not been independently built or replayed as part of this publication. Do not infer a trained model, independent replication, broad general intelligence, guaranteed retention or a cost advantage from this README.
+The existing repository contains previously published historical source snapshots. The December 29 and 31 updates add research reports, statistical tables and figures only; no new source code, implementation diffs, raw checkpoints or logs are released. Full original source archives, raw checkpoints, run logs and private evidence are not publicly included. The source has not been independently built or replayed as part of this publication. Do not infer a trained model, independent replication, broad general intelligence, guaranteed retention or a cost advantage from this README.
 
 The project has not yet established a field-level novel method or superiority over state-of-the-art conventional architectures. The [original standalone U5 report](historical/SYNTRUM-U5/U5_RESULTS.md), U5.1 and U5.2 are preserved separately. U5.3–U5.5 have been completed locally; their public documentation is released separately, while their complete source archives and raw data remain private. U5.5 source ZIP and final checksum manifest were not present in the inspected local directory during publication.
 
@@ -88,6 +87,7 @@ The project has not yet established a field-level novel method or superiority ov
 - [U5.3 original proposed protocol (historical)](research/U53_PROTOCOL.md)
 - [U5.3–U5.5 completed results, methods, registered protocols and figures](research/2026-12-26/README.md)
 - [U5.6–U9.5 research results, statistical tables and figures](research/2026-12-29/README.md)
+- [U9.6–U11.3 research results, tables and figures](research/2026-12-31/README.md)
 - [Evidence and reproducibility](research/REPRODUCIBILITY.md)
 - [Related research](research/REFERENCES.md)
 

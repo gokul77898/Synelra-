@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 690" width="1150" height="690"><rect width="1150" height="690" fill="#f9faf7"/><g font-family="Helvetica, Arial, sans-serif">
+<text x="40" y="46" fill="#142e41" font-size="29" font-weight="700" text-anchor="start">A recovered route can still lead to the wrong motor response</text>
+<text x="40" y="79" fill="#4b6270" font-size="17" font-weight="400" text-anchor="start">U9.7    /    16 historical seeds    /    B → C → A    /    Examiner controls feedback timing and source</text>
+<text x="40" y="137" fill="#142e41" font-size="20" font-weight="700" text-anchor="start">What happened when C began?</text>
+<text x="40" y="166" fill="#4b6270" font-size="15" font-weight="400" text-anchor="start">Mean first routing coordinate across the first 12 decisions</text>
+<path d="M84 427L500 427" stroke="#d2dcdd" stroke-width="1"/>
+<text x="70" y="431" fill="#4b6270" font-size="13" font-weight="400" text-anchor="end">0.00</text>
+<path d="M84 372.0L500 372.0" stroke="#d2dcdd" stroke-width="1"/>
+<text x="70" y="376.0" fill="#4b6270" font-size="13" font-weight="400" text-anchor="end">0.25</text>
+<path d="M84 317.0L500 317.0" stroke="#d2dcdd" stroke-width="1"/>
+<text x="70" y="321.0" fill="#4b6270" font-size="13" font-weight="400" text-anchor="end">0.50</text>
+<path d="M84 262.0L500 262.0" stroke="#d2dcdd" stroke-width="1"/>
+<text x="70" y="266.0" fill="#4b6270" font-size="13" font-weight="400" text-anchor="end">0.75</text>
+<path d="M84 207L500 207" stroke="#d2dcdd" stroke-width="1"/>
+<text x="70" y="211" fill="#4b6270" font-size="13" font-weight="400" text-anchor="end">1.00</text>
+<circle cx="84.0" cy="218.9739663063362" r="4.5" fill="#067566"/>
+<text x="84.0" y="450" fill="#4b6270" font-size="14" font-weight="400" text-anchor="middle">B</text>
+<path d="M84.0 218.9739663063362L118.5 260.579173758626" stroke="#067566" stroke-width="3"/>
+<circle cx="118.5" cy="260.579173758626" r="4.5" fill="#067566"/>
+<text x="118.5" y="450" fill="#4b6270" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<path d="M118.5 260.579173758626L153.0 260.579173758626" stroke="#067566" stroke-width="3"/>
+<circle cx="153.0" cy="260.579173758626" r="4.5" fill="#067566"/>
+<text x="153.0" y="450" fill="#4b6270" font-size="14" font-weight="400" text-anchor="middle">2</text>
+<path d="M153.0 260.579173758626L187.5 293.8633383512497" stroke="#067566" stroke-width="3"/>
+<circle cx="187.5" cy="293.8633383512497" r="4.5" fill="#067566"/>
+<text x="187.5" y="450" fill="#4b6270" font-size="14" font-weight="400" text-anchor="middle">3</text>
+<path d="M187.5 293.8633383512497L222.0 320.49067084491253" stroke="#067566" stroke-width="3"/>
+<circle cx="222.0" cy="320.49067084491253" r="4.5" fill="#067566"/>
+<text x="222.0" y="450" fill="#4b6270" font-size="14" font-weight="400" text-anchor="middle">4</text>
+<path d="M222.0 320.49067084491253L256.5 320.49067084491253" stroke="#067566" stroke-width="3"/>
+<circle cx="256.5" cy="320.49067084491253" r="4.5" fill="#067566"/>
+<text x="256.5" y="450" fill="#4b6270" font-size="14" font-weight="400" text-anchor="middle">5</text>
+<path d="M256.5 320.49067084491253L291.0 341.7925367578864" stroke="#067566" stroke-width="3"/>
+<circle cx="291.0" cy="341.7925367578864" r="4.5" fill="#067566"/>
+<text x="291.0" y="450" fill="#4b6270" font-size="14" font-weight="400" text-anchor="middle">6</text>
+<path d="M291.0 341.7925367578864L325.5 358.8340294063091" stroke="#067566" stroke-width="3"/>
+<circle cx="325.5" cy="358.8340294063091" r="4.5" fill="#067566"/>
+<text x="325.5" y="450" fill="#4b6270" font-size="14" font-weight="400" text-anchor="middle">7</text>
+<path d="M325.5 358.8340294063091L360.0 358.8340294063091" stroke="#067566" stroke-width="3"/>
+<circle cx="360.0" cy="358.8340294063091" r="4.5" fill="#067566"/>
+<text x="360.0" y="450" fill="#4b6270" font-size="14" font-weight="400" text-anchor="middle">8</text>
+<path d="M360.0 358.8340294063091L394.5 372.4672235250473" stroke="#067566" stroke-width="3"/>
+<circle cx="394.5" cy="372.4672235250473" r="4.5" fill="#067566"/>
+<text x="394.5" y="450" fill="#4b6270" font-size="14" font-weight="400" text-anchor="middle">9</text>
+<path d="M394.5 372.4672235250473L429.0 383.37377865612507" stroke="#067566" stroke-width="3"/>
+<circle cx="429.0" cy="383.37377865612507" r="4.5" fill="#067566"/>
+<text x="429.0" y="450" fill="#4b6270" font-size="14" font-weight="400" text-anchor="middle">10</text>
+<path d="M429.0 383.37377865612507L463.5 383.37377865612507" stroke="#067566" stroke-width="3"/>
+<circle cx="463.5" cy="383.37377865612507" r="4.5" fill="#067566"/>
+<text x="463.5" y="450" fill="#4b6270" font-size="14" font-weight="400" text-anchor="middle">11</text>
+<path d="M463.5 383.37377865612507L498.0 392.0990227609873" stroke="#067566" stroke-width="3"/>
+<circle cx="498.0" cy="392.0990227609873" r="4.5" fill="#067566"/>
+<text x="498.0" y="450" fill="#4b6270" font-size="14" font-weight="400" text-anchor="middle">12</text>
+<text x="40" y="492" fill="#142e41" font-size="16" font-weight="700" text-anchor="start">The value fell below 0.5 on decision 4 in all 16 seeds.</text>
+<text x="40" y="519" fill="#4b6270" font-size="15" font-weight="400" text-anchor="start">A cue reduced the value. Blank frames with no payoff held it.</text>
+<text x="599" y="137" fill="#142e41" font-size="20" font-weight="700" text-anchor="start">Frozen performance after all three skills</text>
+<text x="599" y="166" fill="#4b6270" font-size="15" font-weight="400" text-anchor="start">The same edited state starts each skill probe.</text>
+<rect x="607" y="193" width="15" height="13" fill="#b04721"/>
+<text x="630" y="205" fill="#142e41" font-size="15" font-weight="400" text-anchor="start">Skill A</text>
+<rect x="719" y="193" width="15" height="13" fill="#1957a4"/>
+<text x="742" y="205" fill="#142e41" font-size="15" font-weight="400" text-anchor="start">Skill B</text>
+<rect x="831" y="193" width="15" height="13" fill="#067566"/>
+<text x="854" y="205" fill="#142e41" font-size="15" font-weight="400" text-anchor="start">Skill C</text>
+<text x="599" y="266" fill="#142e41" font-size="15" font-weight="700" text-anchor="start">Unedited</text>
+<rect x="690" y="243" width="319.1927083333333" height="14" fill="#b04721"/>
+<text x="1017.1927083333333" y="255" fill="#142e41" font-size="13" font-weight="400" text-anchor="start">93.88%</text>
+<rect x="690" y="261" width="246.58854166666669" height="14" fill="#1957a4"/>
+<text x="944.5885416666667" y="273" fill="#142e41" font-size="13" font-weight="400" text-anchor="start">72.53%</text>
+<rect x="690" y="279" width="311.66666666666663" height="14" fill="#067566"/>
+<text x="1009.6666666666666" y="291" fill="#142e41" font-size="13" font-weight="400" text-anchor="start">91.67%</text>
+<text x="599" y="343" fill="#142e41" font-size="15" font-weight="700" text-anchor="start">Routing</text>
+<rect x="690" y="320" width="307.0182291666667" height="14" fill="#b04721"/>
+<text x="1005.0182291666667" y="332" fill="#142e41" font-size="13" font-weight="400" text-anchor="start">90.30%</text>
+<rect x="690" y="338" width="311.6666666666667" height="14" fill="#1957a4"/>
+<text x="1009.6666666666667" y="350" fill="#142e41" font-size="13" font-weight="400" text-anchor="start">91.67%</text>
+<rect x="690" y="356" width="312.109375" height="14" fill="#067566"/>
+<text x="1010.109375" y="368" fill="#142e41" font-size="13" font-weight="400" text-anchor="start">91.80%</text>
+<text x="599" y="420" fill="#142e41" font-size="15" font-weight="700" text-anchor="start">Motor</text>
+<rect x="690" y="397" width="208.73697916666666" height="14" fill="#b04721"/>
+<text x="906.7369791666666" y="409" fill="#142e41" font-size="13" font-weight="400" text-anchor="start">61.39%</text>
+<rect x="690" y="415" width="306.5755208333333" height="14" fill="#1957a4"/>
+<text x="1004.5755208333333" y="427" fill="#142e41" font-size="13" font-weight="400" text-anchor="start">90.17%</text>
+<rect x="690" y="433" width="311.4453125" height="14" fill="#067566"/>
+<text x="1009.4453125" y="445" fill="#142e41" font-size="13" font-weight="400" text-anchor="start">91.60%</text>
+<text x="599" y="497" fill="#142e41" font-size="15" font-weight="700" text-anchor="start">Joint</text>
+<rect x="690" y="474" width="199.44010416666669" height="14" fill="#b04721"/>
+<text x="897.4401041666667" y="486" fill="#142e41" font-size="13" font-weight="400" text-anchor="start">58.66%</text>
+<rect x="690" y="492" width="312.33072916666663" height="14" fill="#1957a4"/>
+<text x="1010.3307291666666" y="504" fill="#142e41" font-size="13" font-weight="400" text-anchor="start">91.86%</text>
+<rect x="690" y="510" width="311.2239583333333" height="14" fill="#067566"/>
+<text x="1009.2239583333333" y="522" fill="#142e41" font-size="13" font-weight="400" text-anchor="start">91.54%</text>
+<path d="M979 524L979 535" stroke="#142e41" stroke-width="1.4"/>
+<text x="979" y="554" fill="#142e41" font-size="13" font-weight="400" text-anchor="middle">85% target</text>
+<path d="M40 581L1110 581" stroke="#d2dcdd" stroke-width="1"/>
+<text x="40" y="615" fill="#142e41" font-size="18" font-weight="700" text-anchor="start">Restoring the routing value alone recovered B. Reverting the first motor bank as well reduced A to 58.66%.</text>
+<text x="40" y="649" fill="#4b6270" font-size="16" font-weight="400" text-anchor="start">These are diagnostic checkpoint substitutions. The network did not select the earlier values autonomously.</text>
+</g></svg>

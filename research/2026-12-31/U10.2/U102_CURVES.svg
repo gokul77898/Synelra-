@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="640" viewBox="0 0 1080 640" font-family="Helvetica Neue,Arial,sans-serif"><rect width="100%" height="100%" fill="#fcfcfa"/>
+<text x="42" y="46" font-size="28" text-anchor="start" fill="#142f47">How learning changed during the shared A/B training stream</text>
+<text x="42" y="78" font-size="17" text-anchor="start" fill="#546879">Mean across fresh seeds  /  200 encounters per point  /  All four examiner and three reference conditions</text>
+<path d="M48 118 L66 118" stroke="#51697d" stroke-width="4"/>
+<text x="72" y="123" font-size="14" text-anchor="start" fill="#142f47">U10.1</text>
+<path d="M190 118 L208 118" stroke="#a44316" stroke-width="4"/>
+<text x="214" y="123" font-size="14" text-anchor="start" fill="#142f47">Immediate</text>
+<path d="M332 118 L350 118" stroke="#b2a993" stroke-width="4"/>
+<text x="356" y="123" font-size="14" text-anchor="start" fill="#142f47">Disabled</text>
+<path d="M474 118 L492 118" stroke="#ca7893" stroke-width="4"/>
+<text x="498" y="123" font-size="14" text-anchor="start" fill="#142f47">Filter</text>
+<path d="M616 118 L634 118" stroke="#799d34" stroke-width="4"/>
+<text x="640" y="123" font-size="14" text-anchor="start" fill="#142f47">Effect</text>
+<path d="M758 118 L776 118" stroke="#7060b2" stroke-width="4"/>
+<text x="782" y="123" font-size="14" text-anchor="start" fill="#142f47">Joint</text>
+<path d="M900 118 L918 118" stroke="#007668" stroke-width="4"/>
+<text x="924" y="123" font-size="14" text-anchor="start" fill="#142f47">Horizon</text>
+<text x="53" y="179" font-size="19" text-anchor="start" fill="#142f47">Rewarding decisions outside probes (%)</text>
+<path d="M95 535.0 L491 535.0" stroke="#d9e0e2" stroke-width="1"/>
+<text x="85" y="540.0" font-size="14" text-anchor="end" fill="#142f47">74.0</text>
+<path d="M95 473.9999999999999 L491 473.9999999999999" stroke="#d9e0e2" stroke-width="1"/>
+<text x="85" y="478.9999999999999" font-size="14" text-anchor="end" fill="#142f47">76.4</text>
+<path d="M95 413.00000000000006 L491 413.00000000000006" stroke="#d9e0e2" stroke-width="1"/>
+<text x="85" y="418.00000000000006" font-size="14" text-anchor="end" fill="#142f47">78.8</text>
+<path d="M95 351.9999999999999 L491 351.9999999999999" stroke="#d9e0e2" stroke-width="1"/>
+<text x="85" y="356.9999999999999" font-size="14" text-anchor="end" fill="#142f47">81.2</text>
+<path d="M95 291.0000000000001 L491 291.0000000000001" stroke="#d9e0e2" stroke-width="1"/>
+<text x="85" y="296.0000000000001" font-size="14" text-anchor="end" fill="#142f47">83.6</text>
+<path d="M95 230.0 L491 230.0" stroke="#d9e0e2" stroke-width="1"/>
+<text x="85" y="235.0" font-size="14" text-anchor="end" fill="#142f47">86.0</text>
+<text x="95" y="561" font-size="13" text-anchor="middle" fill="#142f47">200</text>
+<text x="167" y="561" font-size="13" text-anchor="middle" fill="#142f47">600</text>
+<text x="275" y="561" font-size="13" text-anchor="middle" fill="#142f47">1200</text>
+<text x="383" y="561" font-size="13" text-anchor="middle" fill="#142f47">1800</text>
+<text x="491" y="561" font-size="13" text-anchor="middle" fill="#142f47">2400</text>
+<polyline points="95,486.1375 131,459.3271 167,436.5961 203,415.0688 239,418.5973 275,424.9339 311,493.0772 347,412.5722 383,468.7973 419,415.7438 455,429.7376 491,396.6240" stroke="#51697d" fill="none" stroke-width="2.5"/>
+<polyline points="95,479.5171 131,454.1866 167,431.8607 203,377.1429 239,417.7234 275,382.1656 311,413.1393 347,407.9391 383,460.2495 419,387.0810 455,361.9262 491,326.2048" stroke="#a44316" fill="none" stroke-width="2.5"/>
+<polyline points="95,483.0342 131,456.8505 167,434.9073 203,417.0533 239,430.3024 275,388.8474 311,503.9144 347,420.0229 383,470.2375 419,425.4048 455,426.9736 491,411.1903" stroke="#b2a993" fill="none" stroke-width="2.5"/>
+<polyline points="95,483.0342 131,456.8505 167,433.2456 203,416.9156 239,429.9647 275,387.8607 311,502.9237 347,417.6369 383,467.1062 419,404.3942 455,427.0629 491,406.5181" stroke="#ca7893" fill="none" stroke-width="2.5"/>
+<polyline points="95,483.0342 131,456.8505 167,433.2456 203,416.9156 239,429.7943 275,387.8607 311,502.9237 347,412.9340 383,466.9451 419,395.9183 455,426.9245 491,406.5181" stroke="#799d34" fill="none" stroke-width="2.5"/>
+<polyline points="95,479.5171 131,454.1866 167,431.8607 203,376.7862 239,418.0469 275,377.3604 311,410.3641 347,404.8038 383,456.2747 419,384.3141 455,340.0434 491,315.2770" stroke="#7060b2" fill="none" stroke-width="2.5"/>
+<polyline points="95,478.2894 131,453.7465 167,431.3393 203,373.4063 239,404.0371 275,377.1735 311,404.1719 347,401.1010 383,431.3215 419,332.4941 455,307.7625 491,272.2281" stroke="#007668" fill="none" stroke-width="2.5"/>
+<text x="568" y="179" font-size="19" text-anchor="start" fill="#142f47">Cumulative absolute synaptic change</text>
+<path d="M610 535.0 L1006 535.0" stroke="#d9e0e2" stroke-width="1"/>
+<text x="600" y="540.0" font-size="14" text-anchor="end" fill="#142f47">0.0</text>
+<path d="M610 474.0 L1006 474.0" stroke="#d9e0e2" stroke-width="1"/>
+<text x="600" y="479.0" font-size="14" text-anchor="end" fill="#142f47">56.6</text>
+<path d="M610 413.0 L1006 413.0" stroke="#d9e0e2" stroke-width="1"/>
+<text x="600" y="418.0" font-size="14" text-anchor="end" fill="#142f47">113.2</text>
+<path d="M610 352.0 L1006 352.0" stroke="#d9e0e2" stroke-width="1"/>
+<text x="600" y="357.0" font-size="14" text-anchor="end" fill="#142f47">169.8</text>
+<path d="M610 291.0 L1006 291.0" stroke="#d9e0e2" stroke-width="1"/>
+<text x="600" y="296.0" font-size="14" text-anchor="end" fill="#142f47">226.4</text>
+<path d="M610 230.0 L1006 230.0" stroke="#d9e0e2" stroke-width="1"/>
+<text x="600" y="235.0" font-size="14" text-anchor="end" fill="#142f47">283.0</text>
+<text x="610" y="561" font-size="13" text-anchor="middle" fill="#142f47">200</text>
+<text x="682" y="561" font-size="13" text-anchor="middle" fill="#142f47">600</text>
+<text x="790" y="561" font-size="13" text-anchor="middle" fill="#142f47">1200</text>
+<text x="898" y="561" font-size="13" text-anchor="middle" fill="#142f47">1800</text>
+<text x="1006" y="561" font-size="13" text-anchor="middle" fill="#142f47">2400</text>
+<polyline points="610,506.3176 646,475.4701 682,452.0667 718,426.8125 754,400.3249 790,373.3576 826,349.9629 862,324.7608 898,299.3558 934,274.8870 970,251.8525 1006,231.4068" stroke="#51697d" fill="none" stroke-width="2.5"/>
+<polyline points="610,533.9080 646,533.1826 682,532.2163 718,531.4767 754,530.7437 790,529.9357 826,528.9307 862,527.8819 898,526.6200 934,525.3883 970,524.3291 1006,523.2533" stroke="#a44316" fill="none" stroke-width="2.5"/>
+<polyline points="610,535.0000 646,535.0000 682,535.0000 718,535.0000 754,535.0000 790,535.0000 826,535.0000 862,535.0000 898,535.0000 934,535.0000 970,535.0000 1006,535.0000" stroke="#b2a993" fill="none" stroke-width="2.5"/>
+<polyline points="610,534.5331 646,534.1017 682,533.6373 718,533.2754 754,532.9627 790,532.5136 826,531.9560 862,531.6644 898,531.3019 934,530.8493 970,530.5454 1006,530.1929" stroke="#ca7893" fill="none" stroke-width="2.5"/>
+<polyline points="610,534.2604 646,533.6895 682,533.0766 718,532.5740 754,532.1576 790,531.6016 826,530.7415 862,530.3454 898,529.8188 934,529.1205 970,528.6925 1006,528.2127" stroke="#799d34" fill="none" stroke-width="2.5"/>
+<polyline points="610,533.1984 646,531.9713 682,530.3942 718,529.2207 754,528.1423 790,526.9166 826,525.1892 862,523.8170 898,522.1194 934,520.4118 970,519.0500 1006,517.6317" stroke="#7060b2" fill="none" stroke-width="2.5"/>
+<polyline points="610,530.5082 646,527.6488 682,523.7320 718,521.1115 754,518.4484 790,515.7775 826,511.9450 862,508.7690 898,505.5564 934,502.7350 970,500.6807 1006,498.7639" stroke="#007668" fill="none" stroke-width="2.5"/>
+<text x="42" y="609" font-size="15" text-anchor="start" fill="#142f47">Horizontal axis shows encounters. Training curves include every opening. The registered test uses separate frozen streams.</text>
+</svg>

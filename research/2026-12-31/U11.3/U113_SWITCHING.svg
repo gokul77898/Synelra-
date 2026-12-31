@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="752" height="453.89" viewBox="0 0 1120 676" font-family="Helvetica Neue,Arial,sans-serif"><title>Memory retrieval after an unannounced change</title><rect width="100%" height="100%" fill="#fafbfc"/>
+<text x="44" y="50" text-anchor="start" fill="#142e43" font-size="29" font-weight="700">Memory retrieval after an unannounced change</text>
+<text x="44" y="83" text-anchor="start" fill="#456077" font-size="17" font-weight="400">Identical timing and feedback conditions within each pair. Lower latency and fewer harmful switches are better.</text>
+<text x="45" y="133" text-anchor="start" fill="#142e43" font-size="16" font-weight="600">Comparator</text>
+<text x="243" y="133" text-anchor="start" fill="#b0441b" font-size="16" font-weight="600">Reference</text>
+<text x="433" y="133" text-anchor="start" fill="#006f68" font-size="16" font-weight="600">U11.3</text>
+<text x="751" y="133" text-anchor="start" fill="#142e43" font-size="16" font-weight="600">Decisions saved</text>
+<text x="946" y="133" text-anchor="start" fill="#142e43" font-size="16" font-weight="600">Harm, ref / U11.3</text>
+<text x="45" y="170" text-anchor="start" fill="#142e43" font-size="17" font-weight="500">U112</text>
+<path d="M195 161L653.5557815283357 161" stroke="#b0441b" stroke-width="7" />
+<text x="659.5557815283357" y="165" text-anchor="start" fill="#b0441b" font-size="12" font-weight="400">30.9</text>
+<path d="M195 172L597.8685082589063 172" stroke="#006f68" stroke-width="7" />
+<text x="603.8685082589063" y="176" text-anchor="start" fill="#006f68" font-size="12" font-weight="400">27.2</text>
+<text x="818" y="170" text-anchor="middle" fill="#006f68" font-size="18" font-weight="600">+3.76</text>
+<text x="1005" y="170" text-anchor="middle" fill="#142e43" font-size="16" font-weight="400">6.14% / 6.49%</text>
+<text x="45" y="211" text-anchor="start" fill="#142e43" font-size="17" font-weight="500">FixedDecay</text>
+<path d="M195 202L576.1769938447787 202" stroke="#b0441b" stroke-width="7" />
+<text x="582.1769938447787" y="206" text-anchor="start" fill="#b0441b" font-size="12" font-weight="400">25.7</text>
+<path d="M195 213L594.7627926276863 213" stroke="#006f68" stroke-width="7" />
+<text x="600.7627926276863" y="217" text-anchor="start" fill="#006f68" font-size="12" font-weight="400">27.0</text>
+<text x="818" y="211" text-anchor="middle" fill="#b0441b" font-size="18" font-weight="600">-1.25</text>
+<text x="1005" y="211" text-anchor="middle" fill="#142e43" font-size="16" font-weight="400">6.45% / 6.49%</text>
+<text x="45" y="252" text-anchor="start" fill="#142e43" font-size="17" font-weight="500">Fast</text>
+<path d="M195 243L664.0 243" stroke="#b0441b" stroke-width="7" />
+<text x="670.0" y="247" text-anchor="start" fill="#b0441b" font-size="12" font-weight="400">31.6</text>
+<path d="M195 254L595.528638123581 254" stroke="#006f68" stroke-width="7" />
+<text x="601.528638123581" y="258" text-anchor="start" fill="#006f68" font-size="12" font-weight="400">27.0</text>
+<text x="818" y="252" text-anchor="middle" fill="#006f68" font-size="18" font-weight="600">+4.62</text>
+<text x="1005" y="252" text-anchor="middle" fill="#142e43" font-size="16" font-weight="400">3.56% / 6.49%</text>
+<text x="45" y="293" text-anchor="start" fill="#142e43" font-size="17" font-weight="500">Event</text>
+<path d="M195 284L634.5357809857928 284" stroke="#b0441b" stroke-width="7" />
+<text x="640.5357809857928" y="288" text-anchor="start" fill="#b0441b" font-size="12" font-weight="400">29.6</text>
+<path d="M195 295L593.2007354129319 295" stroke="#006f68" stroke-width="7" />
+<text x="599.2007354129319" y="299" text-anchor="start" fill="#006f68" font-size="12" font-weight="400">26.9</text>
+<text x="818" y="293" text-anchor="middle" fill="#006f68" font-size="18" font-weight="600">+2.79</text>
+<text x="1005" y="293" text-anchor="middle" fill="#142e43" font-size="16" font-weight="400">2.44% / 6.49%</text>
+<text x="45" y="334" text-anchor="start" fill="#142e43" font-size="17" font-weight="500">Trace</text>
+<path d="M195 325L635.8099114365423 325" stroke="#b0441b" stroke-width="7" />
+<text x="641.8099114365423" y="329" text-anchor="start" fill="#b0441b" font-size="12" font-weight="400">29.7</text>
+<path d="M195 336L593.2843846912381 336" stroke="#006f68" stroke-width="7" />
+<text x="599.2843846912381" y="340" text-anchor="start" fill="#006f68" font-size="12" font-weight="400">26.9</text>
+<text x="818" y="334" text-anchor="middle" fill="#006f68" font-size="18" font-weight="600">+2.87</text>
+<text x="1005" y="334" text-anchor="middle" fill="#142e43" font-size="16" font-weight="400">2.49% / 6.49%</text>
+<text x="45" y="375" text-anchor="start" fill="#142e43" font-size="17" font-weight="500">Reset</text>
+<path d="M195 366L606.0528276797274 366" stroke="#b0441b" stroke-width="7" />
+<text x="612.0528276797274" y="370" text-anchor="start" fill="#b0441b" font-size="12" font-weight="400">27.7</text>
+<path d="M195 377L597.9108980034064 377" stroke="#006f68" stroke-width="7" />
+<text x="603.9108980034064" y="381" text-anchor="start" fill="#006f68" font-size="12" font-weight="400">27.2</text>
+<text x="818" y="375" text-anchor="middle" fill="#006f68" font-size="18" font-weight="600">+0.55</text>
+<text x="1005" y="375" text-anchor="middle" fill="#142e43" font-size="16" font-weight="400">6.43% / 6.49%</text>
+<text x="45" y="416" text-anchor="start" fill="#142e43" font-size="17" font-weight="500">Random</text>
+<path d="M195 407L644.389843322658 407" stroke="#b0441b" stroke-width="7" />
+<text x="650.389843322658" y="411" text-anchor="start" fill="#b0441b" font-size="12" font-weight="400">30.3</text>
+<path d="M195 418L598.8173184640644 418" stroke="#006f68" stroke-width="7" />
+<text x="604.8173184640644" y="422" text-anchor="start" fill="#006f68" font-size="12" font-weight="400">27.2</text>
+<text x="818" y="416" text-anchor="middle" fill="#006f68" font-size="18" font-weight="600">+3.07</text>
+<text x="1005" y="416" text-anchor="middle" fill="#142e43" font-size="16" font-weight="400">4.38% / 6.49%</text>
+<text x="45" y="457" text-anchor="start" fill="#142e43" font-size="17" font-weight="500">NoGuard</text>
+<path d="M195 448L602.7176995006993 448" stroke="#b0441b" stroke-width="7" />
+<text x="608.7176995006993" y="452" text-anchor="start" fill="#b0441b" font-size="12" font-weight="400">27.5</text>
+<path d="M195 459L598.9588183966782 459" stroke="#006f68" stroke-width="7" />
+<text x="604.9588183966782" y="463" text-anchor="start" fill="#006f68" font-size="12" font-weight="400">27.2</text>
+<text x="818" y="457" text-anchor="middle" fill="#006f68" font-size="18" font-weight="600">+0.25</text>
+<text x="1005" y="457" text-anchor="middle" fill="#142e43" font-size="16" font-weight="400">6.61% / 6.49%</text>
+<text x="45" y="498" text-anchor="start" fill="#142e43" font-size="17" font-weight="500">WriteOnly</text>
+<path d="M195 489L651.5447536679799 489" stroke="#b0441b" stroke-width="7" />
+<text x="657.5447536679799" y="493" text-anchor="start" fill="#b0441b" font-size="12" font-weight="400">30.8</text>
+<path d="M195 500L597.9917349550612 500" stroke="#006f68" stroke-width="7" />
+<text x="603.9917349550612" y="504" text-anchor="start" fill="#006f68" font-size="12" font-weight="400">27.2</text>
+<text x="818" y="498" text-anchor="middle" fill="#006f68" font-size="18" font-weight="600">+3.61</text>
+<text x="1005" y="498" text-anchor="middle" fill="#142e43" font-size="16" font-weight="400">5.99% / 6.49%</text>
+<text x="45" y="539" text-anchor="start" fill="#142e43" font-size="17" font-weight="500">FixedMask</text>
+<path d="M195 530L595.6901421514201 530" stroke="#b0441b" stroke-width="7" />
+<text x="601.6901421514201" y="534" text-anchor="start" fill="#b0441b" font-size="12" font-weight="400">27.0</text>
+<path d="M195 541L598.6840376388884 541" stroke="#006f68" stroke-width="7" />
+<text x="604.6840376388884" y="545" text-anchor="start" fill="#006f68" font-size="12" font-weight="400">27.2</text>
+<text x="818" y="539" text-anchor="middle" fill="#b0441b" font-size="18" font-weight="600">-0.20</text>
+<text x="1005" y="539" text-anchor="middle" fill="#142e43" font-size="16" font-weight="400">6.56% / 6.49%</text>
+<path d="M44 568L1076 568" stroke="#d6dfe6" stroke-width="1" />
+<text x="45" y="601" text-anchor="start" fill="#456077" font-size="16" font-weight="400">Latency counts decisions to a correct choice using the usual bank after both learners have informative evidence.</text>
+<text x="45" y="630" text-anchor="start" fill="#456077" font-size="16" font-weight="400">A harmful switch changes banks during the same skill and turns a correct choice into an error. Failure costs 60 decisions.</text>
+</svg>

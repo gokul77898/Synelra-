@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="720" viewBox="0 0 1080 720" font-family="Helvetica Neue,Arial,sans-serif" fill="#152c42">
+<rect width="100%" height="100%" fill="#fcfcf9"/>
+<text x="44" y="46" font-size="27" text-anchor="start" fill="#152c42">Choosing an informative action did not reliably improve later decisions</text>
+<text x="44" y="78" font-size="17" text-anchor="start" fill="#152c42">SYNELRA U10.1    /    16 fresh seeds    /    Equal training and test exposure</text>
+<path d="M48 112 L74 112" stroke="#00716a" stroke-width="4"/>
+<text x="81" y="117" font-size="15" text-anchor="start" fill="#152c42">Delayed U10.1</text>
+<path d="M243 112 L269 112" stroke="#ab4304" stroke-width="4"/>
+<text x="276" y="117" font-size="15" text-anchor="start" fill="#152c42">Immediate</text>
+<path d="M438 112 L464 112" stroke="#6147a1" stroke-width="4"/>
+<text x="471" y="117" font-size="15" text-anchor="start" fill="#152c42">Matched random</text>
+<path d="M633 112 L659 112" stroke="#455366" stroke-width="4"/>
+<text x="666" y="117" font-size="15" text-anchor="start" fill="#152c42">Native</text>
+<path d="M828 112 L854 112" stroke="#7f6640" stroke-width="4"/>
+<text x="861" y="117" font-size="15" text-anchor="start" fill="#152c42">Examiner</text>
+<text x="48" y="166" font-size="20" text-anchor="start" fill="#152c42">Conditional separation during training</text>
+<text x="575" y="166" font-size="20" text-anchor="start" fill="#152c42">Later accuracy on frozen tests</text>
+<text x="48" y="192" font-size="15" text-anchor="start" fill="#152c42">Mean in consecutive blocks of 200 encounters</text>
+<text x="575" y="192" font-size="15" text-anchor="start" fill="#152c42">U10.1 minus control, paired 95% intervals in points</text>
+<path d="M90 580.0 L510 580.0" stroke="#dce1e2" stroke-width="1"/>
+<text x="78" y="585.0" font-size="14" text-anchor="end" fill="#152c42">0%</text>
+<path d="M90 510.0 L510 510.0" stroke="#dce1e2" stroke-width="1"/>
+<text x="78" y="515.0" font-size="14" text-anchor="end" fill="#152c42">20%</text>
+<path d="M90 440.0 L510 440.0" stroke="#dce1e2" stroke-width="1"/>
+<text x="78" y="445.0" font-size="14" text-anchor="end" fill="#152c42">40%</text>
+<path d="M90 370.0 L510 370.0" stroke="#dce1e2" stroke-width="1"/>
+<text x="78" y="375.0" font-size="14" text-anchor="end" fill="#152c42">60%</text>
+<path d="M90 300.0 L510 300.0" stroke="#dce1e2" stroke-width="1"/>
+<text x="78" y="305.0" font-size="14" text-anchor="end" fill="#152c42">80%</text>
+<path d="M90 230.0 L510 230.0" stroke="#dce1e2" stroke-width="1"/>
+<text x="78" y="235.0" font-size="14" text-anchor="end" fill="#152c42">100%</text>
+<text x="90" y="610" font-size="14" text-anchor="middle" fill="#152c42">200</text>
+<text x="166" y="610" font-size="14" text-anchor="middle" fill="#152c42">600</text>
+<text x="280" y="610" font-size="14" text-anchor="middle" fill="#152c42">1200</text>
+<text x="394" y="610" font-size="14" text-anchor="middle" fill="#152c42">1800</text>
+<text x="508" y="610" font-size="14" text-anchor="middle" fill="#152c42">2400</text>
+<polyline points="90,460.770 128,461.635 166,460.896 204,452.293 242,460.627 280,442.612 318,454.454 356,442.164 394,451.289 432,448.399 470,445.134 508,437.788" stroke="#00716a" stroke-width="3" fill="none"/>
+<polyline points="90,456.905 128,453.767 166,448.068 204,431.914 242,433.300 280,419.039 318,420.285 356,406.601 394,403.896 432,400.051 470,393.846 508,385.725" stroke="#ab4304" stroke-width="3" fill="none"/>
+<polyline points="90,461.384 128,468.692 166,470.574 204,463.460 242,472.974 280,455.702 318,469.419 356,457.153 394,471.491 432,467.183 470,458.926 508,457.572" stroke="#6147a1" stroke-width="3" fill="none"/>
+<polyline points="90,461.721 128,461.673 166,460.535 204,452.702 242,461.583 280,450.775 318,462.484 356,449.706 394,459.407 432,461.353 470,457.608 508,450.367" stroke="#455366" stroke-width="3" fill="none"/>
+<polyline points="90,230.000 128,230.000 166,230.000 204,230.000 242,230.000 280,230.000 318,230.000 356,230.000 394,230.000 432,230.000 470,230.000 508,230.000" stroke="#7f6640" stroke-width="3" fill="none"/>
+<path d="M738.0 220 L738.0 580" stroke="#dce1e2" stroke-width="1"/>
+<text x="738.0" y="610" font-size="14" text-anchor="middle" fill="#152c42">-1.5</text>
+<path d="M782 220 L782 580" stroke="#dce1e2" stroke-width="1"/>
+<text x="782" y="610" font-size="14" text-anchor="middle" fill="#152c42">-1</text>
+<path d="M826.0 220 L826.0 580" stroke="#dce1e2" stroke-width="1"/>
+<text x="826.0" y="610" font-size="14" text-anchor="middle" fill="#152c42">-0.5</text>
+<path d="M870 220 L870 580" stroke="#536372" stroke-width="1"/>
+<text x="870" y="610" font-size="14" text-anchor="middle" fill="#152c42">0</text>
+<path d="M914.0 220 L914.0 580" stroke="#dce1e2" stroke-width="1"/>
+<text x="914.0" y="610" font-size="14" text-anchor="middle" fill="#152c42">0.5</text>
+<path d="M958 220 L958 580" stroke="#dce1e2" stroke-width="1"/>
+<text x="958" y="610" font-size="14" text-anchor="middle" fill="#152c42">1</text>
+<path d="M1002.0 220 L1002.0 580" stroke="#dce1e2" stroke-width="1"/>
+<text x="1002.0" y="610" font-size="14" text-anchor="middle" fill="#152c42">1.5</text>
+<text x="575" y="252" font-size="15" text-anchor="start" fill="#152c42">Delayed off</text>
+<path d="M841.9982623805387 246 L906.2206776715898 246" stroke="#00716a" stroke-width="3"/>
+<circle cx="872.2936576889662" cy="246" r="6" fill="#00716a"/>
+<text x="575" y="328" font-size="15" text-anchor="start" fill="#152c42">Matched random</text>
+<path d="M753.8935867285902 322 L898.6731103388357 322" stroke="#00716a" stroke-width="3"/>
+<circle cx="835.8868454928789" cy="322" r="6" fill="#00716a"/>
+<text x="575" y="404" font-size="15" text-anchor="start" fill="#152c42">Uniform</text>
+<path d="M752.2763554114108 398 L922.8520225981504 398" stroke="#00716a" stroke-width="3"/>
+<circle cx="846.5880795665958" cy="398" r="6" fill="#00716a"/>
+<text x="575" y="480" font-size="15" text-anchor="start" fill="#152c42">Fixed 0</text>
+<path d="M744.3266724587318 474 L899.1411861299756 474" stroke="#00716a" stroke-width="3"/>
+<circle cx="835.0192184351417" cy="474" r="6" fill="#00716a"/>
+<text x="575" y="556" font-size="15" text-anchor="start" fill="#152c42">Immediate</text>
+<path d="M764.4941855704805 550 L842.4786095405314 550" stroke="#00716a" stroke-width="3"/>
+<circle cx="805.3022411652057" cy="550" r="6" fill="#00716a"/>
+<text x="48" y="663" font-size="16" text-anchor="start" fill="#152c42">The examiner had access to the payoff maps. Its training curve is a diagnostic ceiling.</text>
+<text x="48" y="690" font-size="15" text-anchor="start" fill="#152c42">Selected contrasts shown. All 27 comparisons, including other fixed actions and recency, appear in the tables.</text>
+</svg>
