@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="752" height="386.07" viewBox="0 0 1120 575" font-family="Helvetica Neue,Arial,sans-serif"><title>When did access to B fail?</title><rect width="100%" height="100%" fill="#fafbfc"/>
+<text x="44" y="50" text-anchor="start" fill="#142e43" font-size="29" font-weight="700">When did access to B fail?</text>
+<text x="44" y="83" text-anchor="start" fill="#456077" font-size="17" font-weight="400">B-first historical histories, 16 seeds. Each point is an unchanged 96-trial probe.</text>
+<path d="M76 469L1053 469" stroke="#d6dfe6" stroke-width="1" />
+<text x="65" y="474" text-anchor="end" fill="#456077" font-size="15" font-weight="400">0%</text>
+<path d="M76 409L1053 409" stroke="#d6dfe6" stroke-width="1" />
+<text x="65" y="414" text-anchor="end" fill="#456077" font-size="15" font-weight="400">20%</text>
+<path d="M76 349L1053 349" stroke="#d6dfe6" stroke-width="1" />
+<text x="65" y="354" text-anchor="end" fill="#456077" font-size="15" font-weight="400">40%</text>
+<path d="M76 289L1053 289" stroke="#d6dfe6" stroke-width="1" />
+<text x="65" y="294" text-anchor="end" fill="#456077" font-size="15" font-weight="400">60%</text>
+<path d="M76 229L1053 229" stroke="#d6dfe6" stroke-width="1" />
+<text x="65" y="234" text-anchor="end" fill="#456077" font-size="15" font-weight="400">80%</text>
+<path d="M76 169L1053 169" stroke="#d6dfe6" stroke-width="1" />
+<text x="65" y="174" text-anchor="end" fill="#456077" font-size="15" font-weight="400">100%</text>
+<text x="85.0" y="501" text-anchor="middle" fill="#456077" font-size="15" font-weight="400">B</text>
+<text x="404.0" y="501" text-anchor="middle" fill="#456077" font-size="15" font-weight="400">B → A</text>
+<text x="723.0" y="501" text-anchor="middle" fill="#456077" font-size="15" font-weight="400">B → A → C</text>
+<text x="1042.0" y="501" text-anchor="middle" fill="#456077" font-size="15" font-weight="400">B → A → C → D</text>
+<path d="M76 214L1053 214" stroke="#142e43" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="1062" y="218" text-anchor="start" fill="#142e43" font-size="13" font-weight="400">85%</text>
+<path d="M78 122L105 122" stroke="#b0441b" stroke-width="4" />
+<text x="114" y="127" text-anchor="start" fill="#b0441b" font-size="16" font-weight="600">Three</text>
+<path d="M85.0 198.8828125L404.0 210.2109375" stroke="#b0441b" stroke-width="3" />
+<path d="M404.0 210.2109375L723.0 274.078125" stroke="#b0441b" stroke-width="3" />
+<path d="M723.0 274.078125L1042.0 253.1796875" stroke="#b0441b" stroke-width="3" />
+<circle cx="85.0" cy="198.8828125" r="4" fill="#b0441b"/>
+<circle cx="404.0" cy="210.2109375" r="4" fill="#b0441b"/>
+<circle cx="723.0" cy="274.078125" r="4" fill="#b0441b"/>
+<circle cx="1042.0" cy="253.1796875" r="4" fill="#b0441b"/>
+<path d="M323 122L350 122" stroke="#235ab7" stroke-width="4" />
+<text x="359" y="127" text-anchor="start" fill="#235ab7" font-size="16" font-weight="600">U112</text>
+<path d="M85.0 199.46875L404.0 209.4296875" stroke="#235ab7" stroke-width="3" />
+<path d="M404.0 209.4296875L723.0 208.6484375" stroke="#235ab7" stroke-width="3" />
+<path d="M723.0 208.6484375L1042.0 202.0078125" stroke="#235ab7" stroke-width="3" />
+<circle cx="85.0" cy="199.46875" r="4" fill="#235ab7"/>
+<circle cx="404.0" cy="209.4296875" r="4" fill="#235ab7"/>
+<circle cx="723.0" cy="208.6484375" r="4" fill="#235ab7"/>
+<circle cx="1042.0" cy="202.0078125" r="4" fill="#235ab7"/>
+<path d="M568 122L595 122" stroke="#006f68" stroke-width="4" />
+<text x="604" y="127" text-anchor="start" fill="#006f68" font-size="16" font-weight="600">Repair</text>
+<path d="M85.0 198.8828125L404.0 210.2109375" stroke="#006f68" stroke-width="3" />
+<path d="M404.0 210.2109375L723.0 212.1640625" stroke="#006f68" stroke-width="3" />
+<path d="M723.0 212.1640625L1042.0 205.5234375" stroke="#006f68" stroke-width="3" />
+<circle cx="85.0" cy="198.8828125" r="4" fill="#006f68"/>
+<circle cx="404.0" cy="210.2109375" r="4" fill="#006f68"/>
+<circle cx="723.0" cy="212.1640625" r="4" fill="#006f68"/>
+<circle cx="1042.0" cy="205.5234375" r="4" fill="#006f68"/>
+<text x="42" y="548" text-anchor="start" fill="#456077" font-size="16" font-weight="400">The repair was selected on these historical cases. The fresh study tests generalization.</text>
+</svg>

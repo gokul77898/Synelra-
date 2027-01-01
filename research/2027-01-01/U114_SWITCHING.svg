@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="752" height="456.57" viewBox="0 0 1120 680" font-family="Helvetica Neue,Arial,sans-serif"><title>Live switching with delayed feedback</title><rect width="100%" height="100%" fill="#fafbfc"/>
+<text x="44" y="50" text-anchor="start" fill="#142e43" font-size="29" font-weight="700">Live switching with delayed feedback</text>
+<text x="44" y="83" text-anchor="start" fill="#456077" font-size="17" font-weight="400">Learning stays on. Feedback arrives two actions later. Rows use the same six histories per seed.</text>
+<text x="42" y="132" text-anchor="start" fill="#456077" font-size="16" font-weight="600">Controller</text>
+<rect x="30" y="148" width="1056" height="36" fill="#e3efe9" rx="6"/>
+<text x="44" y="173" text-anchor="start" fill="#142e43" font-size="16" font-weight="600">U114</text>
+<rect x="30" y="188" width="1056" height="36" fill="#e3efe9" rx="6"/>
+<text x="44" y="213" text-anchor="start" fill="#142e43" font-size="16" font-weight="600">U112</text>
+<text x="44" y="253" text-anchor="start" fill="#142e43" font-size="16" font-weight="400">U113</text>
+<text x="44" y="293" text-anchor="start" fill="#142e43" font-size="16" font-weight="400">Three</text>
+<text x="44" y="333" text-anchor="start" fill="#142e43" font-size="16" font-weight="400">Now</text>
+<text x="44" y="373" text-anchor="start" fill="#142e43" font-size="16" font-weight="400">Single</text>
+<text x="44" y="413" text-anchor="start" fill="#142e43" font-size="16" font-weight="400">FixedMask</text>
+<text x="44" y="453" text-anchor="start" fill="#142e43" font-size="16" font-weight="400">Fast</text>
+<text x="44" y="493" text-anchor="start" fill="#142e43" font-size="16" font-weight="400">Event</text>
+<text x="44" y="533" text-anchor="start" fill="#142e43" font-size="16" font-weight="400">Trace</text>
+<text x="196" y="132" text-anchor="start" fill="#456077" font-size="16" font-weight="600">Correct (%)</text>
+<path d="M196 167L274.78819444444446 167" stroke="#006f68" stroke-width="10" />
+<text x="387" y="173" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">61.55</text>
+<path d="M196 207L274.22916666666663 207" stroke="#235ab7" stroke-width="10" />
+<text x="387" y="213" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">61.12</text>
+<path d="M196 247L271.03819444444446 247" stroke="#456077" stroke-width="10" />
+<text x="387" y="253" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">58.62</text>
+<path d="M196 287L281.5833333333333 287" stroke="#456077" stroke-width="10" />
+<text x="387" y="293" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">66.86</text>
+<path d="M196 327L275.55902777777777 327" stroke="#456077" stroke-width="10" />
+<text x="387" y="333" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">62.16</text>
+<path d="M196 367L275.21875 367" stroke="#456077" stroke-width="10" />
+<text x="387" y="373" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">61.89</text>
+<path d="M196 407L273.80902777777777 407" stroke="#456077" stroke-width="10" />
+<text x="387" y="413" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">60.79</text>
+<path d="M196 447L259.22916666666663 447" stroke="#456077" stroke-width="10" />
+<text x="387" y="453" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">49.40</text>
+<path d="M196 487L266.52430555555554 487" stroke="#456077" stroke-width="10" />
+<text x="387" y="493" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">55.10</text>
+<path d="M196 527L266.3611111111111 527" stroke="#456077" stroke-width="10" />
+<text x="387" y="533" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">54.97</text>
+<text x="423" y="132" text-anchor="start" fill="#456077" font-size="16" font-weight="600">Harm (%)</text>
+<path d="M423 167L502.9460787992776 167" stroke="#006f68" stroke-width="10" />
+<text x="614" y="173" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">7.89</text>
+<path d="M423 207L502.53770559145266 207" stroke="#235ab7" stroke-width="10" />
+<text x="614" y="213" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">7.85</text>
+<path d="M423 247L551.0 247" stroke="#456077" stroke-width="10" />
+<text x="614" y="253" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">12.64</text>
+<path d="M423 287L476.5321038818644 287" stroke="#456077" stroke-width="10" />
+<text x="614" y="293" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">5.29</text>
+<path d="M423 327L503.5397006662437 327" stroke="#456077" stroke-width="10" />
+<text x="614" y="333" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">7.95</text>
+<path d="M423 367L508.0988678504654 367" stroke="#456077" stroke-width="10" />
+<text x="614" y="373" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">8.40</text>
+<path d="M423 407L504.8394144343463 407" stroke="#456077" stroke-width="10" />
+<text x="614" y="413" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">8.08</text>
+<path d="M423 447L479.3103825785918 447" stroke="#456077" stroke-width="10" />
+<text x="614" y="453" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">5.56</text>
+<path d="M423 487L471.710943716485 487" stroke="#456077" stroke-width="10" />
+<text x="614" y="493" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">4.81</text>
+<path d="M423 527L470.4313453324212 527" stroke="#456077" stroke-width="10" />
+<text x="614" y="533" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">4.68</text>
+<text x="648" y="132" text-anchor="start" fill="#456077" font-size="16" font-weight="600">From change</text>
+<path d="M648 167L762.176917664971 167" stroke="#006f68" stroke-width="10" />
+<text x="839" y="173" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">34.27</text>
+<path d="M648 207L762.6593376210147 207" stroke="#235ab7" stroke-width="10" />
+<text x="839" y="213" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">34.42</text>
+<path d="M648 247L753.8127026328345 247" stroke="#456077" stroke-width="10" />
+<text x="839" y="253" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">31.76</text>
+<path d="M648 287L756.9453818423626 287" stroke="#456077" stroke-width="10" />
+<text x="839" y="293" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">32.70</text>
+<path d="M648 327L758.7049842630306 327" stroke="#456077" stroke-width="10" />
+<text x="839" y="333" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">33.23</text>
+<path d="M648 367L761.9816522844276 367" stroke="#456077" stroke-width="10" />
+<text x="839" y="373" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">34.22</text>
+<path d="M648 407L763.1728139764729 407" stroke="#456077" stroke-width="10" />
+<text x="839" y="413" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">34.57</text>
+<path d="M648 447L776.0 447" stroke="#456077" stroke-width="10" />
+<text x="839" y="453" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">38.42</text>
+<path d="M648 487L755.1489920844417 487" stroke="#456077" stroke-width="10" />
+<text x="839" y="493" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">32.16</text>
+<path d="M648 527L754.6891048526725 527" stroke="#456077" stroke-width="10" />
+<text x="839" y="533" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">32.03</text>
+<text x="876" y="132" text-anchor="start" fill="#456077" font-size="16" font-weight="600">From evidence</text>
+<path d="M876 167L985.6359365656757 167" stroke="#006f68" stroke-width="10" />
+<text x="1067" y="173" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">30.82</text>
+<path d="M876 207L986.2761724717268 207" stroke="#235ab7" stroke-width="10" />
+<text x="1067" y="213" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">31.00</text>
+<path d="M876 247L979.737651170206 247" stroke="#456077" stroke-width="10" />
+<text x="1067" y="253" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">29.16</text>
+<path d="M876 287L979.0490368755467 287" stroke="#456077" stroke-width="10" />
+<text x="1067" y="293" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">28.97</text>
+<path d="M876 327L981.848005277122 327" stroke="#456077" stroke-width="10" />
+<text x="1067" y="333" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">29.76</text>
+<path d="M876 367L986.2118551298437 367" stroke="#456077" stroke-width="10" />
+<text x="1067" y="373" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">30.98</text>
+<path d="M876 407L987.8359411941026 407" stroke="#456077" stroke-width="10" />
+<text x="1067" y="413" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">31.44</text>
+<path d="M876 447L1004.0 447" stroke="#456077" stroke-width="10" />
+<text x="1067" y="453" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">35.99</text>
+<path d="M876 487L978.7682332221289 487" stroke="#456077" stroke-width="10" />
+<text x="1067" y="493" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">28.89</text>
+<path d="M876 527L977.4878517194037 527" stroke="#456077" stroke-width="10" />
+<text x="1067" y="533" text-anchor="end" fill="#142e43" font-size="16" font-weight="400">28.53</text>
+<path d="M42 563L1077 563" stroke="#d6dfe6" stroke-width="1" />
+<text x="42" y="597" text-anchor="start" fill="#142e43" font-size="17" font-weight="400">Recovery counts actions to a correct choice on the reference bank. Failure costs 60 actions.</text>
+<text x="42" y="625" text-anchor="start" fill="#456077" font-size="16" font-weight="400">Evidence time uses changes identified by each pair with U11.4. The eligible sets may differ.</text>
+<text x="42" y="651" text-anchor="start" fill="#456077" font-size="16" font-weight="400">Harm counts correct-to-error bank changes within a stable run. Each column starts at zero.</text>
+</svg>

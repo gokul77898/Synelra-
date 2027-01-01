@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="752" height="386.07" viewBox="0 0 1120 575" font-family="Helvetica Neue,Arial,sans-serif"><title>Accuracy during unannounced changes</title><rect width="100%" height="100%" fill="#fafbfc"/>
+<text x="44" y="50" text-anchor="start" fill="#142e43" font-size="29" font-weight="700">Accuracy during unannounced changes</text>
+<text x="44" y="83" text-anchor="start" fill="#456077" font-size="17" font-weight="400">Learning stayed active. Each stream contains 384 scored encounters.</text>
+<path d="M76 469L1053 469" stroke="#d6dfe6" stroke-width="1" />
+<text x="65" y="474" text-anchor="end" fill="#456077" font-size="15" font-weight="400">0%</text>
+<path d="M76 409L1053 409" stroke="#d6dfe6" stroke-width="1" />
+<text x="65" y="414" text-anchor="end" fill="#456077" font-size="15" font-weight="400">20%</text>
+<path d="M76 349L1053 349" stroke="#d6dfe6" stroke-width="1" />
+<text x="65" y="354" text-anchor="end" fill="#456077" font-size="15" font-weight="400">40%</text>
+<path d="M76 289L1053 289" stroke="#d6dfe6" stroke-width="1" />
+<text x="65" y="294" text-anchor="end" fill="#456077" font-size="15" font-weight="400">60%</text>
+<path d="M76 229L1053 229" stroke="#d6dfe6" stroke-width="1" />
+<text x="65" y="234" text-anchor="end" fill="#456077" font-size="15" font-weight="400">80%</text>
+<path d="M76 169L1053 169" stroke="#d6dfe6" stroke-width="1" />
+<text x="65" y="174" text-anchor="end" fill="#456077" font-size="15" font-weight="400">100%</text>
+<text x="85.0" y="501" text-anchor="middle" fill="#456077" font-size="15" font-weight="400">Immediate</text>
+<text x="404.0" y="501" text-anchor="middle" fill="#456077" font-size="15" font-weight="400">2 actions</text>
+<text x="723.0" y="501" text-anchor="middle" fill="#456077" font-size="15" font-weight="400">4 actions</text>
+<text x="1042.0" y="501" text-anchor="middle" fill="#456077" font-size="15" font-weight="400">Variable 1–5</text>
+<path d="M76 214L1053 214" stroke="#142e43" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="1062" y="218" text-anchor="start" fill="#142e43" font-size="13" font-weight="400">85%</text>
+<path d="M78 122L105 122" stroke="#235ab7" stroke-width="4" />
+<text x="114" y="127" text-anchor="start" fill="#235ab7" font-size="16" font-weight="600">U112</text>
+<path d="M85.0 231.14192708333331L404.0 289.41015625" stroke="#235ab7" stroke-width="3" />
+<path d="M404.0 289.41015625L723.0 290.1018880208333" stroke="#235ab7" stroke-width="3" />
+<path d="M723.0 290.1018880208333L1042.0 288.68587239583337" stroke="#235ab7" stroke-width="3" />
+<circle cx="85.0" cy="231.14192708333331" r="4" fill="#235ab7"/>
+<circle cx="404.0" cy="289.41015625" r="4" fill="#235ab7"/>
+<circle cx="723.0" cy="290.1018880208333" r="4" fill="#235ab7"/>
+<circle cx="1042.0" cy="288.68587239583337" r="4" fill="#235ab7"/>
+<path d="M323 122L350 122" stroke="#b0441b" stroke-width="4" />
+<text x="359" y="127" text-anchor="start" fill="#b0441b" font-size="16" font-weight="600">Three</text>
+<path d="M85.0 228.28548177083331L404.0 265.1751302083333" stroke="#b0441b" stroke-width="3" />
+<path d="M404.0 265.1751302083333L723.0 273.8990885416667" stroke="#b0441b" stroke-width="3" />
+<path d="M723.0 273.8990885416667L1042.0 269.341796875" stroke="#b0441b" stroke-width="3" />
+<circle cx="85.0" cy="228.28548177083331" r="4" fill="#b0441b"/>
+<circle cx="404.0" cy="265.1751302083333" r="4" fill="#b0441b"/>
+<circle cx="723.0" cy="273.8990885416667" r="4" fill="#b0441b"/>
+<circle cx="1042.0" cy="269.341796875" r="4" fill="#b0441b"/>
+<path d="M568 122L595 122" stroke="#006f68" stroke-width="4" />
+<text x="604" y="127" text-anchor="start" fill="#006f68" font-size="16" font-weight="600">Repair</text>
+<path d="M85.0 227.82975260416666L404.0 264.86588541666663" stroke="#006f68" stroke-width="3" />
+<path d="M404.0 264.86588541666663L723.0 273.443359375" stroke="#006f68" stroke-width="3" />
+<path d="M723.0 273.443359375L1042.0 269.0732421875" stroke="#006f68" stroke-width="3" />
+<circle cx="85.0" cy="227.82975260416666" r="4" fill="#006f68"/>
+<circle cx="404.0" cy="264.86588541666663" r="4" fill="#006f68"/>
+<circle cx="723.0" cy="273.443359375" r="4" fill="#006f68"/>
+<circle cx="1042.0" cy="269.0732421875" r="4" fill="#006f68"/>
+<path d="M813 122L840 122" stroke="#744389" stroke-width="4" />
+<text x="849" y="127" text-anchor="start" fill="#744389" font-size="16" font-weight="600">Fixed</text>
+<path d="M85.0 227.68326822916666L404.0 264.3857421875" stroke="#744389" stroke-width="3" />
+<path d="M404.0 264.3857421875L723.0 271.26236979166663" stroke="#744389" stroke-width="3" />
+<path d="M723.0 271.26236979166663L1042.0 267.974609375" stroke="#744389" stroke-width="3" />
+<circle cx="85.0" cy="227.68326822916666" r="4" fill="#744389"/>
+<circle cx="404.0" cy="264.3857421875" r="4" fill="#744389"/>
+<circle cx="723.0" cy="271.26236979166663" r="4" fill="#744389"/>
+<circle cx="1042.0" cy="267.974609375" r="4" fill="#744389"/>
+<text x="42" y="548" text-anchor="start" fill="#456077" font-size="16" font-weight="400">Feedback schedules are separate matched conditions. The 85% guide is the skill threshold only.</text>
+</svg>

@@ -1,26 +1,27 @@
 # SYNELRA — Brain-inspired continual learning research
 
-> **Research prototype · Updated December 31, 2026 · Completed research cycles through U11.3**
+> **Research prototype · Updated January 1, 2027 · Completed diagnostic cycles through U11.6; U12 historical development stopped**
 
 Synelra (previously SYNTRUM in the experiment reports) explores whether a small spiking neural network can learn from experience through local, reward-modulated plasticity, preserve prior skills, and adapt to unfamiliar situations. The long-term goal is a sample-efficient, low-cost continuously learning system that discovers useful cause-and-effect relationships without being taught every task.
 
-This is not a production model, a claim of human-like intelligence, or evidence of superiority over Transformers. It still learns through experience; avoiding backpropagation is not avoiding training. Local reinforcement learning is an established research direction.
+This is not a production model, a claim of human-like intelligence, or evidence of broad superiority over Transformers. It still learns through experience; avoiding backpropagation is not avoiding training. Local reinforcement learning is an established research direction.
 
-## Latest research status · U11.3 (U11.2 remains the reference)
+## Latest research status · U11.6 and U12 historical development
 
-**Positive knowledge transfer was demonstrated in a controlled 16-seed diagnostic; reliable continual learning remains unsolved.** U11.3 improved switching latency but was not promoted.
+**Positive transfer on related simulated tasks is supported. Reliable continual learning remains unsolved.** U11.2 and the three-miss controller remain references; U11.6 is a targeted retrieval repair, not a complete solution.
 
-| Research milestone | Reported finding |
+| Milestone | Measured result |
 |---|---|
-| U9.6–U10.2 | Causal studies separated premature punishment, false retrieval, destructive weights and ambiguous evidence. Examiner interventions did not establish autonomous success. |
-| U11 | Three skills learned together across all orders on average; learning D reduced C to 29.98%. |
-| U11.1 | Autonomous alternative allocation improved C retention to 83.40% from 31.07% in the matched baseline. Related experience still slowed D. |
-| U11.2 | Related ABC knowledge required 956 actions to learn D vs 2,325 fresh and 1,894 unrelated. All four skills averaged over 90% from the same final checkpoints; 92/96 histories exceeded 85% on all four. Only 1/16 seeds passed every strict requirement across all orders. |
-| U11.3 | Retrieval of A after B improved from 25.42 to 3.04 decisions. Transfer persisted, but all-four retention declined to 67/96 histories vs 88/96 matched U11.2. |
+| U11.2 | Related D required 956 vs 2,325 fresh actions; 92/96 all-four endpoint histories; only 1/16 strict all orders. |
+| U11.3–U11.5 | Transfer survived, but more elaborate retrieval/credit rules failed reliability; simple three-miss switching outperformed the proposed rules. |
+| U11.6 | Final A/B/C/D 90.46/89.33/89.25/89.94%; 77/96 all-four endpoint histories, 62/96 strict, only 4/16 seeds passed all six primary orders. |
+| First-time D transfer | 919 actions after ABC, versus 2,250 fresh and 1,969 unrelated. Related experience reduced required interactions by 59.2%, not measured cost. |
+| Tiny Transformer comparison | Same 16 historical simulator seeds, six ABC→D orders, closely matched active parameter counts but not equal full memory/compute. 0/96 Transformer vs 77/96 SYNELRA all-four endpoint histories. D after related prior never reached sustained 85% in 3,600 actions on Transformer; SYNELRA 16/16 reached in the ABC→D transfer arm. Exploratory, not independent replication or general superiority. |
+| U12 | Historical development screen 51/52 checks passed; stopped because D in ACBD reached 84.375% vs 85% floor. Fresh evaluation not opened. |
 
-**Next research question:** Can the network distinguish an ordinary mistake from a true environmental change without abandoning useful memories or losing positive transfer? U11.4 is proposed; no completion result is published.
+**Next research question:** Preserve existing skills even under conflicting learning and order changes, without impairing acquisition or transfer. Then compare against stronger baselines on independent tasks; measure full resource use before FPGA work.
 
-[Full U9.6–U11.3 research record, statistical tables and figures](research/2026-12-31/README.md) · [Earlier U5.6–U9.5 evidence](research/2026-12-29/README.md) · [Research dashboard (earlier research)](https://syntrum-research-board.slatestrawberry129.chatgpt.site)
+[January 1 results, statistical tables and measured figures](research/2027-01-01/README.md) · [Transformer comparison](research/2027-01-01/TRANSFORMER_COMPARISON.md) · [U9.6–U11.3 research record](research/2026-12-31/README.md) · [Research dashboard](https://syntrum-research-board.slatestrawberry129.chatgpt.site)
 
 ## Central research questions
 
@@ -75,7 +76,7 @@ That historical local cycle used 100 primary and 20 separate replication seeds. 
 
 ## Release scope
 
-The existing repository contains previously published historical source snapshots. The December 29 and 31 updates add research reports, statistical tables and figures only; no new source code, implementation diffs, raw checkpoints or logs are released. Full original source archives, raw checkpoints, run logs and private evidence are not publicly included. The source has not been independently built or replayed as part of this publication. Do not infer a trained model, independent replication, broad general intelligence, guaranteed retention or a cost advantage from this README.
+The existing repository contains previously published historical source snapshots. The December 29, December 31 and January 1 updates add research reports, statistical tables and figures only; no new source code, implementation diffs, raw checkpoints or logs are released. Full original source archives, raw checkpoints, run logs and private evidence are not publicly included. The source has not been independently built or replayed as part of this publication. Do not infer a trained model, independent replication, broad general intelligence, guaranteed retention or a cost advantage from this README.
 
 The project has not yet established a field-level novel method or superiority over state-of-the-art conventional architectures. The [original standalone U5 report](historical/SYNTRUM-U5/U5_RESULTS.md), U5.1 and U5.2 are preserved separately. U5.3–U5.5 have been completed locally; their public documentation is released separately, while their complete source archives and raw data remain private. U5.5 source ZIP and final checksum manifest were not present in the inspected local directory during publication.
 
@@ -88,6 +89,7 @@ The project has not yet established a field-level novel method or superiority ov
 - [U5.3–U5.5 completed results, methods, registered protocols and figures](research/2026-12-26/README.md)
 - [U5.6–U9.5 research results, statistical tables and figures](research/2026-12-29/README.md)
 - [U9.6–U11.3 research results, tables and figures](research/2026-12-31/README.md)
+- [U11.4–U11.6, Transformer comparison and U12 development status](research/2027-01-01/README.md)
 - [Evidence and reproducibility](research/REPRODUCIBILITY.md)
 - [Related research](research/REFERENCES.md)
 
